@@ -4,6 +4,16 @@ SafeIoT Hackathon 2026, Track 2 (SBOM/CBOM/AI-BOM verification).
 
 **Author:** Ammad Aslam · **Licence:** MIT (see `LICENSE`) · **Paper:** `paper/main.pdf`
 
+## Pitch video
+
+[![CryptoClaim pitch video: click to watch](pitch/thumbnail.jpg)](pitch/CryptoClaim_Pitch_Video.mp4)
+
+**[Watch the pitch video (4:53, MP4)](pitch/CryptoClaim_Pitch_Video.mp4)** ·
+slides: [PDF](pitch/CryptoClaim_Pitch_Slides.pdf) / [PowerPoint](pitch/CryptoClaim_Pitch_Slides.pptx),
+made with the official SAFE-IoT template.
+The presenter is an illustration and the voice is synthetic. The demo slide shows real output
+from a live run of `scripts/demo.py`, and recorded results are labelled RECORDED.
+
 CryptoClaim treats every entry in a CycloneDX 1.6 CBOM as a **claim** and checks it against three
 independent kinds of evidence:
 
@@ -106,6 +116,7 @@ scripts/          build, run-all, export into a fork of the SafeIoT pipeline rep
 v03_original/     the earlier v0.3 prototype, unmodified (provenance)
 DEVLOG.md         every change made after observing development results
 PITCH.md          script of the five-minute pitch video
+pitch/            pitch video (MP4), slides (PDF, PPTX) and thumbnail
 ```
 
 ## Integrating into the SafeIoT pipeline

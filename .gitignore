@@ -3,3 +3,6 @@ __pycache__/
 build/
 *.so
 results/heldout/
+examples/edge-gateway/build/
+out/
+bomcheck-out/

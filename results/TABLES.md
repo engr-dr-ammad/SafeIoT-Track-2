@@ -98,7 +98,7 @@ v0.3 monitor on counter_ram and fixed: 0 observations (60 CV_UNSUPPORTED_INIT, 3
 ## Development regression tests
 
 - native monitor (lifecycle, purpose signatures, review counterexamples): 32/32
-- engine, CBOM parser, log analyser, prober parsers (incl. 14 review counterexamples, 8 negative-control CBOMs, 16 log negative controls): 56 passed in 0.22s
+- engine, CBOM parser, log analyser, prober parsers (incl. 14 review counterexamples, 8 negative-control CBOMs, 16 log negative controls): 56 passed in 0.14s
 - held-out machinery smoke test: scripts/smoke_heldout.sh
 
 ## Table 6 - Overhead
@@ -159,6 +159,49 @@ Mean testssl.sh time per configuration: 23.3 s.
 | V4_2.1.4_carried | 2.1.4 | carry | [101] (101) | none | verified | 4 / 1 |
 | V5_2.1.4_fresh_policy | 2.1.4 | fresh + policy | [20000] (20000) | proto:tls1.2=CONTRADICTED | mismatch | 3 / 1 |
 | V6_2.1.4_carried_policy | 2.1.4 | carry + policy | [101] (101) | proto:tls1.2=CONTRADICTED | verified | 3 / 1 |
+
+## Table 10 - Unified BOM verification: seeded defects on the edge-gateway image (one at a time, correct BOMs as base)
+
+| Taxonomy class | applied | detected | side effects |
+|---|---|---|---|
+| missing software component | 6 | 6 | 0 |
+| incorrect component version | 6 | 4 | 0 |
+| wrong or missing license | 12 | 12 | 0 |
+| undeclared dependency | 9 | 9 | 0 |
+| unverifiable provenance claim | 4 | 4 | 0 |
+| missing AI model metadata | 20 | 20 | 0 |
+| inconsistent AI model/runtime dependency | 3 | 3 | 0 |
+| undeclared cryptographic asset | 3 | 3 | 0 |
+| cryptographic claim contradicted | 3 | 3 | 0 |
+| **total** | 66 | 64 | 0 |
+
+Not detected: wrong_version:mosquitto-clients, wrong_version:libmosquitto (reported as VERSION_UNVERIFIABLE: no version evidence in the binary).  
+Declaration findings on the correct BOMs: 0. Device-level ground truth found: True (VULNERABLE_COMPONENT|mosquitto, CERT_EXPIRED|etc/ota/ota_signing.crt, CERT_SELF_SIGNED|etc/ota/ota_signing.crt, WEAK_KEY|etc/ota/ota_signing.crt, DEPRECATED_PRIMITIVE|etc/ota/ota_signing.crt, PRIVATE_KEY_IN_IMAGE|etc/mosquitto/certs/server.key); unexpected: none. Negative controls violated: none.
+
+## Table 11 - Robustness and limitations: correct BOMs against image variants
+
+| Variant | extraction | components with version | new confirmed | new unverified | lost findings |
+|---|---|---|---|---|---|
+| tarball | extracted | 4 | - | 0 | 0 |
+| stripped_binaries | extracted | 4 | PROVENANCE_HASH_MISMATCH:mosquitto | 0 | 0 |
+| no_package_db_or_docs | extracted | 2 | - | 6 | 1 |
+| proprietary_binary | extracted | 4 | - | 1 | 0 |
+| encrypted_image | unverifiable | 0 | - | 0 | 11 |
+
+## Table 12 - Baselines: component identification (Syft 1.18.1) and vulnerability matching
+
+| Component (ground truth version) | Syft | bomcheck |
+|---|---|---|
+| mosquitto (2.0.20) | not found | 2.0.20 |
+| mosquitto-clients (2.0.20) | not found | present, version unverified |
+| libmosquitto (2.0.20) | not found | present, version unverified |
+| libssl3t64 (3.0.13-0ubuntu3.16) | 3.0.13-0ubuntu3.16 | 3.0.13-0ubuntu3.16 |
+| libc6 (2.39-0ubuntu8.12) | 2.39-0ubuntu8.12 | 2.39-0ubuntu8.12 |
+| onnxruntime (1.29.0) | 1.29.0 | 1.29.0 |
+| AI models (2) | 0 | 2 |
+| certificates (3) | 0 | 3 |
+
+Vulnerability matching on the image: version-only matching reports 9 advisories; with distributor-backport evidence 2 remain vulnerable and 7 are patched by the distributor. grype/trivy databases were not reachable from the build environment; advisory snapshot in bomcheck/rules/advisories.json.
 
 ## Policy findings (non-info)
 

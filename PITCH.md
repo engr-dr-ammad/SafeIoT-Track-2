@@ -1,66 +1,53 @@
-# CryptoClaim — 5-minute pitch (v0.6.4)
+# CryptoClaim — 5-minute pitch (v0.7, unified SBOM / CBOM / AI-BOM)
 
-Presenter: Ammad Aslam (sole author). Title slide: "CryptoClaim — Ammad Aslam".
+Presenter: Ammad Aslam (sole author). Video: `pitch/CryptoClaim_Pitch_Video.mp4` (4:17), slides on the official SAFE-IoT template:
+`pitch/CryptoClaim_Pitch_Slides.pptx` / `.pdf`. Slides use acronyms; the narration says every acronym in full.
+Results on screen are labelled LIVE (real output of `scripts/demo_bom.py`) or RECORDED (stored results, Tables 1–12).
 
-Use the official SafeIoT slide template (title, section, dark/light content, two-column layouts).
-One slide per segment; the demo is a screen recording of `python3 scripts/demo.py`. Every result on screen
-is labelled either **LIVE** (executed during the recording) or **RECORDED** (stored result of an earlier run).
-Every number below is in `results/TABLES.md`. Do not add numbers that are not there.
+## 1. CryptoClaim  (title)
 
-## 1. The problem — 0:00–0:35 (title slide → dark content)
-"A Cryptographic Bill of Materials tells buyers and auditors which cryptography a product uses.
-But a CBOM is a claim. For IoT software, what actually runs also depends on configuration,
-library defaults, system policy — even on the contents of a password file."
-On screen: one line of mosquitto.conf, `tls_version tlsv1.2`, and the question "TLS 1.2 only?"
+Hi, I'm Ammad Aslam. This is CryptoClaim, my entry for Track 2 of the Safe Internet of Things Hackathon. It checks whether a device's bills of materials tell the truth.
 
-## 2. The idea — 0:35–1:20 (light content, Figure 1)
-"CryptoClaim checks each CBOM claim against three kinds of evidence: what the software and the
-libraries it actually loads contain; what the running system accepts, with controlled probes; and
-what it actually executes, with the purpose of each operation backed by evidence.
-Every claim gets a verdict — supported, undeclared, contradicted, conflicting — or *unverified*
-when the evidence does not decide. We never turn missing evidence into an assurance."
-Say once: "Others discover cryptography or reconcile repository scans with inventories; our
-contribution is reconciling artifact, live deployment and runtime evidence, per claim, with
-explicit uncertainty."
+## 2. A BOM is a claim  (section)
 
-## 3. Live demo — 1:20–2:35 (screen recording, part 1 of demo.py — LIVE)
-- Broker configured "TLS 1.2, two GCM suites"; the CBOM a careful engineer would write.
-- CryptoClaim runs: 187 controlled probes, ~300 monitored encryptions, ~10 seconds.
-- Result: 25 claims supported — and one UNDECLARED: AES-256-CBC from libssl, with an unknown
-  purpose and one key reused across contexts.
-- (RECORDED, Table 4) "A controlled experiment we ran earlier shows this is TLS session-ticket
-  protection: exactly two ticket encryptions per full TLS 1.3 handshake, one per full TLS 1.2
-  handshake, one decryption per resumption, and none when tickets are off. Not a vulnerability —
-  but a key and algorithm the CBOM never mentions."
+A Software Bill of Materials lists components, a Cryptographic Bill of Materials lists cryptography, and an Artificial Intelligence Bill of Materials lists models. Buyers, auditors and regulators rely on them. But each one is a claim, and almost nobody checks it against the device.
 
-## 4. Security behaviour — 2:35–3:20 (demo part 2 LIVE, part 3 RECORDED)
-- LIVE: device with a nonce counter that resets at boot: 20 repeated key–nonce pairs over three boots;
-  the persisted counter: none. (The earlier prototype saw nothing.)
-- RECORDED (on-screen label "recorded results, not run live"; from experiments/version_change.py):
-  password hashing across releases: "101 PBKDF2 iterations was reported by an audit in 2023;
-  Mosquitto 2.1 raised the default to 20,000. CryptoClaim measures both — and shows that a broker
-  upgraded with its old password file still verifies with 101. Checking the version number would
-  not tell you that."
+## 3. Why verify all three BOMs together  (dark)
 
-## 5. Evidence and honesty — 3:20–4:20 (two-column slide)
-Left: results (all RECORDED). On overlapping TLS assets, our probing agrees with testssl.sh in all nine
-configurations; testssl.sh found one signature scheme outside our candidate list. Ablation: live
-probing finds most configuration discrepancies; runtime evidence finds the cryptography nothing
-else revealed. 17% broker overhead.
-Right: limits. Of 324 declared claims, 64% supported, 3% contradicted, 33% honestly unverified.
-All results so far are development data; [held-out result here once available — report it
-exactly, including failures].
+Errors in one bill hide problems in another. A library missing from the Software Bill of Materials hides its vulnerabilities. An undeclared certificate hides an expired trust anchor. An undocumented model escapes artificial intelligence compliance review. And which cryptography runs depends on configuration, so the live device matters too.
 
-## 6. Impact — 4:20–4:55 (section slide)
-"CryptoClaim drops into the SafeIoT pipeline. After the build, the core experiments run in under
-a minute; the full reproduction from a fresh clone, including three Mosquitto release builds and
-the testssl.sh comparison, takes about five and a half minutes. Manufacturers can run it on every release; auditors can see the evidence behind every
-verdict; buyers can ask for the report alongside the CBOM. We have shown feasibility, not adoption. Trust the CBOM — after you verify it."
+## 4. One framework, one taxonomy  (figure)
+
+CryptoClaim treats every entry as a claim. It unpacks the firmware image and identifies components, dependencies, licenses, certificates, keys, artificial intelligence models and their runtimes. A live stage observes which cryptography the running device really enables and executes. Every finding maps to the Track 2 taxonomy and is either confirmed by evidence, or unverified. Missing evidence is never turned into an assurance.
+
+## 5. An IoT edge gateway  (section)
+
+Here is an edge gateway image built from real components: the Mosquitto broker, OpenSSL, and the Open Neural Network Exchange runtime with two artificial intelligence models. Its manufacturer bills of materials contain thirteen realistic mistakes.
+
+## 6. Live: SBOM, CBOM and AI-BOM in one run  (terminal)
+
+One command checks all three bills against the image and the running broker, in under four seconds. It reports every one of the thirteen mistakes.
+
+## 7. What the manufacturer's BOMs got wrong  (two)
+
+In the software and artificial intelligence bills: the wrong Mosquitto version and hash, a missing C library, wrong licenses, an omitted dependency, an undocumented person-detection model, and an Open Neural Network Exchange model declared to run on TensorFlow Lite. In the cryptographic bill: an expired, self-signed, 1024-bit over-the-air update certificate signed with Secure Hash Algorithm 1, a private key shipped in the image, and an Advanced Encryption Standard key in Cipher Block Chaining mode that only the live stage reveals. It protects session tickets.
+
+## 8. Evaluation  (two)
+
+In our evaluation, CryptoClaim detected 64 of 66 seeded defects with no false positives; the other two were honestly reported as unverifiable versions. Compared with Syft, it identified the three source-built components Syft missed, plus the models and certificates. Evidence of the distributor's security backports removed seven false vulnerability alarms. On the live side, configuration-derived Cryptographic Bills of Materials were wrong in seven to nine of nine broker configurations, and an upgraded broker with old password records still used 101 hashing iterations.
+
+## 9. Honest about limits  (two)
+
+When evidence is missing, findings become unverified, never false confirmations. An encrypted image yields no confirmed finding, and a proprietary binary is flagged as unidentified. All of this is development data, not an accuracy measurement; an independent held-out evaluation is the next step.
+
+## 10. Why unified BOM verification matters  (dark)
+
+One report across all three bills, with the evidence behind every finding, improves supply-chain transparency, security assurance and compliance. Manufacturers can check every release in the Safe Internet of Things pipeline, and auditors, regulators and buyers can treat unverified entries as review items rather than assurances. We have shown feasibility, not adoption.
+
+## 11. Trust the BOM — after you verify it.  (title)
+
+Trust the bill of materials, after you verify it. Thank you.
 
 ## Recording notes
-- Record the demo once in a terminal with a large font; cut waiting time, keep real output.
-- Keep demo.py's LIVE / RECORDED step headers visible; never present part 3 or Table 4 as live.
-- Say "full handshake" whenever you give ticket counts (resumptions add one decryption, not two
-  encryptions).
-- Do not claim: "newly discovered vulnerability", "no other tool does this", "accuracy" (until the
-  held-out evaluation is done).
+- Do not claim: "newly discovered vulnerability", "no other tool does this", "accuracy" (until the held-out evaluation is done).
+- When held-out results exist, replace the last line of slide 9 with them, unchanged.

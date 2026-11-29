@@ -1,0 +1,7 @@
+{
+ "_doc": "Minimum metadata a machine-learning-model component must declare. Paths are dotted CycloneDX 1.6 fields; the guide's 'missing AI model metadata' class is raised for each absent path.",
+ "required": ["name", "version", "supplier", "hashes", "licenses", "modelCard.modelParameters.task", "modelCard.modelParameters.architectureFamily",
+              "modelCard.modelParameters.datasets", "modelCard.modelParameters.inputs", "modelCard.modelParameters.outputs", "modelCard.considerations.useCases"],
+ "format_runtime": {"onnx": ["onnxruntime"], "tflite": ["tensorflow-lite", "tflite-runtime"], "gguf": ["ggml", "llama-cpp-python"],
+                    "keras": ["tensorflow"], "pytorch": ["torch"], "safetensors": ["torch", "onnxruntime"]}
+}

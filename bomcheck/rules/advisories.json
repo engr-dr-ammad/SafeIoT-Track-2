@@ -1,0 +1,28 @@
+{
+ "_doc": "Offline advisory snapshot (2026-11-30). Deliberately small and sourced: online vulnerability databases were not reachable from the build environment. 'No advisory in snapshot' never means 'not vulnerable'. Ranges are upstream versions: introduced <= v < fixed.",
+ "snapshot_date": "2026-11-30",
+ "advisories": [
+  {"id": "CVE-2023-28366", "component": ["mosquitto"], "introduced": "2.0.0", "fixed": "2.0.21", "severity": "high",
+   "summary": "Broker memory leak on crafted packets; further fix shipped in 2.0.21",
+   "source": "https://mosquitto.org/blog/2025/03/version-2-0-21-released/"},
+  {"id": "MOSQ-ECLIPSE-248", "component": ["mosquitto"], "introduced": "2.0.0", "fixed": "2.0.21", "severity": "medium",
+   "summary": "Leak on malicious SUBSCRIBE by authenticated client (eclipse #248, no CVE id published)",
+   "source": "https://mosquitto.org/blog/2025/03/version-2-0-21-released/"},
+  {"id": "CVE-2024-2511", "component": ["openssl", "libssl3", "libssl3t64"], "introduced": "3.0.0", "fixed": "3.0.14", "severity": "low",
+   "summary": "Unbounded memory growth with session handling in TLSv1.3", "source": "https://openssl-library.org/news/vulnerabilities-3.0/"},
+  {"id": "CVE-2024-4603", "component": ["openssl", "libssl3", "libssl3t64"], "introduced": "3.0.0", "fixed": "3.0.14", "severity": "low",
+   "summary": "Excessive time checking DSA keys", "source": "https://www.openssl-library.org/news/fips-cve"},
+  {"id": "CVE-2024-4741", "component": ["openssl", "libssl3", "libssl3t64"], "introduced": "3.0.0", "fixed": "3.0.14", "severity": "low",
+   "summary": "Use after free with SSL_free_buffers", "source": "https://www.openssl-library.org/news/fips-cve"},
+  {"id": "CVE-2024-5535", "component": ["openssl", "libssl3", "libssl3t64"], "introduced": "3.0.0", "fixed": "3.0.15", "severity": "low",
+   "summary": "SSL_select_next_proto buffer overread", "source": "https://www.openssl-library.org/news/fips-cve"},
+  {"id": "CVE-2024-6119", "component": ["openssl", "libssl3", "libssl3t64"], "introduced": "3.0.0", "fixed": "3.0.15", "severity": "moderate",
+   "summary": "Possible denial of service in X.509 name checks", "source": "https://www.openssl-library.org/news/fips-cve"},
+  {"id": "CVE-2024-9143", "component": ["openssl", "libssl3", "libssl3t64"], "introduced": "3.0.0", "fixed": "3.0.16", "severity": "low",
+   "summary": "Low-level GF(2^m) elliptic curve APIs out-of-bounds access", "source": "https://www.openssl-library.org/news/fips-cve"},
+  {"id": "CVE-2024-13176", "component": ["openssl", "libssl3", "libssl3t64"], "introduced": "3.0.0", "fixed": "3.0.16", "severity": "low",
+   "summary": "Timing side channel in ECDSA signature computation", "source": "https://www.openssl-library.org/news/fips-cve"},
+  {"id": "CVE-2025-9232", "component": ["openssl", "libssl3", "libssl3t64"], "introduced": "3.0.16", "fixed": "3.0.18", "severity": "low",
+   "summary": "Out-of-bounds read in HTTP client no_proxy handling", "source": "https://openssl-library.org/news/vulnerabilities-3.2/"}
+ ]
+}

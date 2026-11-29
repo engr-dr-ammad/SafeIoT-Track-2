@@ -1,0 +1,916 @@
+{
+ "A_seeded_defects": {
+  "mutations": [
+   {
+    "class": "missing software component",
+    "operator": "drop_component",
+    "target": "mosquitto",
+    "expected": "MISSING_COMPONENT",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "incorrect component version",
+    "operator": "wrong_version",
+    "target": "mosquitto",
+    "expected": "INCORRECT_VERSION",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "drop_license",
+    "target": "mosquitto",
+    "expected": "LICENSE_MISSING",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "wrong_license",
+    "target": "mosquitto",
+    "expected": "LICENSE_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing software component",
+    "operator": "drop_component",
+    "target": "mosquitto-clients",
+    "expected": "MISSING_COMPONENT",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "incorrect component version",
+    "operator": "wrong_version",
+    "target": "mosquitto-clients",
+    "expected": "INCORRECT_VERSION",
+    "detected": false,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "drop_license",
+    "target": "mosquitto-clients",
+    "expected": "LICENSE_MISSING",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "wrong_license",
+    "target": "mosquitto-clients",
+    "expected": "LICENSE_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing software component",
+    "operator": "drop_component",
+    "target": "libmosquitto",
+    "expected": "MISSING_COMPONENT",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "incorrect component version",
+    "operator": "wrong_version",
+    "target": "libmosquitto",
+    "expected": "INCORRECT_VERSION",
+    "detected": false,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "drop_license",
+    "target": "libmosquitto",
+    "expected": "LICENSE_MISSING",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "wrong_license",
+    "target": "libmosquitto",
+    "expected": "LICENSE_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing software component",
+    "operator": "drop_component",
+    "target": "libssl3t64",
+    "expected": "MISSING_COMPONENT",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "incorrect component version",
+    "operator": "wrong_version",
+    "target": "libssl3t64",
+    "expected": "INCORRECT_VERSION",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "drop_license",
+    "target": "libssl3t64",
+    "expected": "LICENSE_MISSING",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "wrong_license",
+    "target": "libssl3t64",
+    "expected": "LICENSE_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing software component",
+    "operator": "drop_component",
+    "target": "libc6",
+    "expected": "MISSING_COMPONENT",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "incorrect component version",
+    "operator": "wrong_version",
+    "target": "libc6",
+    "expected": "INCORRECT_VERSION",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "drop_license",
+    "target": "libc6",
+    "expected": "LICENSE_MISSING",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "wrong_license",
+    "target": "libc6",
+    "expected": "LICENSE_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing software component",
+    "operator": "drop_component",
+    "target": "onnxruntime",
+    "expected": "MISSING_COMPONENT",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "incorrect component version",
+    "operator": "wrong_version",
+    "target": "onnxruntime",
+    "expected": "INCORRECT_VERSION",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "drop_license",
+    "target": "onnxruntime",
+    "expected": "LICENSE_MISSING",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "wrong or missing license",
+    "operator": "wrong_license",
+    "target": "onnxruntime",
+    "expected": "LICENSE_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "mosquitto->libssl3t64",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "mosquitto->libc6",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "mosquitto-clients->libmosquitto",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "mosquitto-clients->libssl3t64",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "mosquitto-clients->libc6",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "libmosquitto->libssl3t64",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "libmosquitto->libc6",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "libssl3t64->libc6",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared dependency",
+    "operator": "drop_edge",
+    "target": "onnxruntime->libc6",
+    "expected": "UNDECLARED_DEPENDENCY",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "unverifiable provenance claim",
+    "operator": "wrong_hash",
+    "target": "mosquitto",
+    "expected": "PROVENANCE_HASH_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "unverifiable provenance claim",
+    "operator": "phantom_component",
+    "target": "zlib",
+    "expected": "NOT_FOUND_IN_IMAGE",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_model",
+    "target": "sensor_anomaly",
+    "expected": "UNDECLARED_MODEL",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "inconsistent AI model/runtime dependency",
+    "operator": "wrong_runtime",
+    "target": "sensor_anomaly",
+    "expected": "INCONSISTENT_RUNTIME",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "unverifiable provenance claim",
+    "operator": "wrong_model_hash",
+    "target": "sensor_anomaly",
+    "expected": "MODEL_HASH_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:version",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:supplier",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:licenses",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:modelCard.modelParameters.task",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:modelCard.modelParameters.architectureFamily",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:modelCard.modelParameters.datasets",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:modelCard.modelParameters.inputs",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:modelCard.modelParameters.outputs",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "sensor_anomaly:modelCard.considerations.useCases",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_model",
+    "target": "person_detector",
+    "expected": "UNDECLARED_MODEL",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "inconsistent AI model/runtime dependency",
+    "operator": "wrong_runtime",
+    "target": "person_detector",
+    "expected": "INCONSISTENT_RUNTIME",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "unverifiable provenance claim",
+    "operator": "wrong_model_hash",
+    "target": "person_detector",
+    "expected": "MODEL_HASH_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:version",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:supplier",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:licenses",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:modelCard.modelParameters.task",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:modelCard.modelParameters.architectureFamily",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:modelCard.modelParameters.datasets",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:modelCard.modelParameters.inputs",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:modelCard.modelParameters.outputs",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "missing AI model metadata",
+    "operator": "drop_field",
+    "target": "person_detector:modelCard.considerations.useCases",
+    "expected": "MISSING_MODEL_METADATA",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "inconsistent AI model/runtime dependency",
+    "operator": "wrong_runtime_version",
+    "target": "onnxruntime",
+    "expected": "INCONSISTENT_RUNTIME",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared cryptographic asset",
+    "operator": "drop_certificate",
+    "target": "ca",
+    "expected": "CERT_UNDECLARED",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "cryptographic claim contradicted",
+    "operator": "wrong_validity",
+    "target": "ca",
+    "expected": "CERT_CLAIM_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared cryptographic asset",
+    "operator": "drop_certificate",
+    "target": "server",
+    "expected": "CERT_UNDECLARED",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "cryptographic claim contradicted",
+    "operator": "wrong_validity",
+    "target": "server",
+    "expected": "CERT_CLAIM_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "undeclared cryptographic asset",
+    "operator": "drop_certificate",
+    "target": "ota",
+    "expected": "CERT_UNDECLARED",
+    "detected": true,
+    "side_effects": []
+   },
+   {
+    "class": "cryptographic claim contradicted",
+    "operator": "wrong_validity",
+    "target": "ota",
+    "expected": "CERT_CLAIM_MISMATCH",
+    "detected": true,
+    "side_effects": []
+   }
+  ],
+  "per_class": {
+   "missing software component": {
+    "applied": 6,
+    "detected": 6,
+    "side_effects": 0
+   },
+   "incorrect component version": {
+    "applied": 6,
+    "detected": 4,
+    "side_effects": 0
+   },
+   "wrong or missing license": {
+    "applied": 12,
+    "detected": 12,
+    "side_effects": 0
+   },
+   "undeclared dependency": {
+    "applied": 9,
+    "detected": 9,
+    "side_effects": 0
+   },
+   "unverifiable provenance claim": {
+    "applied": 4,
+    "detected": 4,
+    "side_effects": 0
+   },
+   "missing AI model metadata": {
+    "applied": 20,
+    "detected": 20,
+    "side_effects": 0
+   },
+   "inconsistent AI model/runtime dependency": {
+    "applied": 3,
+    "detected": 3,
+    "side_effects": 0
+   },
+   "undeclared cryptographic asset": {
+    "applied": 3,
+    "detected": 3,
+    "side_effects": 0
+   },
+   "cryptographic claim contradicted": {
+    "applied": 3,
+    "detected": 3,
+    "side_effects": 0
+   }
+  },
+  "correct_bom_declaration_false_positives": [],
+  "device_level": {
+   "expected": {
+    "VULNERABLE_COMPONENT|mosquitto": 2,
+    "CERT_EXPIRED|etc/ota/ota_signing.crt": 1,
+    "CERT_SELF_SIGNED|etc/ota/ota_signing.crt": 1,
+    "WEAK_KEY|etc/ota/ota_signing.crt": 1,
+    "DEPRECATED_PRIMITIVE|etc/ota/ota_signing.crt": 1,
+    "PRIVATE_KEY_IN_IMAGE|etc/mosquitto/certs/server.key": 1
+   },
+   "found": {
+    "VULNERABLE_COMPONENT|mosquitto": 2,
+    "CERT_EXPIRED|etc/ota/ota_signing.crt": 1,
+    "CERT_SELF_SIGNED|etc/ota/ota_signing.crt": 1,
+    "WEAK_KEY|etc/ota/ota_signing.crt": 1,
+    "DEPRECATED_PRIMITIVE|etc/ota/ota_signing.crt": 1,
+    "PRIVATE_KEY_IN_IMAGE|etc/mosquitto/certs/server.key": 1
+   },
+   "all_expected_found": true,
+   "unexpected": []
+  },
+  "negative_controls_violated": {
+   "CA certificate flagged self-signed": false,
+   "valid server certificate flagged": false,
+   "OpenSSL CVEs reported vulnerable despite backports": false
+  },
+  "abstentions_on_correct_boms": {
+   "VERSION_UNVERIFIABLE": 2,
+   "UNVERIFIABLE_PROVENANCE": 2
+  }
+ },
+ "B_variants": {
+  "tarball": {
+   "extraction": "extracted",
+   "steps": [
+    "tar"
+   ],
+   "warnings": [],
+   "seconds": 0.42,
+   "components_with_version": [
+    "libc6",
+    "libssl3t64",
+    "mosquitto",
+    "onnxruntime"
+   ],
+   "new_confirmed": [],
+   "new_unverified": [],
+   "lost": []
+  },
+  "stripped_binaries": {
+   "extraction": "extracted",
+   "steps": [
+    "carved squashfs at offset 64",
+    "squashfs"
+   ],
+   "warnings": [],
+   "seconds": 0.27,
+   "components_with_version": [
+    "libc6",
+    "libssl3t64",
+    "mosquitto",
+    "onnxruntime"
+   ],
+   "new_confirmed": [
+    [
+     "PROVENANCE_HASH_MISMATCH",
+     "mosquitto"
+    ]
+   ],
+   "new_unverified": [],
+   "lost": []
+  },
+  "no_package_db_or_docs": {
+   "extraction": "extracted",
+   "steps": [
+    "carved squashfs at offset 64",
+    "squashfs"
+   ],
+   "warnings": [],
+   "seconds": 0.24,
+   "components_with_version": [
+    "mosquitto",
+    "onnxruntime"
+   ],
+   "new_confirmed": [],
+   "new_unverified": [
+    [
+     "NOT_FOUND_IN_IMAGE",
+     "libc6"
+    ],
+    [
+     "NOT_FOUND_IN_IMAGE",
+     "libssl3t64"
+    ],
+    [
+     "UNIDENTIFIED_BINARY",
+     "usr/lib/x86_64-linux-gnu/libc.so.6"
+    ],
+    [
+     "UNIDENTIFIED_BINARY",
+     "usr/lib/x86_64-linux-gnu/libcrypto.so.3"
+    ],
+    [
+     "UNIDENTIFIED_BINARY",
+     "usr/lib/x86_64-linux-gnu/libm.so.6"
+    ],
+    [
+     "UNIDENTIFIED_BINARY",
+     "usr/lib/x86_64-linux-gnu/libssl.so.3"
+    ]
+   ],
+   "lost": [
+    [
+     "PATCHED_BY_DISTRIBUTOR",
+     "libssl3t64"
+    ]
+   ]
+  },
+  "proprietary_binary": {
+   "extraction": "extracted",
+   "steps": [
+    "carved squashfs at offset 64",
+    "squashfs"
+   ],
+   "warnings": [],
+   "seconds": 0.25,
+   "components_with_version": [
+    "libc6",
+    "libssl3t64",
+    "mosquitto",
+    "onnxruntime"
+   ],
+   "new_confirmed": [],
+   "new_unverified": [
+    [
+     "UNIDENTIFIED_BINARY",
+     "usr/sbin/vendor_agent"
+    ]
+   ],
+   "lost": []
+  },
+  "encrypted_image": {
+   "extraction": "unverifiable",
+   "steps": [
+    "carved gzip at offset 4870251"
+   ],
+   "warnings": [
+    "no supported container found; entropy 8.00 bits/byte (consistent with encryption or compression; encrypted firmware cannot be analysed)"
+   ],
+   "seconds": 0.11,
+   "components_with_version": [],
+   "new_confirmed": [],
+   "new_unverified": [],
+   "lost": [
+    [
+     "CERT_EXPIRED",
+     "etc/ota/ota_signing.crt"
+    ],
+    [
+     "CERT_SELF_SIGNED",
+     "etc/ota/ota_signing.crt"
+    ],
+    [
+     "DEPRECATED_PRIMITIVE",
+     "etc/ota/ota_signing.crt"
+    ],
+    [
+     "PATCHED_BY_DISTRIBUTOR",
+     "libssl3t64"
+    ],
+    [
+     "PRIVATE_KEY_IN_IMAGE",
+     "etc/mosquitto/certs/server.key"
+    ],
+    [
+     "UNVERIFIABLE_PROVENANCE",
+     "person_detector"
+    ],
+    [
+     "UNVERIFIABLE_PROVENANCE",
+     "sensor_anomaly"
+    ],
+    [
+     "VERSION_UNVERIFIABLE",
+     "libmosquitto"
+    ],
+    [
+     "VERSION_UNVERIFIABLE",
+     "mosquitto-clients"
+    ],
+    [
+     "VULNERABLE_COMPONENT",
+     "mosquitto"
+    ],
+    [
+     "WEAK_KEY",
+     "etc/ota/ota_signing.crt"
+    ]
+   ]
+  }
+ },
+ "C_baselines": {
+  "syft": {
+   "version": "1.18.1",
+   "seconds": 1.3,
+   "components": {
+    "libc6": "2.39-0ubuntu8.12",
+    "libssl3t64": "3.0.13-0ubuntu3.16",
+    "onnxruntime": "1.29.0",
+    "example-gw": "4.2"
+   },
+   "ground_truth": {
+    "mosquitto": {
+     "truth": "2.0.20",
+     "syft": null,
+     "bomcheck": "2.0.20"
+    },
+    "mosquitto-clients": {
+     "truth": "2.0.20",
+     "syft": null,
+     "bomcheck": null
+    },
+    "libmosquitto": {
+     "truth": "2.0.20",
+     "syft": null,
+     "bomcheck": null
+    },
+    "libssl3t64": {
+     "truth": "3.0.13-0ubuntu3.16",
+     "syft": "3.0.13-0ubuntu3.16",
+     "bomcheck": "3.0.13-0ubuntu3.16"
+    },
+    "libc6": {
+     "truth": "2.39-0ubuntu8.12",
+     "syft": "2.39-0ubuntu8.12",
+     "bomcheck": "2.39-0ubuntu8.12"
+    },
+    "onnxruntime": {
+     "truth": "1.29.0",
+     "syft": "1.29.0",
+     "bomcheck": "1.29.0"
+    }
+   },
+   "models_reported": [],
+   "certificates_reported": []
+  },
+  "vulnerability_matching": {
+   "naive_version_only": [
+    [
+     "libssl3t64",
+     "CVE-2024-2511"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-4603"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-4741"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-5535"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-6119"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-9143"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-13176"
+    ],
+    [
+     "mosquitto",
+     "CVE-2023-28366"
+    ],
+    [
+     "mosquitto",
+     "MOSQ-ECLIPSE-248"
+    ]
+   ],
+   "with_backport_evidence": [
+    [
+     "libssl3t64",
+     "CVE-2024-2511",
+     "patched_by_distributor"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-4603",
+     "patched_by_distributor"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-4741",
+     "patched_by_distributor"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-5535",
+     "patched_by_distributor"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-6119",
+     "patched_by_distributor"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-9143",
+     "patched_by_distributor"
+    ],
+    [
+     "libssl3t64",
+     "CVE-2024-13176",
+     "patched_by_distributor"
+    ],
+    [
+     "mosquitto",
+     "CVE-2023-28366",
+     "vulnerable"
+    ],
+    [
+     "mosquitto",
+     "MOSQ-ECLIPSE-248",
+     "vulnerable"
+    ]
+   ],
+   "note": "grype/trivy databases were not reachable from the build environment; advisory snapshot in bomcheck/rules/advisories.json"
+  }
+ },
+ "seconds": 6.5
+}

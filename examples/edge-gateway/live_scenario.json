@@ -1,0 +1,4 @@
+{
+ "description": "Live run of the image's Mosquitto configuration (etc/mosquitto/mosquitto.conf) under the CryptoClaim verifier. Certificates and listener are supplied by the harness.",
+ "mosquitto_conf": {"tls_version": "tlsv1.2", "ciphers": "ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384"}
+}

@@ -1,0 +1,122 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:a50fdaa4-0487-5a96-8932-bbbc90affc2e",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-11-30T00:00:00Z",
+  "component": {
+   "type": "firmware",
+   "name": "edge-gateway",
+   "version": "4.2",
+   "bom-ref": "edge-gateway"
+  },
+  "supplier": {
+   "name": "Example Devices Ltd"
+  }
+ },
+ "components": [
+  {
+   "type": "application",
+   "bom-ref": "mosquitto",
+   "name": "mosquitto",
+   "version": "2.0.18",
+   "purl": "pkg:generic/eclipse/mosquitto@2.0.18",
+   "licenses": [
+    {
+     "expression": "EPL-2.0 OR BSD-3-Clause"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9f2c000000000000000000000000000000000000000000000000000000000000"
+    }
+   ]
+  },
+  {
+   "type": "application",
+   "bom-ref": "mosquitto-clients",
+   "name": "mosquitto-clients",
+   "version": "2.0.20",
+   "purl": "pkg:generic/eclipse/mosquitto-clients@2.0.20",
+   "licenses": [
+    {
+     "expression": "EPL-2.0 OR BSD-3-Clause"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libmosquitto",
+   "name": "libmosquitto",
+   "version": "2.0.20",
+   "purl": "pkg:generic/eclipse/libmosquitto@2.0.20",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libssl3t64",
+   "name": "libssl3t64",
+   "version": "3.0.13-0ubuntu3.16",
+   "purl": "pkg:deb/ubuntu/libssl3t64@3.0.13-0ubuntu3.16?arch=amd64",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "onnxruntime",
+   "name": "onnxruntime",
+   "version": "1.29.0",
+   "purl": "pkg:pypi/onnxruntime@1.29.0"
+  },
+  {
+   "type": "application",
+   "bom-ref": "busybox",
+   "name": "busybox",
+   "version": "1.36.1",
+   "purl": "pkg:generic/busybox@1.36.1",
+   "licenses": [
+    {
+     "license": {
+      "id": "GPL-2.0-only"
+     }
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "libmosquitto",
+   "dependsOn": [
+    "libssl3t64"
+   ]
+  },
+  {
+   "ref": "libssl3t64",
+   "dependsOn": []
+  },
+  {
+   "ref": "mosquitto",
+   "dependsOn": []
+  },
+  {
+   "ref": "mosquitto-clients",
+   "dependsOn": [
+    "libmosquitto",
+    "libssl3t64"
+   ]
+  },
+  {
+   "ref": "onnxruntime",
+   "dependsOn": []
+  }
+ ]
+}

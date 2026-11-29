@@ -147,3 +147,34 @@ experiment plumbing and wording only:
 43. authorship: sole author Ammad Aslam (paper, README, LICENSE, pitch); AI Assistance Declaration
     added to paper and README. Pitch: "manufacturers *can* run it on every release" (feasibility,
     not adoption).
+
+# v0.7 (unified SBOM / CBOM / AI-BOM verification; CBOM verifier unchanged)
+Prompted by the detailed Track 2 requirements (unified SBOM, CBOM, AI-BOM framework). The ten
+core CryptoClaim verifier files are still byte-identical to v0.6.1; everything new is a separate
+package (`bomcheck/`) that calls the verifier.
+44. bomcheck: firmware unpacking (dir/tar/zip/cpio/SquashFS, magic-number carving behind vendor
+    headers, entropy report for unknown/encrypted images, path-traversal checks); component
+    identification (dpkg records, Python metadata, data-driven binary classifiers, ELF DT_NEEDED
+    dependency edges, unowned ELF files); license detection (SPDX signatures); advisory matching by
+    version range with distributor-backport evidence from package changelogs; certificate and key
+    checks (expiry, verified self-signature, weak keys, deprecated hashes; CBOM certificate claims);
+    AI model detection (ONNX, TFLite, GGUF, safetensors, PyTorch, Keras) and runtimes; AI-BOM checks
+    (undeclared/missing models, hash, required model-card fields, model/runtime consistency);
+    unified JSON/Markdown report with the Track 2 taxonomy (docs/TAXONOMY.md); CLI.
+45. Live CBOM bridge (bomcheck/cbom_live.py) runs the frozen verifier and maps verdicts and policy
+    findings; it records that the live broker is the same binary as the image's (SHA-256).
+46. Example: edge-gateway image built from real components (Mosquitto 2.0.20, Ubuntu OpenSSL 3.0.13
+    and libc with package records, ONNX Runtime 1.29.0, two ONNX models, certificates incl. an
+    expired SHA-1 RSA-1024 OTA certificate); correct and manufacturer BOMs (13 seeded errors).
+47. Evaluation (experiments/bom_eval.py, Tables 10-12): 64/66 seeded defects, 0 side effects, 0
+    declaration FPs on correct BOMs, all device-level issues found; variants (tarball, stripped,
+    no docs, proprietary binary, encrypted); Syft 1.18.1 baseline; version-only vs backport-aware
+    vulnerability matching (9 vs 2 + 7 patched). Grype/Trivy databases were unreachable.
+48. Found during development and fixed before the evaluation: CryptoClaim marks CBOM certificate
+    assets unsupported (now verified by bomcheck.certs, duplicates suppressed); random bytes in an
+    encrypted image matched the gzip magic (carving now treats decode errors as no stream); an
+    unknown binary would have gone unreported (UNIDENTIFIED_BINARY added); policy findings for
+    iterations/nonce reuse were mis-mapped to 'deprecated primitive' (WEAK_PARAMETER,
+    UNSAFE_CRYPTO_USE added).
+49. Paper restructured for the unified framework (5 pages incl. references and appendix with stand-in
+    fonts); pitch rebuilt (11 slides, 4:17, narration without acronyms); docs/EXTENDING.md.

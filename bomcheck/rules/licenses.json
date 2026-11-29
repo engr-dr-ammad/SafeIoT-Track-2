@@ -1,0 +1,10 @@
+{
+ "_doc": "License-text signatures -> SPDX identifiers. A file matching several signatures yields an OR expression in signature order. Unknown text is reported as unverifiable, never guessed.",
+ "signatures": [
+  ["Eclipse Public License - v 2.0", "EPL-2.0"], ["Eclipse Public License 2.0", "EPL-2.0"],
+  ["Eclipse Distribution License - v 1.0", "BSD-3-Clause"], ["Eclipse Distribution License 1.0", "BSD-3-Clause"],
+  ["Apache License", "Apache-2.0"], ["MIT License", "MIT"], ["Permission is hereby granted, free of charge", "MIT"],
+  ["GNU LESSER GENERAL PUBLIC LICENSE", "LGPL-2.1-or-later"], ["GNU Lesser General Public License", "LGPL-2.1-or-later"],
+  ["GNU GENERAL PUBLIC LICENSE", "GPL-2.0-or-later"], ["BSD 3-Clause", "BSD-3-Clause"]
+ ]
+}

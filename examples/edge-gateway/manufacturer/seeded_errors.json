@@ -1,0 +1,67 @@
+[
+ {
+  "bom": "SBOM",
+  "code": "INCORRECT_VERSION",
+  "error": "mosquitto declared 2.0.18, image ships 2.0.20"
+ },
+ {
+  "bom": "SBOM",
+  "code": "PROVENANCE_HASH_MISMATCH",
+  "error": "mosquitto hash is from another build"
+ },
+ {
+  "bom": "SBOM",
+  "code": "MISSING_COMPONENT",
+  "error": "libc6 omitted"
+ },
+ {
+  "bom": "SBOM",
+  "code": "LICENSE_MISSING",
+  "error": "onnxruntime has no license"
+ },
+ {
+  "bom": "SBOM",
+  "code": "LICENSE_MISMATCH",
+  "error": "libmosquitto declared MIT (is EPL-2.0 OR BSD-3-Clause)"
+ },
+ {
+  "bom": "SBOM",
+  "code": "UNDECLARED_DEPENDENCY",
+  "error": "mosquitto -> libssl3t64 edge omitted"
+ },
+ {
+  "bom": "SBOM",
+  "code": "NOT_FOUND_IN_IMAGE",
+  "error": "busybox declared but not shipped (copied from an older product SBOM)"
+ },
+ {
+  "bom": "AIBOM",
+  "code": "UNDECLARED_MODEL",
+  "error": "person_detector model not declared"
+ },
+ {
+  "bom": "AIBOM",
+  "code": "INCONSISTENT_RUNTIME",
+  "error": "sensor_anomaly (ONNX) declared to run on TensorFlow Lite"
+ },
+ {
+  "bom": "AIBOM",
+  "code": "MISSING_MODEL_METADATA",
+  "error": "sensor_anomaly lacks datasets and use cases"
+ },
+ {
+  "bom": "CBOM",
+  "code": "CERT_UNDECLARED",
+  "error": "OTA signing certificate not declared"
+ },
+ {
+  "bom": "CBOM",
+  "code": "CERT_CLAIM_MISMATCH",
+  "error": "server certificate validity overstated"
+ },
+ {
+  "bom": "CBOM",
+  "code": "CBOM_UNDECLARED",
+  "error": "documentation-derived CBOM omits AES-256-CBC (session-ticket protection): only live evidence reveals it"
+ }
+]

@@ -1,0 +1,800 @@
+{
+ "tool": "bomcheck",
+ "generated": "2026-11-29T23:43:24+00:00",
+ "device": "edge-gateway",
+ "extraction": {
+  "image": "examples/edge-gateway/build/firmware.bin",
+  "steps": [
+   "carved squashfs at offset 64",
+   "squashfs"
+  ],
+  "warnings": [],
+  "status": "extracted",
+  "sha256": "285331ef012af57ca472685802c1d9f040a9bf635d2dc03adf0a7f0470ca5a4d",
+  "size": 15761472
+ },
+ "inputs": {
+  "sbom": "examples/edge-gateway/manufacturer/sbom.json",
+  "cbom": "examples/edge-gateway/manufacturer/cbom.json",
+  "aibom": "examples/edge-gateway/manufacturer/aibom.json",
+  "endpoint": null
+ },
+ "summary": {
+  "AIBOM:CONFIRMED": 3,
+  "AIBOM:UNVERIFIED": 1,
+  "CBOM:CONFIRMED": 8,
+  "CBOM:UNVERIFIED": 3,
+  "SBOM:CONFIRMED": 8,
+  "SBOM:INFO": 7,
+  "SBOM:UNVERIFIED": 3
+ },
+ "confirmed_by_taxonomy": {
+  "cryptographic claim contradicted": 1,
+  "deprecated cryptographic primitive": 1,
+  "expired or self-signed certificate": 2,
+  "inconsistent AI model/runtime dependency": 1,
+  "incorrect component version": 1,
+  "missing AI model metadata": 2,
+  "missing software component": 1,
+  "undeclared cryptographic asset": 3,
+  "undeclared dependency": 1,
+  "unverifiable provenance claim": 1,
+  "vulnerable component": 2,
+  "weak key size": 1,
+  "wrong or missing license information": 2
+ },
+ "findings": [
+  {
+   "code": "INCORRECT_VERSION",
+   "taxonomy": "incorrect component version",
+   "bom": "SBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "mosquitto",
+   "declared": "2.0.18",
+   "observed": "2.0.20",
+   "evidence": [
+    "classifier mosquitto matched usr/sbin/mosquitto",
+    "version string in usr/sbin/mosquitto"
+   ],
+   "detail": ""
+  },
+  {
+   "code": "PROVENANCE_HASH_MISMATCH",
+   "taxonomy": "unverifiable provenance claim",
+   "bom": "SBOM",
+   "status": "CONFIRMED",
+   "severity": "high",
+   "subject": "mosquitto",
+   "declared": "9f2c000000000000\u2026",
+   "observed": "3856ac819e8c3961\u2026",
+   "evidence": [
+    "usr/sbin/mosquitto"
+   ],
+   "detail": ""
+  },
+  {
+   "code": "VERSION_UNVERIFIABLE",
+   "taxonomy": "unverifiable provenance claim",
+   "bom": "SBOM",
+   "status": "UNVERIFIED",
+   "severity": "low",
+   "subject": "mosquitto-clients",
+   "declared": "2.0.20",
+   "observed": null,
+   "evidence": [
+    "classifier mosquitto-clients matched usr/bin/mosquitto_passwd",
+    "classifier mosquitto-clients matched usr/bin/mosquitto_pub"
+   ],
+   "detail": "no version evidence (e.g. library without package metadata or version string)"
+  },
+  {
+   "code": "VERSION_UNVERIFIABLE",
+   "taxonomy": "unverifiable provenance claim",
+   "bom": "SBOM",
+   "status": "UNVERIFIED",
+   "severity": "low",
+   "subject": "libmosquitto",
+   "declared": "2.0.20",
+   "observed": null,
+   "evidence": [
+    "classifier libmosquitto matched usr/lib/libmosquitto.so.1"
+   ],
+   "detail": "no version evidence (e.g. library without package metadata or version string)"
+  },
+  {
+   "code": "LICENSE_MISMATCH",
+   "taxonomy": "wrong or missing license information",
+   "bom": "SBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "libmosquitto",
+   "declared": "MIT",
+   "observed": "EPL-2.0 OR BSD-3-Clause",
+   "evidence": [
+    "usr/share/licenses/mosquitto/LICENSE.txt"
+   ],
+   "detail": ""
+  },
+  {
+   "code": "LICENSE_MISSING",
+   "taxonomy": "wrong or missing license information",
+   "bom": "SBOM",
+   "status": "CONFIRMED",
+   "severity": "low",
+   "subject": "onnxruntime",
+   "declared": null,
+   "observed": "MIT",
+   "evidence": [
+    "opt/edge-ai/lib/python/onnxruntime-1.29.0.dist-info"
+   ],
+   "detail": ""
+  },
+  {
+   "code": "NOT_FOUND_IN_IMAGE",
+   "taxonomy": "unverifiable provenance claim",
+   "bom": "SBOM",
+   "status": "UNVERIFIED",
+   "severity": "low",
+   "subject": "busybox",
+   "declared": "1.36.1",
+   "observed": null,
+   "evidence": [],
+   "detail": "declared component has no evidence in the extracted image (not treated as proof of absence)"
+  },
+  {
+   "code": "MISSING_COMPONENT",
+   "taxonomy": "missing software component",
+   "bom": "SBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "libc6",
+   "declared": null,
+   "observed": "2.39-0ubuntu8.12",
+   "evidence": [
+    "var/lib/dpkg/status",
+    "usr/lib/x86_64-linux-gnu/libc.so.6"
+   ],
+   "detail": ""
+  },
+  {
+   "code": "UNDECLARED_DEPENDENCY",
+   "taxonomy": "undeclared dependency",
+   "bom": "SBOM",
+   "status": "CONFIRMED",
+   "severity": "low",
+   "subject": "mosquitto -> libssl3t64",
+   "declared": null,
+   "observed": "mosquitto needs libssl3t64",
+   "evidence": [
+    "ELF DT_NEEDED of mosquitto"
+   ],
+   "detail": ""
+  },
+  {
+   "code": "PATCHED_BY_DISTRIBUTOR",
+   "taxonomy": "vulnerable component (backport evidence)",
+   "bom": "SBOM",
+   "status": "INFO",
+   "severity": "info",
+   "subject": "libssl3t64",
+   "declared": null,
+   "observed": "3.0.13-0ubuntu3.16",
+   "evidence": [
+    "package changelog lists CVE-2024-2511"
+   ],
+   "detail": "CVE-2024-2511 affects upstream 3.0.13 but the distributor backported the fix"
+  },
+  {
+   "code": "PATCHED_BY_DISTRIBUTOR",
+   "taxonomy": "vulnerable component (backport evidence)",
+   "bom": "SBOM",
+   "status": "INFO",
+   "severity": "info",
+   "subject": "libssl3t64",
+   "declared": null,
+   "observed": "3.0.13-0ubuntu3.16",
+   "evidence": [
+    "package changelog lists CVE-2024-4603"
+   ],
+   "detail": "CVE-2024-4603 affects upstream 3.0.13 but the distributor backported the fix"
+  },
+  {
+   "code": "PATCHED_BY_DISTRIBUTOR",
+   "taxonomy": "vulnerable component (backport evidence)",
+   "bom": "SBOM",
+   "status": "INFO",
+   "severity": "info",
+   "subject": "libssl3t64",
+   "declared": null,
+   "observed": "3.0.13-0ubuntu3.16",
+   "evidence": [
+    "package changelog lists CVE-2024-4741"
+   ],
+   "detail": "CVE-2024-4741 affects upstream 3.0.13 but the distributor backported the fix"
+  },
+  {
+   "code": "PATCHED_BY_DISTRIBUTOR",
+   "taxonomy": "vulnerable component (backport evidence)",
+   "bom": "SBOM",
+   "status": "INFO",
+   "severity": "info",
+   "subject": "libssl3t64",
+   "declared": null,
+   "observed": "3.0.13-0ubuntu3.16",
+   "evidence": [
+    "package changelog lists CVE-2024-5535"
+   ],
+   "detail": "CVE-2024-5535 affects upstream 3.0.13 but the distributor backported the fix"
+  },
+  {
+   "code": "PATCHED_BY_DISTRIBUTOR",
+   "taxonomy": "vulnerable component (backport evidence)",
+   "bom": "SBOM",
+   "status": "INFO",
+   "severity": "info",
+   "subject": "libssl3t64",
+   "declared": null,
+   "observed": "3.0.13-0ubuntu3.16",
+   "evidence": [
+    "package changelog lists CVE-2024-6119"
+   ],
+   "detail": "CVE-2024-6119 affects upstream 3.0.13 but the distributor backported the fix"
+  },
+  {
+   "code": "PATCHED_BY_DISTRIBUTOR",
+   "taxonomy": "vulnerable component (backport evidence)",
+   "bom": "SBOM",
+   "status": "INFO",
+   "severity": "info",
+   "subject": "libssl3t64",
+   "declared": null,
+   "observed": "3.0.13-0ubuntu3.16",
+   "evidence": [
+    "package changelog lists CVE-2024-9143"
+   ],
+   "detail": "CVE-2024-9143 affects upstream 3.0.13 but the distributor backported the fix"
+  },
+  {
+   "code": "PATCHED_BY_DISTRIBUTOR",
+   "taxonomy": "vulnerable component (backport evidence)",
+   "bom": "SBOM",
+   "status": "INFO",
+   "severity": "info",
+   "subject": "libssl3t64",
+   "declared": null,
+   "observed": "3.0.13-0ubuntu3.16",
+   "evidence": [
+    "package changelog lists CVE-2024-13176"
+   ],
+   "detail": "CVE-2024-13176 affects upstream 3.0.13 but the distributor backported the fix"
+  },
+  {
+   "code": "VULNERABLE_COMPONENT",
+   "taxonomy": "vulnerable component",
+   "bom": "SBOM",
+   "status": "CONFIRMED",
+   "severity": "high",
+   "subject": "mosquitto",
+   "declared": null,
+   "observed": "2.0.20",
+   "evidence": [
+    "https://mosquitto.org/blog/2025/03/version-2-0-21-released/"
+   ],
+   "detail": "CVE-2023-28366: Broker memory leak on crafted packets; further fix shipped in 2.0.21 (fixed in 2.0.21)"
+  },
+  {
+   "code": "VULNERABLE_COMPONENT",
+   "taxonomy": "vulnerable component",
+   "bom": "SBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "mosquitto",
+   "declared": null,
+   "observed": "2.0.20",
+   "evidence": [
+    "https://mosquitto.org/blog/2025/03/version-2-0-21-released/"
+   ],
+   "detail": "MOSQ-ECLIPSE-248: Leak on malicious SUBSCRIBE by authenticated client (eclipse #248, no CVE id published) (fixed in 2.0.21)"
+  },
+  {
+   "code": "MISSING_MODEL_METADATA",
+   "taxonomy": "missing AI model metadata",
+   "bom": "AIBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "sensor_anomaly",
+   "declared": null,
+   "observed": "modelCard.modelParameters.datasets, modelCard.considerations.useCases",
+   "evidence": [],
+   "detail": "2 required field(s) absent"
+  },
+  {
+   "code": "INCONSISTENT_RUNTIME",
+   "taxonomy": "inconsistent AI model/runtime dependency",
+   "bom": "AIBOM",
+   "status": "CONFIRMED",
+   "severity": "high",
+   "subject": "sensor_anomaly",
+   "declared": "tensorflow-lite",
+   "observed": "onnx model needs onnxruntime",
+   "evidence": [
+    "opt/edge-ai/models/sensor_anomaly.onnx"
+   ],
+   "detail": "declared runtime cannot execute this model format"
+  },
+  {
+   "code": "UNVERIFIABLE_PROVENANCE",
+   "taxonomy": "unverifiable provenance claim",
+   "bom": "AIBOM",
+   "status": "UNVERIFIED",
+   "severity": "info",
+   "subject": "sensor_anomaly",
+   "declared": "supplier",
+   "observed": null,
+   "evidence": [],
+   "detail": "training-data and supplier claims cannot be checked from device evidence"
+  },
+  {
+   "code": "UNDECLARED_MODEL",
+   "taxonomy": "missing AI model metadata",
+   "bom": "AIBOM",
+   "status": "CONFIRMED",
+   "severity": "high",
+   "subject": "opt/edge-ai/models/person_detector.onnx",
+   "declared": null,
+   "observed": "onnx model, 8895 bytes, producer edge-gateway-build",
+   "evidence": [
+    "opt/edge-ai/models/person_detector.onnx"
+   ],
+   "detail": "AI model on the device is not in the AI-BOM"
+  },
+  {
+   "code": "CERT_EXPIRED",
+   "taxonomy": "expired or self-signed certificate",
+   "bom": "CBOM",
+   "status": "CONFIRMED",
+   "severity": "high",
+   "subject": "etc/ota/ota_signing.crt",
+   "declared": null,
+   "observed": "notAfter 2024-01-01",
+   "evidence": [
+    "etc/ota/ota_signing.crt"
+   ],
+   "detail": "O=Example Devices Ltd,CN=ota-signing"
+  },
+  {
+   "code": "CERT_SELF_SIGNED",
+   "taxonomy": "expired or self-signed certificate",
+   "bom": "CBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "etc/ota/ota_signing.crt",
+   "declared": null,
+   "observed": "O=Example Devices Ltd,CN=ota-signing",
+   "evidence": [
+    "etc/ota/ota_signing.crt"
+   ],
+   "detail": "self-signed end-entity certificate: no third-party trust anchor"
+  },
+  {
+   "code": "WEAK_KEY",
+   "taxonomy": "weak key size",
+   "bom": "CBOM",
+   "status": "CONFIRMED",
+   "severity": "high",
+   "subject": "etc/ota/ota_signing.crt",
+   "declared": null,
+   "observed": "RSA-1024",
+   "evidence": [
+    "etc/ota/ota_signing.crt"
+   ],
+   "detail": "below NIST SP 800-131A minimum (RSA 2048, EC 224)"
+  },
+  {
+   "code": "DEPRECATED_PRIMITIVE",
+   "taxonomy": "deprecated cryptographic primitive",
+   "bom": "CBOM",
+   "status": "CONFIRMED",
+   "severity": "high",
+   "subject": "etc/ota/ota_signing.crt",
+   "declared": null,
+   "observed": "sha1 signature",
+   "evidence": [
+    "etc/ota/ota_signing.crt"
+   ],
+   "detail": "certificate signed with a deprecated hash"
+  },
+  {
+   "code": "PRIVATE_KEY_IN_IMAGE",
+   "taxonomy": "undeclared cryptographic asset",
+   "bom": "CBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "etc/mosquitto/certs/server.key",
+   "declared": null,
+   "observed": "unencrypted private key",
+   "evidence": [
+    "etc/mosquitto/certs/server.key"
+   ],
+   "detail": "device-unique keys belong in protected storage; a key shipped in every image is shared by all devices"
+  },
+  {
+   "code": "CERT_CLAIM_MISMATCH",
+   "taxonomy": "cryptographic claim contradicted",
+   "bom": "CBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "server certificate",
+   "declared": "notValidAfter 2030-12-31",
+   "observed": "notAfter 2028-11-29",
+   "evidence": [
+    "etc/mosquitto/certs/server.crt"
+   ],
+   "detail": ""
+  },
+  {
+   "code": "CERT_UNDECLARED",
+   "taxonomy": "undeclared cryptographic asset",
+   "bom": "CBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "etc/ota/ota_signing.crt",
+   "declared": null,
+   "observed": "O=Example Devices Ltd,CN=ota-signing",
+   "evidence": [
+    "etc/ota/ota_signing.crt"
+   ],
+   "detail": "certificate present but not declared in the CBOM"
+  },
+  {
+   "code": "CBOM_UNDECLARED",
+   "taxonomy": "undeclared cryptographic asset",
+   "bom": "CBOM",
+   "status": "UNVERIFIED",
+   "severity": "low",
+   "subject": "alg:AES-128-GCM",
+   "declared": null,
+   "observed": "used, purpose unknown",
+   "evidence": [
+    "E=unknown",
+    "X=executed",
+    "P_lib=present",
+    "used with unknown purpose (no API-usage signature, e.g. single-record context); a declared, enabled suite would explain it only if this were record protection - manual review"
+   ],
+   "detail": "needs manual review"
+  },
+  {
+   "code": "CBOM_UNDECLARED",
+   "taxonomy": "undeclared cryptographic asset",
+   "bom": "CBOM",
+   "status": "CONFIRMED",
+   "severity": "medium",
+   "subject": "alg:AES-256-CBC",
+   "declared": null,
+   "observed": "enabled/executed",
+   "evidence": [
+    "E=unknown",
+    "X=executed",
+    "P_lib=present",
+    "purpose unknown and no declared, enabled claim implies this algorithm",
+    "cross-context key reuse (libssl.so.3)"
+   ],
+   "detail": ""
+  },
+  {
+   "code": "CBOM_UNDECLARED",
+   "taxonomy": "undeclared cryptographic asset",
+   "bom": "CBOM",
+   "status": "UNVERIFIED",
+   "severity": "low",
+   "subject": "alg:AES-256-GCM",
+   "declared": null,
+   "observed": "used, purpose unknown",
+   "evidence": [
+    "E=unknown",
+    "X=executed",
+    "P_lib=present",
+    "used with unknown purpose (no API-usage signature, e.g. single-record context); a declared, enabled suite would explain it only if this were record protection - manual review"
+   ],
+   "detail": "needs manual review"
+  },
+  {
+   "code": "CBOM_UNDECLARED",
+   "taxonomy": "undeclared cryptographic asset",
+   "bom": "CBOM",
+   "status": "UNVERIFIED",
+   "severity": "low",
+   "subject": "alg:ChaCha20-Poly1305",
+   "declared": null,
+   "observed": "used, purpose unknown",
+   "evidence": [
+    "E=unknown",
+    "X=executed",
+    "P_lib=present",
+    "used with unknown purpose (no API-usage signature, e.g. single-record context); a declared, enabled suite would explain it only if this were record protection - manual review"
+   ],
+   "detail": "needs manual review"
+  }
+ ],
+ "certificates": [
+  {
+   "subject": "CN=Example Devices Root CA,O=Example Devices Ltd",
+   "issuer": "CN=Example Devices Root CA,O=Example Devices Ltd",
+   "not_before": "2025-11-30T00:00:00+00:00",
+   "not_after": "2036-11-27T00:00:00+00:00",
+   "key": "RSA-2048",
+   "sig_hash": "sha256",
+   "serial": "1",
+   "sha256": "7540de2e7205c503f4d40de528d157848058f3e783cd4135ae940b8c34a04f9a",
+   "path": "etc/mosquitto/certs/ca.crt"
+  },
+  {
+   "subject": "CN=gateway.local,O=Example Devices Ltd",
+   "issuer": "CN=Example Devices Root CA,O=Example Devices Ltd",
+   "not_before": "2026-10-31T00:00:00+00:00",
+   "not_after": "2028-11-29T00:00:00+00:00",
+   "key": "RSA-2048",
+   "sig_hash": "sha256",
+   "serial": "2",
+   "sha256": "5b90c0ff60d7f3843605b96cd679f3f55e5ef32abadb1a129f7d509ba920e926",
+   "path": "etc/mosquitto/certs/server.crt"
+  },
+  {
+   "subject": "O=Example Devices Ltd,CN=ota-signing",
+   "issuer": "O=Example Devices Ltd,CN=ota-signing",
+   "not_before": "2019-01-01T00:00:00+00:00",
+   "not_after": "2024-01-01T00:00:00+00:00",
+   "key": "RSA-1024",
+   "sig_hash": "sha1",
+   "serial": "3",
+   "sha256": "76b2534cb04db47d754ada7bc898ae79abc1d9749f6f6141f1cf88654fe6fd43",
+   "path": "etc/ota/ota_signing.crt"
+  }
+ ],
+ "cryptoclaim": {
+  "monitor_status": "inconclusive",
+  "probes": 187,
+  "counts": {
+   "UNATTRIBUTED": 3,
+   "UNDECLARED": 1,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 25,
+   "UNVERIFIED": 2
+  },
+  "live_broker_sha256": "3856ac819e8c39614025f9c88ffe78eb98f5392c3f35a40c773638e2f56d987f",
+  "same_binary_as_image": true
+ },
+ "evidence": {
+  "components": {
+   "libssl3t64": {
+    "name": "libssl3t64",
+    "version": "3.0.13-0ubuntu3.16",
+    "type": "library",
+    "ecosystem": "deb",
+    "source": "openssl",
+    "license": "Apache-2.0 OR GPL-2.0-or-later",
+    "license_source": "/tmp/bomcheck-root-imhaqhpo/usr/share/doc/libssl3t64/copyright",
+    "files": [
+     {
+      "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+      "sha256": "6866ed711dab8927e1bf82bf1cd30e828bdfc34f3cc1e83b1c9eb01ce6c37d9a",
+      "stripped": true
+     },
+     {
+      "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+      "sha256": "a40e7b67489bbd257e432c700ff8f6a1ad796425b5eccecdc2930127fdd86624",
+      "stripped": true
+     }
+    ],
+    "evidence": [
+     "var/lib/dpkg/status"
+    ]
+   },
+   "libc6": {
+    "name": "libc6",
+    "version": "2.39-0ubuntu8.12",
+    "type": "library",
+    "ecosystem": "deb",
+    "source": "glibc",
+    "license": "LGPL-2.1-or-later OR GPL-2.0-or-later",
+    "license_source": "/tmp/bomcheck-root-imhaqhpo/usr/share/doc/libc6/copyright",
+    "files": [
+     {
+      "path": "usr/lib/x86_64-linux-gnu/libc.so.6",
+      "sha256": "755a371e86cc9f564ab54f66140747700fb0a103f698f659f2060f707897e09a",
+      "stripped": true
+     },
+     {
+      "path": "usr/lib/x86_64-linux-gnu/libm.so.6",
+      "sha256": "5dcc4d25466e29ca390ed6fabb371c69b65dff6fa4e91c34561057a020d6994a",
+      "stripped": true
+     }
+    ],
+    "evidence": [
+     "var/lib/dpkg/status"
+    ]
+   },
+   "onnxruntime": {
+    "name": "onnxruntime",
+    "version": "1.29.0",
+    "type": "library",
+    "ecosystem": "pypi",
+    "license": "MIT",
+    "license_source": "opt/edge-ai/lib/python/onnxruntime-1.29.0.dist-info",
+    "files": [
+     {
+      "path": "opt/edge-ai/lib/libonnxruntime.so.1.29.0",
+      "sha256": "8902e52a04bf6bf26f1613746811d6194f9c97ce7a6a7a28452b48522d3bd8d0",
+      "stripped": true
+     }
+    ],
+    "evidence": [
+     "opt/edge-ai/lib/python/onnxruntime-1.29.0.dist-info/METADATA",
+     "classifier onnxruntime matched opt/edge-ai/lib/libonnxruntime.so.1.29.0"
+    ]
+   },
+   "mosquitto-clients": {
+    "name": "mosquitto-clients",
+    "version": null,
+    "type": "application",
+    "ecosystem": "binary",
+    "purl": "pkg:generic/eclipse/mosquitto",
+    "license": "EPL-2.0 OR BSD-3-Clause",
+    "files": [
+     {
+      "path": "usr/bin/mosquitto_passwd",
+      "sha256": "13e917785fc3ec394601a0ebe7329f9d7ce3a76909c6925b8e4169769f330f13",
+      "stripped": false
+     },
+     {
+      "path": "usr/bin/mosquitto_pub",
+      "sha256": "c5665aa772e50d83bbb7fe3450a0f8f608a1edb02170f6c4439a4d1fd2952dac",
+      "stripped": false
+     },
+     {
+      "path": "usr/bin/mosquitto_sub",
+      "sha256": "907122c8e2c3589d2f9c856c8c96db8d1bfe72603d843077378596b831f26349",
+      "stripped": false
+     }
+    ],
+    "evidence": [
+     "classifier mosquitto-clients matched usr/bin/mosquitto_passwd",
+     "classifier mosquitto-clients matched usr/bin/mosquitto_pub",
+     "classifier mosquitto-clients matched usr/bin/mosquitto_sub"
+    ],
+    "license_source": "usr/share/licenses/mosquitto/LICENSE.txt"
+   },
+   "libmosquitto": {
+    "name": "libmosquitto",
+    "version": null,
+    "type": "application",
+    "ecosystem": "binary",
+    "purl": "pkg:generic/eclipse/libmosquitto",
+    "license": "EPL-2.0 OR BSD-3-Clause",
+    "files": [
+     {
+      "path": "usr/lib/libmosquitto.so.1",
+      "sha256": "43422ae2dcb74e3474549a8050ad2a7c06c6c5ac6f17713e2943fc52ce67c0d7",
+      "stripped": false
+     }
+    ],
+    "evidence": [
+     "classifier libmosquitto matched usr/lib/libmosquitto.so.1"
+    ],
+    "license_source": "usr/share/licenses/mosquitto/LICENSE.txt"
+   },
+   "mosquitto": {
+    "name": "mosquitto",
+    "version": "2.0.20",
+    "type": "application",
+    "ecosystem": "binary",
+    "purl": "pkg:generic/eclipse/mosquitto",
+    "license": "EPL-2.0 OR BSD-3-Clause",
+    "files": [
+     {
+      "path": "usr/sbin/mosquitto",
+      "sha256": "3856ac819e8c39614025f9c88ffe78eb98f5392c3f35a40c773638e2f56d987f",
+      "stripped": false
+     }
+    ],
+    "evidence": [
+     "classifier mosquitto matched usr/sbin/mosquitto"
+    ],
+    "version_source": "version string in usr/sbin/mosquitto",
+    "license_source": "usr/share/licenses/mosquitto/LICENSE.txt"
+   }
+  },
+  "edges": [
+   [
+    "libmosquitto",
+    "libc6"
+   ],
+   [
+    "libmosquitto",
+    "libssl3t64"
+   ],
+   [
+    "libssl3t64",
+    "libc6"
+   ],
+   [
+    "mosquitto",
+    "libc6"
+   ],
+   [
+    "mosquitto",
+    "libssl3t64"
+   ],
+   [
+    "mosquitto-clients",
+    "libc6"
+   ],
+   [
+    "mosquitto-clients",
+    "libmosquitto"
+   ],
+   [
+    "mosquitto-clients",
+    "libssl3t64"
+   ],
+   [
+    "onnxruntime",
+    "libc6"
+   ]
+  ],
+  "models": [
+   {
+    "path": "opt/edge-ai/models/person_detector.onnx",
+    "format": "onnx",
+    "sha256": "a8857dcf6b918bee02fc56571e4232cbf0d01c3cb9639f7688e4e7c9e8ad2648",
+    "size": 8895,
+    "onnx": {
+     "producer": "edge-gateway-build",
+     "producer_version": "1.0",
+     "ir_version": 9,
+     "opset": [
+      17
+     ],
+     "graph": "person_detector",
+     "inputs": [
+      "x"
+     ],
+     "outputs": [
+      "score"
+     ],
+     "metadata_props": {}
+    }
+   },
+   {
+    "path": "opt/edge-ai/models/sensor_anomaly.onnx",
+    "format": "onnx",
+    "sha256": "0f319161d3866c1d4bc008312dea8a8252b1308b336c493f80db964a89c37064",
+    "size": 952,
+    "onnx": {
+     "producer": "edge-gateway-build",
+     "producer_version": "1.0",
+     "ir_version": 9,
+     "opset": [
+      17
+     ],
+     "graph": "sensor_anomaly",
+     "inputs": [
+      "x"
+     ],
+     "outputs": [
+      "score"
+     ],
+     "metadata_props": {}
+    }
+   }
+  ],
+  "runtimes": {
+   "onnxruntime": {
+    "version": "1.29.0",
+    "path": "opt/edge-ai/lib/libonnxruntime.so.1.29.0"
+   }
+  },
+  "notes": []
+ }
+}

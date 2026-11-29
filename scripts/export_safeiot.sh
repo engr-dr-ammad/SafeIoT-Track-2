@@ -7,7 +7,8 @@ for s in 1_analysis_object 2_preprocess 3_security_analysis 4_analysis_output pi
   mkdir -p "$DST/$s/cryptoclaim"; cp "$SRC/safeiot/$s/cryptoclaim/"* "$DST/$s/cryptoclaim/"
 done
 A="$DST/3_security_analysis/cryptoclaim"
-cp -r "$SRC/cryptoclaim" "$SRC/docs" "$SRC/monitor" "$SRC/tests" "$SRC/experiments" "$SRC/heldout" "$SRC/scripts" "$SRC/requirements.txt" "$SRC/LICENSE" "$A/"
+cp -r "$SRC/bomcheck" "$SRC/examples" "$SRC/cryptoclaim" "$SRC/docs" "$SRC/monitor" "$SRC/tests" "$SRC/experiments" "$SRC/heldout" "$SRC/scripts" "$SRC/requirements.txt" "$SRC/requirements-examples.txt" "$SRC/LICENSE" "$A/"
+rm -rf "$A/examples/edge-gateway/build" "$A/out"   # generated artifacts stay out of the fork
 cp "$SRC/experiments/device_client.c" "$SRC/scripts/fetch_build_mosquitto.sh" "$DST/1_analysis_object/cryptoclaim/"
 python3 -c "import json,sys; sys.path.insert(0,'$SRC/experiments'); import run_e2e; open('$DST/1_analysis_object/cryptoclaim/scenarios.json','w').write(json.dumps(run_e2e.SCENARIOS,indent=1))"
 O="$DST/4_analysis_output/cryptoclaim/example_S1"; mkdir -p "$O"

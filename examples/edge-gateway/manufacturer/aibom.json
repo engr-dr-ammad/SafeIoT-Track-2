@@ -1,0 +1,108 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:44d3b04b-cbb3-50ff-a84a-bbf3c0243166",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-11-30T00:00:00Z",
+  "component": {
+   "type": "firmware",
+   "name": "edge-gateway",
+   "version": "4.2",
+   "bom-ref": "edge-gateway"
+  },
+  "supplier": {
+   "name": "Example Devices Ltd"
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "onnxruntime",
+   "name": "onnxruntime",
+   "version": "1.29.0",
+   "purl": "pkg:pypi/onnxruntime@1.29.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ]
+  },
+  {
+   "type": "machine-learning-model",
+   "bom-ref": "model:sensor_anomaly",
+   "name": "sensor_anomaly",
+   "version": "1.0",
+   "supplier": {
+    "name": "Example Devices Ltd"
+   },
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0f319161d3866c1d4bc008312dea8a8252b1308b336c493f80db964a89c37064"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "properties": [
+    {
+     "name": "bomcheck:path",
+     "value": "opt/edge-ai/models/sensor_anomaly.onnx"
+    }
+   ],
+   "modelCard": {
+    "modelParameters": {
+     "task": "tabular-regression",
+     "architectureFamily": "mlp",
+     "inputs": [
+      {
+       "format": "x: float32[1,8]"
+      }
+     ],
+     "outputs": [
+      {
+       "format": "score: float32[1,1]"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "framework",
+   "bom-ref": "tflite",
+   "name": "tensorflow-lite",
+   "version": "2.14.0",
+   "purl": "pkg:generic/tensorflow/tensorflow-lite@2.14.0",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "model:sensor_anomaly",
+   "dependsOn": [
+    "tflite"
+   ]
+  },
+  {
+   "ref": "onnxruntime",
+   "dependsOn": []
+  },
+  {
+   "ref": "tflite",
+   "dependsOn": []
+  }
+ ]
+}

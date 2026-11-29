@@ -15,3 +15,10 @@ against the official schema. Policy findings (SP 800-52r2, SP 800-132, OWASP Pas
 cite their source, and never change verdicts.
 
 Consumes: a CBOM + the stage-2 deployment. Produces: per-asset verdict report (JSON).
+
+
+## Unified SBOM / CBOM / AI-BOM verification (bomcheck)
+
+`python3 -m bomcheck verify --image <firmware> --sbom <sbom.json> --cbom <cbom.json> --aibom <aibom.json> [--live-scenario <scenario.json>]`
+unpacks the firmware image, collects component, license, certificate, key, AI-model and runtime evidence, optionally runs the live CBOM verifier, and writes
+`report.json` / `report.md` with findings mapped to the Track 2 taxonomy (`docs/TAXONOMY.md`). Worked example: `examples/edge-gateway/`.

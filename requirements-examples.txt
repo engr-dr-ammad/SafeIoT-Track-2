@@ -1,0 +1,4 @@
+# extra packages to build the edge-gateway example image and read ONNX metadata
+onnx>=1.16
+onnxruntime>=1.18
+numpy>=1.26

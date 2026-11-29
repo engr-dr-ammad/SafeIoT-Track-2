@@ -108,5 +108,33 @@ if vc.exists():
         d = ', '.join(f'{a}={b}' for a, b in x['vs_manufacturer_cbom']['discrepancies']) or 'none'
         lg = x['logins_ok']; L.append(f"| {n} | {x['mosquitto']} | {x['password_file']}{' + policy' if x['policy'] else ''} | {x['observed_iterations']} ({x['predicted_iterations']}) | {d} | {it} | {lg.count(0)} / {lg.count(5)} |")
     L.append('')
+# --- unified BOM verification (bomcheck) ---
+be = R / 'bom_eval/summary.json'
+if be.exists():
+    b = json.loads(be.read_text()); A = b['A_seeded_defects']
+    L.append('## Table 10 - Unified BOM verification: seeded defects on the edge-gateway image (one at a time, correct BOMs as base)\n')
+    L.append('| Taxonomy class | applied | detected | side effects |'); L.append('|---|---|---|---|')
+    for k, v in A['per_class'].items(): L.append(f"| {k} | {v['applied']} | {v['detected']} | {v['side_effects']} |")
+    tot = sum(v['applied'] for v in A['per_class'].values()); det = sum(v['detected'] for v in A['per_class'].values())
+    miss = [f"{m['operator']}:{m['target']}" for m in A['mutations'] if not m['detected']]
+    L.append(f"| **total** | {tot} | {det} | {sum(v['side_effects'] for v in A['per_class'].values())} |\n")
+    L.append(f"Not detected: {', '.join(miss) or 'none'} (reported as VERSION_UNVERIFIABLE: no version evidence in the binary).  ")
+    L.append(f"Declaration findings on the correct BOMs: {len(A['correct_bom_declaration_false_positives'])}. Device-level ground truth found: {A['device_level']['all_expected_found']} "
+             f"({', '.join(A['device_level']['expected'])}); unexpected: {A['device_level']['unexpected'] or 'none'}. Negative controls violated: "
+             f"{[k for k, v in A['negative_controls_violated'].items() if v] or 'none'}.\n")
+    L.append('## Table 11 - Robustness and limitations: correct BOMs against image variants\n')
+    L.append('| Variant | extraction | components with version | new confirmed | new unverified | lost findings |'); L.append('|---|---|---|---|---|---|')
+    for k, v in b['B_variants'].items():
+        L.append(f"| {k} | {v['extraction']} | {len(v['components_with_version'])} | {'; '.join(f'{c}:{s}' for c, s in v['new_confirmed']) or '-'} | "
+                 f"{len(v['new_unverified'])} | {len(v['lost'])} |")
+    C = b['C_baselines']; sy = C.get('syft')
+    if isinstance(sy, dict):
+        L.append(f"\n## Table 12 - Baselines: component identification (Syft {sy['version']}) and vulnerability matching\n")
+        L.append('| Component (ground truth version) | Syft | bomcheck |'); L.append('|---|---|---|')
+        for n, g in sy['ground_truth'].items(): L.append(f"| {n} ({g['truth']}) | {g['syft'] or 'not found'} | {g['bomcheck'] or 'present, version unverified'} |")
+        L.append(f"| AI models (2) | {len(sy['models_reported'])} | 2 |"); L.append(f"| certificates (3) | {len(sy['certificates_reported'])} | 3 |")
+    vm = C['vulnerability_matching']
+    L.append(f"\nVulnerability matching on the image: version-only matching reports {len(vm['naive_version_only'])} advisories; with distributor-backport evidence "
+             f"{sum(1 for x in vm['with_backport_evidence'] if x[2] == 'vulnerable')} remain vulnerable and {sum(1 for x in vm['with_backport_evidence'] if x[2] != 'vulnerable')} are patched by the distributor. {vm['note']}.\n")
 L.append('## Policy findings (non-info)\n'); L += [f'- {p}' for p in pol]
 (R / 'TABLES.md').write_text('\n'.join(L) + '\n'); print('\n'.join(L))

@@ -1,0 +1,19 @@
+{
+ "_doc": "Binary classifiers for components without package-manager metadata (e.g. Buildroot/Yocto firmware). Add an entry to teach bomcheck a new component; see docs/EXTENDING.md.",
+ "classifiers": [
+  {"name": "mosquitto", "purl": "pkg:generic/eclipse/mosquitto", "file_regex": "(^|/)mosquitto$",
+   "strings_all": ["mosquitto version %s"], "version_regex": "^(\\d+\\.\\d+\\.\\d+)$",
+   "license_files": ["usr/share/licenses/mosquitto/LICENSE.txt", "usr/share/licenses/mosquitto/epl-v20", "usr/share/licenses/mosquitto/edl-v10"]},
+  {"name": "mosquitto-clients", "purl": "pkg:generic/eclipse/mosquitto", "file_regex": "(^|/)mosquitto_(pub|sub|passwd)$",
+   "strings_all": ["mosquitto"], "version_regex": null,
+   "license_files": ["usr/share/licenses/mosquitto/LICENSE.txt"]},
+  {"name": "libmosquitto", "purl": "pkg:generic/eclipse/libmosquitto", "file_regex": "(^|/)libmosquitto\\.so(\\.\\d+)*$",
+   "strings_all": ["mosquitto_lib_version"], "version_regex": null,
+   "license_files": ["usr/share/licenses/mosquitto/LICENSE.txt"]},
+  {"name": "onnxruntime", "purl": "pkg:pypi/onnxruntime", "file_regex": "(^|/)libonnxruntime\\.so\\.(?P<version>\\d+\\.\\d+\\.\\d+)$",
+   "strings_all": [], "version_from": "filename", "kind": "ai-runtime"},
+  {"name": "tensorflow-lite", "purl": "pkg:generic/tensorflow/tensorflow-lite", "file_regex": "(^|/)libtensorflowlite(_c)?\\.so",
+   "strings_all": [], "version_regex": null, "kind": "ai-runtime"},
+  {"name": "ggml", "purl": "pkg:generic/ggml", "file_regex": "(^|/)libggml[^/]*\\.so", "strings_all": [], "version_regex": null, "kind": "ai-runtime"}
+ ]
+}

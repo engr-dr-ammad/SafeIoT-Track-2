@@ -1,0 +1,18 @@
+test_all (test_verify.ReconciliationTests.test_all) ... ok
+test_conflicting_evidence (test_verify.ReconciliationTests.test_conflicting_evidence) ... ok
+test_outside_scope (test_verify.ReconciliationTests.test_outside_scope) ... ok
+test_partial_is_unknown (test_verify.ReconciliationTests.test_partial_is_unknown) ... ok
+test_wrong_profile (test_verify.ReconciliationTests.test_wrong_profile) ... ok
+test_7_regions (test_claim_report.Tests.test_7_regions) ... ok
+test_all_mutations (test_claim_report.Tests.test_all_mutations) ... ok
+test_duplicate (test_claim_report.Tests.test_duplicate) ... ok
+test_missing_profile (test_claim_report.Tests.test_missing_profile) ... ok
+test_mixed_config (test_claim_report.Tests.test_mixed_config) ... ok
+test_nonce (test_claim_report.Tests.test_nonce) ... ok
+test_normalization (test_claim_report.Tests.test_normalization) ... ok
+test_partial (test_claim_report.Tests.test_partial) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.006s
+
+OK

@@ -1,0 +1,236 @@
+{
+ "S1_min12_gcm": {
+  "seconds": 2.4,
+  "literal": {
+   "UNDECLARED": 24,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 5
+  },
+  "doc_aware": {
+   "UNATTRIBUTED": 3,
+   "UNDECLARED": 1,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 25
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "9/9",
+  "nonce": "inconclusive",
+  "uses": 299,
+  "log_warnings": 38,
+  "cross_check": "77/77",
+  "schema_valid": true
+ },
+ "S2_defaults": {
+  "seconds": 2.5,
+  "literal": {
+   "UNDECLARED": 45,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 3
+  },
+  "doc_aware": {
+   "EXPLAINED": 1,
+   "UNATTRIBUTED": 4,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 43,
+   "UNVERIFIED": 37
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "8/8",
+  "nonce": "inconclusive",
+  "uses": 299,
+  "log_warnings": 62,
+  "cross_check": "77/77",
+  "schema_valid": true
+ },
+ "S3_strict13": {
+  "seconds": 1.0,
+  "literal": {
+   "UNATTRIBUTED": 1,
+   "UNDECLARED": 14,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 4
+  },
+  "doc_aware": {
+   "UNATTRIBUTED": 1,
+   "UNDECLARED": 1,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 17,
+   "UNVERIFIED": 3
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "9/9",
+  "nonce": "no_repetition_observed",
+  "uses": 247,
+  "log_warnings": 0,
+  "cross_check": "4/4",
+  "schema_valid": true
+ },
+ "S4_legacy11": {
+  "seconds": 2.0,
+  "literal": {
+   "EXPLAINED": 1,
+   "UNDECLARED": 25,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 5,
+   "CONTRADICTED": 1
+  },
+  "doc_aware": {
+   "EXPLAINED": 1,
+   "UNATTRIBUTED": 3,
+   "UNDECLARED": 1,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 26,
+   "CONTRADICTED": 1
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "9/9",
+  "nonce": "inconclusive",
+  "uses": 299,
+  "log_warnings": 4,
+  "cross_check": "77/77",
+  "schema_valid": true
+ },
+ "S5_legacy_suites": {
+  "seconds": 2.0,
+  "literal": {
+   "EXPLAINED": 1,
+   "UNDECLARED": 24,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 5,
+   "CONTRADICTED": 1
+  },
+  "doc_aware": {
+   "EXPLAINED": 1,
+   "UNATTRIBUTED": 3,
+   "UNDECLARED": 1,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 25
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "9/9",
+  "nonce": "inconclusive",
+  "uses": 299,
+  "log_warnings": 34,
+  "cross_check": "77/77",
+  "schema_valid": true
+ },
+ "S6_system_policy": {
+  "seconds": 0.7,
+  "literal": {
+   "UNDECLARED": 13,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 2,
+   "CONTRADICTED": 1
+  },
+  "doc_aware": {
+   "UNATTRIBUTED": 3,
+   "UNDECLARED": 1,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 11,
+   "CONTRADICTED": 9,
+   "UNVERIFIED": 60
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "10/10",
+  "nonce": "no_repetition_observed",
+  "uses": 205,
+  "log_warnings": 0,
+  "cross_check": "4/4",
+  "schema_valid": true
+ },
+ "S7_pw_legacy_sha512": {
+  "seconds": 1.2,
+  "literal": {
+   "UNATTRIBUTED": 1,
+   "UNDECLARED": 14,
+   "NOT_CLAIMED": 5,
+   "EXPLAINED": 1,
+   "SUPPORTED": 5
+  },
+  "doc_aware": {
+   "UNATTRIBUTED": 1,
+   "UNDECLARED": 1,
+   "NOT_CLAIMED": 5,
+   "EXPLAINED": 1,
+   "SUPPORTED": 18,
+   "UNVERIFIED": 3
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "9/9",
+  "nonce": "no_repetition_observed",
+  "uses": 255,
+  "log_warnings": 0,
+  "cross_check": "4/4",
+  "schema_valid": true
+ },
+ "S8_pw_default_pbkdf2": {
+  "seconds": 1.2,
+  "literal": {
+   "UNATTRIBUTED": 1,
+   "UNDECLARED": 14,
+   "NOT_CLAIMED": 5,
+   "SUPPORTED": 5
+  },
+  "doc_aware": {
+   "UNATTRIBUTED": 1,
+   "UNDECLARED": 1,
+   "NOT_CLAIMED": 5,
+   "SUPPORTED": 18,
+   "UNVERIFIED": 3
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "10/10",
+  "nonce": "no_repetition_observed",
+  "uses": 255,
+  "log_warnings": 0,
+  "cross_check": "4/4",
+  "schema_valid": true
+ },
+ "S9_min12_gcm_no_tickets": {
+  "seconds": 2.1,
+  "literal": {
+   "UNDECLARED": 23,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 5
+  },
+  "doc_aware": {
+   "UNATTRIBUTED": 3,
+   "NOT_CLAIMED": 6,
+   "SUPPORTED": 25
+  },
+  "loaded_libs": [
+   "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+   "/usr/lib/x86_64-linux-gnu/libssl.so.3"
+  ],
+  "mutations_correct": "8/8",
+  "nonce": "inconclusive",
+  "uses": 299,
+  "log_warnings": 38,
+  "cross_check": "77/77",
+  "schema_valid": true
+ }
+}

@@ -1,0 +1,5170 @@
+{
+ "scenario": "S4_legacy11",
+ "config": "listener 58105 127.0.0.1\nuser root\ncafile /tmp/cc04-wuou47g6/certs/ca.crt\ncertfile /tmp/cc04-wuou47g6/certs/server.crt\nkeyfile /tmp/cc04-wuou47g6/certs/server.key\ntls_version tlsv1.1\nciphers ECDHE-RSA-AES128-SHA:AES128-SHA:ECDHE-RSA-AES128-GCM-SHA256\nallow_anonymous true\n",
+ "openssl_conf": null,
+ "port": 58105,
+ "inventory": {
+  "binary": "/home/claude/src-mosquitto/src/mosquitto",
+  "binary_sha256": "3856ac819e8c39614025f9c88ffe78eb98f5392c3f35a40c773638e2f56d987f",
+  "libraries": [
+   {
+    "path": "/usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "sha256": "6866ed711dab8927e1bf82bf1cd30e828bdfc34f3cc1e83b1c9eb01ce6c37d9a"
+   },
+   {
+    "path": "/usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "sha256": "a40e7b67489bbd257e432c700ff8f6a1ad796425b5eccecdc2930127fdd86624"
+   }
+  ],
+  "library_version": "OpenSSL 3.0.13 30 Jan 2024",
+  "app_present": [
+   "alg:SHA-1",
+   "alg:SHA-512",
+   "api:tls",
+   "kdf:PBKDF2-HMAC",
+   "kdf:PBKDF2-HMAC-SHA512",
+   "rng:OpenSSL-DRBG"
+  ],
+  "app_reasons": {
+   "rng:OpenSSL-DRBG": [
+    "imports RAND_bytes"
+   ],
+   "kdf:PBKDF2-HMAC": [
+    "imports PKCS5_PBKDF2_HMAC"
+   ],
+   "api:tls": [
+    "imports SSL_CTX_new"
+   ],
+   "alg:SHA-512": [
+    "digest name \"sha512\" with EVP digest API"
+   ],
+   "alg:SHA-1": [
+    "digest name \"sha1\" with EVP digest API"
+   ],
+   "kdf:PBKDF2-HMAC-SHA512": [
+    "PBKDF2 import + \"sha512\" (pairing inferred from co-occurrence)"
+   ]
+  },
+  "lib": {
+   "suite": [
+    "suite:TLS_AES_128_CCM_8_SHA256",
+    "suite:TLS_AES_128_CCM_SHA256",
+    "suite:TLS_AES_128_GCM_SHA256",
+    "suite:TLS_AES_256_GCM_SHA384",
+    "suite:TLS_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA",
+    "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_DHE_DSS_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA",
+    "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA256",
+    "suite:TLS_DHE_DSS_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_DHE_DSS_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_DHE_DSS_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA",
+    "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA",
+    "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA256",
+    "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA",
+    "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_DHE_PSK_WITH_AES_128_CCM",
+    "suite:TLS_DHE_PSK_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA",
+    "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_DHE_PSK_WITH_AES_256_CCM",
+    "suite:TLS_DHE_PSK_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_DHE_PSK_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_DHE_PSK_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_DHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_DHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_DHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_DHE_PSK_WITH_NULL_SHA",
+    "suite:TLS_DHE_PSK_WITH_NULL_SHA256",
+    "suite:TLS_DHE_PSK_WITH_NULL_SHA384",
+    "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_DHE_RSA_WITH_AES_128_CCM",
+    "suite:TLS_DHE_RSA_WITH_AES_128_CCM_8",
+    "suite:TLS_DHE_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA256",
+    "suite:TLS_DHE_RSA_WITH_AES_256_CCM",
+    "suite:TLS_DHE_RSA_WITH_AES_256_CCM_8",
+    "suite:TLS_DHE_RSA_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_DHE_RSA_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_DHE_RSA_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA",
+    "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA",
+    "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+    "suite:TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA",
+    "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_DH_anon_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA",
+    "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA256",
+    "suite:TLS_DH_anon_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA",
+    "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA",
+    "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM_8",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_NULL_SHA",
+    "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA",
+    "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_ECDHE_PSK_WITH_NULL_SHA",
+    "suite:TLS_ECDHE_PSK_WITH_NULL_SHA256",
+    "suite:TLS_ECDHE_PSK_WITH_NULL_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_NULL_SHA",
+    "suite:TLS_ECDH_anon_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDH_anon_WITH_AES_256_CBC_SHA",
+    "suite:TLS_ECDH_anon_WITH_NULL_SHA",
+    "suite:TLS_PSK_DHE_WITH_AES_128_CCM_8",
+    "suite:TLS_PSK_DHE_WITH_AES_256_CCM_8",
+    "suite:TLS_PSK_WITH_AES_128_CBC_SHA",
+    "suite:TLS_PSK_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_PSK_WITH_AES_128_CCM",
+    "suite:TLS_PSK_WITH_AES_128_CCM_8",
+    "suite:TLS_PSK_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_PSK_WITH_AES_256_CBC_SHA",
+    "suite:TLS_PSK_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_PSK_WITH_AES_256_CCM",
+    "suite:TLS_PSK_WITH_AES_256_CCM_8",
+    "suite:TLS_PSK_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_PSK_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_PSK_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_PSK_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_PSK_WITH_NULL_SHA",
+    "suite:TLS_PSK_WITH_NULL_SHA256",
+    "suite:TLS_PSK_WITH_NULL_SHA384",
+    "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA",
+    "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_RSA_PSK_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA",
+    "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_RSA_PSK_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_RSA_PSK_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_RSA_PSK_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_RSA_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_RSA_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_RSA_PSK_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_RSA_PSK_WITH_NULL_SHA",
+    "suite:TLS_RSA_PSK_WITH_NULL_SHA256",
+    "suite:TLS_RSA_PSK_WITH_NULL_SHA384",
+    "suite:TLS_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_RSA_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_RSA_WITH_AES_128_CCM",
+    "suite:TLS_RSA_WITH_AES_128_CCM_8",
+    "suite:TLS_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_RSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_RSA_WITH_AES_256_CBC_SHA256",
+    "suite:TLS_RSA_WITH_AES_256_CCM",
+    "suite:TLS_RSA_WITH_AES_256_CCM_8",
+    "suite:TLS_RSA_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_RSA_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_RSA_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA",
+    "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA",
+    "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+    "suite:TLS_RSA_WITH_NULL_MD5",
+    "suite:TLS_RSA_WITH_NULL_SHA",
+    "suite:TLS_RSA_WITH_NULL_SHA256",
+    "suite:TLS_SRP_SHA_DSS_WITH_AES_128_CBC_SHA",
+    "suite:TLS_SRP_SHA_DSS_WITH_AES_256_CBC_SHA",
+    "suite:TLS_SRP_SHA_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_SRP_SHA_RSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_SRP_SHA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_SRP_SHA_WITH_AES_256_CBC_SHA"
+   ],
+   "proto": [
+    "proto:tls1",
+    "proto:tls1.1",
+    "proto:tls1.2",
+    "proto:tls1.3"
+   ],
+   "group": [
+    "group:ffdhe2048",
+    "group:ffdhe3072",
+    "group:ffdhe4096",
+    "group:ffdhe6144",
+    "group:ffdhe8192",
+    "group:secp256r1",
+    "group:secp384r1",
+    "group:secp521r1",
+    "group:x25519",
+    "group:x448"
+   ],
+   "sigalg": [
+    "sigalg:ecdsa_secp256r1_sha256",
+    "sigalg:ecdsa_secp384r1_sha384",
+    "sigalg:ed25519",
+    "sigalg:rsa_pkcs1_sha1",
+    "sigalg:rsa_pkcs1_sha256",
+    "sigalg:rsa_pkcs1_sha384",
+    "sigalg:rsa_pkcs1_sha512",
+    "sigalg:rsa_pss_rsae_sha256",
+    "sigalg:rsa_pss_rsae_sha384",
+    "sigalg:rsa_pss_rsae_sha512"
+   ],
+   "alg": [
+    "alg:AES-128-CBC",
+    "alg:AES-128-CBC-CTS",
+    "alg:AES-128-CBC-HMAC-SHA1",
+    "alg:AES-128-CBC-HMAC-SHA256",
+    "alg:AES-128-CCM",
+    "alg:AES-128-CFB",
+    "alg:AES-128-CFB1",
+    "alg:AES-128-CFB8",
+    "alg:AES-128-CTR",
+    "alg:AES-128-ECB",
+    "alg:AES-128-GCM",
+    "alg:AES-128-OCB",
+    "alg:AES-128-OFB",
+    "alg:AES-128-SIV",
+    "alg:AES-128-WRAP",
+    "alg:AES-128-WRAP-INV",
+    "alg:AES-128-WRAP-PAD",
+    "alg:AES-128-WRAP-PAD-INV",
+    "alg:AES-128-XTS",
+    "alg:AES-192-CBC",
+    "alg:AES-192-CBC-CTS",
+    "alg:AES-192-CCM",
+    "alg:AES-192-CFB",
+    "alg:AES-192-CFB1",
+    "alg:AES-192-CFB8",
+    "alg:AES-192-CTR",
+    "alg:AES-192-ECB",
+    "alg:AES-192-GCM",
+    "alg:AES-192-OCB",
+    "alg:AES-192-OFB",
+    "alg:AES-192-SIV",
+    "alg:AES-192-WRAP",
+    "alg:AES-192-WRAP-INV",
+    "alg:AES-192-WRAP-PAD",
+    "alg:AES-192-WRAP-PAD-INV",
+    "alg:AES-256-CBC",
+    "alg:AES-256-CBC-CTS",
+    "alg:AES-256-CBC-HMAC-SHA1",
+    "alg:AES-256-CBC-HMAC-SHA256",
+    "alg:AES-256-CCM",
+    "alg:AES-256-CFB",
+    "alg:AES-256-CFB1",
+    "alg:AES-256-CFB8",
+    "alg:AES-256-CTR",
+    "alg:AES-256-ECB",
+    "alg:AES-256-GCM",
+    "alg:AES-256-OCB",
+    "alg:AES-256-OFB",
+    "alg:AES-256-SIV",
+    "alg:AES-256-WRAP",
+    "alg:AES-256-WRAP-INV",
+    "alg:AES-256-WRAP-PAD",
+    "alg:AES-256-WRAP-PAD-INV",
+    "alg:AES-256-XTS",
+    "alg:AES128",
+    "alg:AES128-WRAP",
+    "alg:AES128-WRAP-INV",
+    "alg:AES128-WRAP-PAD",
+    "alg:AES128-WRAP-PAD-INV",
+    "alg:AES192",
+    "alg:AES192-WRAP",
+    "alg:AES192-WRAP-INV",
+    "alg:AES192-WRAP-PAD",
+    "alg:AES192-WRAP-PAD-INV",
+    "alg:AES256",
+    "alg:AES256-WRAP",
+    "alg:AES256-WRAP-INV",
+    "alg:AES256-WRAP-PAD",
+    "alg:AES256-WRAP-PAD-INV",
+    "alg:ARIA-128-CBC",
+    "alg:ARIA-128-CCM",
+    "alg:ARIA-128-CFB",
+    "alg:ARIA-128-CFB1",
+    "alg:ARIA-128-CFB8",
+    "alg:ARIA-128-CTR",
+    "alg:ARIA-128-ECB",
+    "alg:ARIA-128-GCM",
+    "alg:ARIA-128-OFB",
+    "alg:ARIA-192-CBC",
+    "alg:ARIA-192-CCM",
+    "alg:ARIA-192-CFB",
+    "alg:ARIA-192-CFB1",
+    "alg:ARIA-192-CFB8",
+    "alg:ARIA-192-CTR",
+    "alg:ARIA-192-ECB",
+    "alg:ARIA-192-GCM",
+    "alg:ARIA-192-OFB",
+    "alg:ARIA-256-CBC",
+    "alg:ARIA-256-CCM",
+    "alg:ARIA-256-CFB",
+    "alg:ARIA-256-CFB1",
+    "alg:ARIA-256-CFB8",
+    "alg:ARIA-256-CTR",
+    "alg:ARIA-256-ECB",
+    "alg:ARIA-256-GCM",
+    "alg:ARIA-256-OFB",
+    "alg:ARIA128",
+    "alg:ARIA192",
+    "alg:ARIA256",
+    "alg:BLAKE2B-512",
+    "alg:BLAKE2S-256",
+    "alg:BLAKE2b512",
+    "alg:BLAKE2s256",
+    "alg:CAMELLIA-128-CBC",
+    "alg:CAMELLIA-128-CBC-CTS",
+    "alg:CAMELLIA-128-CFB",
+    "alg:CAMELLIA-128-CFB1",
+    "alg:CAMELLIA-128-CFB8",
+    "alg:CAMELLIA-128-CTR",
+    "alg:CAMELLIA-128-ECB",
+    "alg:CAMELLIA-128-OFB",
+    "alg:CAMELLIA-192-CBC",
+    "alg:CAMELLIA-192-CBC-CTS",
+    "alg:CAMELLIA-192-CFB",
+    "alg:CAMELLIA-192-CFB1",
+    "alg:CAMELLIA-192-CFB8",
+    "alg:CAMELLIA-192-CTR",
+    "alg:CAMELLIA-192-ECB",
+    "alg:CAMELLIA-192-OFB",
+    "alg:CAMELLIA-256-CBC",
+    "alg:CAMELLIA-256-CBC-CTS",
+    "alg:CAMELLIA-256-CFB",
+    "alg:CAMELLIA-256-CFB1",
+    "alg:CAMELLIA-256-CFB8",
+    "alg:CAMELLIA-256-CTR",
+    "alg:CAMELLIA-256-ECB",
+    "alg:CAMELLIA-256-OFB",
+    "alg:CAMELLIA128",
+    "alg:CAMELLIA192",
+    "alg:CAMELLIA256",
+    "alg:ChaCha20",
+    "alg:ChaCha20-Poly1305",
+    "alg:DES-EDE",
+    "alg:DES-EDE-CBC",
+    "alg:DES-EDE-CFB",
+    "alg:DES-EDE-ECB",
+    "alg:DES-EDE-OFB",
+    "alg:DES-EDE3",
+    "alg:DES-EDE3-CBC",
+    "alg:DES-EDE3-CFB",
+    "alg:DES-EDE3-CFB1",
+    "alg:DES-EDE3-CFB8",
+    "alg:DES-EDE3-ECB",
+    "alg:DES-EDE3-OFB",
+    "alg:DES3",
+    "alg:DES3-WRAP",
+    "alg:KECCAK-KMAC-128",
+    "alg:KECCAK-KMAC-256",
+    "alg:KECCAK-KMAC128",
+    "alg:KECCAK-KMAC256",
+    "alg:MD5",
+    "alg:MD5-SHA1",
+    "alg:NULL",
+    "alg:RIPEMD",
+    "alg:RIPEMD-160",
+    "alg:RIPEMD160",
+    "alg:RMD160",
+    "alg:SHA-1",
+    "alg:SHA-224",
+    "alg:SHA-256",
+    "alg:SHA-384",
+    "alg:SHA-512",
+    "alg:SHA-512/224",
+    "alg:SHA-512/256",
+    "alg:SHA2-224",
+    "alg:SHA2-512/224",
+    "alg:SHA2-512/256",
+    "alg:SHA224",
+    "alg:SHA3-224",
+    "alg:SHA3-256",
+    "alg:SHA3-384",
+    "alg:SHA3-512",
+    "alg:SHA512-224",
+    "alg:SHA512-256",
+    "alg:SHAKE-128",
+    "alg:SHAKE-256",
+    "alg:SHAKE128",
+    "alg:SHAKE256",
+    "alg:SM3",
+    "alg:SM4",
+    "alg:SM4-CBC",
+    "alg:SM4-CFB",
+    "alg:SM4-CFB128",
+    "alg:SM4-CTR",
+    "alg:SM4-ECB",
+    "alg:SM4-OFB",
+    "alg:SM4-OFB128",
+    "alg:SSL3-MD5",
+    "alg:SSL3-SHA1",
+    "alg:id-aes128-CCM",
+    "alg:id-aes128-GCM",
+    "alg:id-aes128-wrap",
+    "alg:id-aes128-wrap-pad",
+    "alg:id-aes192-CCM",
+    "alg:id-aes192-GCM",
+    "alg:id-aes192-wrap",
+    "alg:id-aes192-wrap-pad",
+    "alg:id-aes256-CCM",
+    "alg:id-aes256-GCM",
+    "alg:id-aes256-wrap",
+    "alg:id-aes256-wrap-pad",
+    "alg:id-smime-alg-CMS3DESwrap"
+   ],
+   "kdf": [
+    "kdf:PBKDF2-HMAC-SHA1",
+    "kdf:PBKDF2-HMAC-SHA256",
+    "kdf:PBKDF2-HMAC-SHA512"
+   ],
+   "pwhash": [
+    "pwhash:SHA-512-salted"
+   ]
+  },
+  "lib_complete": {
+   "suite": true,
+   "proto": true,
+   "group": true,
+   "sigalg": true,
+   "alg": true,
+   "kdf": true,
+   "pwhash": true
+  },
+  "universe": {
+   "suite": [
+    "suite:TLS_AES_128_CCM_8_SHA256",
+    "suite:TLS_AES_128_CCM_SHA256",
+    "suite:TLS_AES_128_GCM_SHA256",
+    "suite:TLS_AES_256_GCM_SHA384",
+    "suite:TLS_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA",
+    "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_DHE_DSS_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA",
+    "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA256",
+    "suite:TLS_DHE_DSS_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_DHE_DSS_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_DHE_DSS_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA",
+    "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA",
+    "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA256",
+    "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA",
+    "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_DHE_PSK_WITH_AES_128_CCM",
+    "suite:TLS_DHE_PSK_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA",
+    "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_DHE_PSK_WITH_AES_256_CCM",
+    "suite:TLS_DHE_PSK_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_DHE_PSK_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_DHE_PSK_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_DHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_DHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_DHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_DHE_PSK_WITH_NULL_SHA",
+    "suite:TLS_DHE_PSK_WITH_NULL_SHA256",
+    "suite:TLS_DHE_PSK_WITH_NULL_SHA384",
+    "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_DHE_RSA_WITH_AES_128_CCM",
+    "suite:TLS_DHE_RSA_WITH_AES_128_CCM_8",
+    "suite:TLS_DHE_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA256",
+    "suite:TLS_DHE_RSA_WITH_AES_256_CCM",
+    "suite:TLS_DHE_RSA_WITH_AES_256_CCM_8",
+    "suite:TLS_DHE_RSA_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_DHE_RSA_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_DHE_RSA_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA",
+    "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA",
+    "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+    "suite:TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA",
+    "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_DH_anon_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA",
+    "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA256",
+    "suite:TLS_DH_anon_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA",
+    "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA",
+    "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM_8",
+    "suite:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_ECDHE_ECDSA_WITH_NULL_SHA",
+    "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA",
+    "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_ECDHE_PSK_WITH_NULL_SHA",
+    "suite:TLS_ECDHE_PSK_WITH_NULL_SHA256",
+    "suite:TLS_ECDHE_PSK_WITH_NULL_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_NULL_SHA",
+    "suite:TLS_ECDH_anon_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDH_anon_WITH_AES_256_CBC_SHA",
+    "suite:TLS_ECDH_anon_WITH_NULL_SHA",
+    "suite:TLS_PSK_DHE_WITH_AES_128_CCM_8",
+    "suite:TLS_PSK_DHE_WITH_AES_256_CCM_8",
+    "suite:TLS_PSK_WITH_AES_128_CBC_SHA",
+    "suite:TLS_PSK_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_PSK_WITH_AES_128_CCM",
+    "suite:TLS_PSK_WITH_AES_128_CCM_8",
+    "suite:TLS_PSK_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_PSK_WITH_AES_256_CBC_SHA",
+    "suite:TLS_PSK_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_PSK_WITH_AES_256_CCM",
+    "suite:TLS_PSK_WITH_AES_256_CCM_8",
+    "suite:TLS_PSK_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_PSK_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_PSK_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_PSK_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_PSK_WITH_NULL_SHA",
+    "suite:TLS_PSK_WITH_NULL_SHA256",
+    "suite:TLS_PSK_WITH_NULL_SHA384",
+    "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA",
+    "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_RSA_PSK_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA",
+    "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA384",
+    "suite:TLS_RSA_PSK_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_RSA_PSK_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_RSA_PSK_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_RSA_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_RSA_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+    "suite:TLS_RSA_PSK_WITH_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_RSA_PSK_WITH_NULL_SHA",
+    "suite:TLS_RSA_PSK_WITH_NULL_SHA256",
+    "suite:TLS_RSA_PSK_WITH_NULL_SHA384",
+    "suite:TLS_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_RSA_WITH_AES_128_CBC_SHA256",
+    "suite:TLS_RSA_WITH_AES_128_CCM",
+    "suite:TLS_RSA_WITH_AES_128_CCM_8",
+    "suite:TLS_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_RSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_RSA_WITH_AES_256_CBC_SHA256",
+    "suite:TLS_RSA_WITH_AES_256_CCM",
+    "suite:TLS_RSA_WITH_AES_256_CCM_8",
+    "suite:TLS_RSA_WITH_AES_256_GCM_SHA384",
+    "suite:TLS_RSA_WITH_ARIA_128_GCM_SHA256",
+    "suite:TLS_RSA_WITH_ARIA_256_GCM_SHA384",
+    "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA",
+    "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+    "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA",
+    "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+    "suite:TLS_RSA_WITH_NULL_MD5",
+    "suite:TLS_RSA_WITH_NULL_SHA",
+    "suite:TLS_RSA_WITH_NULL_SHA256",
+    "suite:TLS_SRP_SHA_DSS_WITH_AES_128_CBC_SHA",
+    "suite:TLS_SRP_SHA_DSS_WITH_AES_256_CBC_SHA",
+    "suite:TLS_SRP_SHA_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_SRP_SHA_RSA_WITH_AES_256_CBC_SHA",
+    "suite:TLS_SRP_SHA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_SRP_SHA_WITH_AES_256_CBC_SHA"
+   ],
+   "group": [
+    "group:x25519",
+    "group:x448",
+    "group:secp256r1",
+    "group:secp384r1",
+    "group:secp521r1",
+    "group:ffdhe2048",
+    "group:ffdhe3072",
+    "group:ffdhe4096",
+    "group:ffdhe6144",
+    "group:ffdhe8192"
+   ],
+   "sigalg": [
+    "sigalg:rsa_pss_rsae_sha256",
+    "sigalg:rsa_pss_rsae_sha384",
+    "sigalg:rsa_pss_rsae_sha512",
+    "sigalg:rsa_pkcs1_sha256",
+    "sigalg:rsa_pkcs1_sha384",
+    "sigalg:rsa_pkcs1_sha512",
+    "sigalg:ecdsa_secp256r1_sha256",
+    "sigalg:ecdsa_secp384r1_sha384",
+    "sigalg:ed25519",
+    "sigalg:rsa_pkcs1_sha1",
+    "sigalg:ecdsa_sha1"
+   ]
+  }
+ },
+ "deployment_records": [
+  {
+   "asset": "proto:tls1",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "tlsv1 alert protocol version",
+     "alert_number": 70
+    }
+   ],
+   "raw": "400746A50C7F0000:error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version:../ssl/record/rec_layer_s3.c:1599:SSL alert number 70\n"
+  },
+  {
+   "asset": "proto:tls1.1",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_1",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "tlsv1 alert protocol version",
+     "alert_number": 70
+    }
+   ],
+   "raw": "40777264BF7F0000:error:0A00042E:SSL routines:ssl3_read_bytes:tlsv1 alert protocol version:../ssl/record/rec_layer_s3.c:1599:SSL alert number 70\n"
+  },
+  {
+   "asset": "proto:tls1.2",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "proto:tls1.3",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40378A61067F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_AES_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40E7A1BAF27F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40977B29C97F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4057F854397F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4097C239977F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM_8",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_256_CCM_8",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40F7B3DF307F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_256_CCM",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40574C54737F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4017F3D0F27F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_ARIA_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40471BB41F7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_ARIA_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4097BD58857F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_AES_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "406791B37B7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-GCM-SHA256\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_AES_128_GCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40170165057F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_128_GCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4017A8468D7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_128_CCM_8",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40E73891477F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_128_CCM",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40D7B154377F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4007A826577F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_ARIA_128_GCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40F7D2DB907F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_ARIA_128_GCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4067619D3F7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_AES_128_GCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4017FFA2C77F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40176DD6AE7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4037CC82D17F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4047E64CBB7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40E74CC3207F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4067CE215C7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40276A8D7C7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "402709A2B47F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40174C640E7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "403794D2DC7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4057AD676E7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "402786E84A7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4027D2C6867F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40A7F8D6507F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40B7FF5D407F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "408748412E7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4007B811C77F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40274C1C247F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40D79F3E6D7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40173BE6267F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40E7DC27367F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "405786CB3B7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDH_anon_WITH_AES_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "406748F8B17F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40475836EA7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40179CB5C97F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4017A030107F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40270AA3337F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40B7F0890A7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40477A9AF47F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDH_anon_WITH_AES_128_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40774835B57F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4027CF07A67F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4047F39E6B7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_AES_256_GCM_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40F7155C4E7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_AES_256_GCM_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40577362907F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_CHACHA20_POLY1305_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40F7809E2E7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40076047D07F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4067346D2B7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_DHE_WITH_AES_256_CCM_8",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40574BC1D37F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_AES_256_CCM",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4037CD775E7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_ARIA_256_GCM_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40979151E97F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_ARIA_256_GCM_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4017C0A4837F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "409755FBFE7E0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_256_CCM_8",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "409785FA8B7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_256_CCM",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40D7C602C97F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_ARIA_256_GCM_SHA384",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40A7C273EF7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_256_GCM_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40C73EE81D7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_CHACHA20_POLY1305_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4037BEFF237F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_256_CCM_8",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40275523EF7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_256_CCM",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40D77FF4DB7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_ARIA_256_GCM_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4087962FF17F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_AES_128_GCM_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4087E991F57F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_AES_128_GCM_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "408751E7AE7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_DHE_WITH_AES_128_CCM_8",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40475DB3757F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_AES_128_CCM",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "409750B2F77F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_ARIA_128_GCM_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4057CB6CEB7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_ARIA_128_GCM_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4097B99A9A7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_128_GCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40C7E253F37F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_128_CCM_8",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40A7B0F3477F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_128_CCM",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40D7F59CD07F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_ARIA_128_GCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4017CECCD17F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_128_GCM_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40476373A87F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_128_CCM_8",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4027DCCFFC7E0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_128_CCM",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40974D91547F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_ARIA_128_GCM_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4017E6A8517F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_256_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "401793E4837F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40278C84437F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40F7F26F6F7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40F7E963E27F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4007F2930F7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40871B01087F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_SRP_SHA_DSS_WITH_AES_256_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40E7A326AB7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_SRP_SHA_RSA_WITH_AES_256_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40579EA2DD7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_SRP_SHA_WITH_AES_256_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40076188F67F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40B7495F917F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4067728DDD7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40476F14287F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4027FD71617F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40D70971D97F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40F77AF16C7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "400712654B7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4027FF6D927F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40E7A1E1837F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_256_CBC_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4027BCD0037F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_256_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "408743EA097F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40D7722E117F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40477F63677F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40179B44967F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_SRP_SHA_DSS_WITH_AES_128_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40A7D323317F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_SRP_SHA_RSA_WITH_AES_128_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40E772F07E7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_SRP_SHA_WITH_AES_128_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40972700177F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40C730AEFC7E0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40F783772C7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4087A51D2D7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40278426947F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40A7BEAA617F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40B7A416CE7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40175B7BF17F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_AES_128_CBC_SHA",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: AES128-SHA\nPeer certificate: CN = localhost\nVerification: OK\nDONE\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40E785AB4F7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_128_CBC_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40D79F57197F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_AES_128_CBC_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40D753283E7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4067D055227F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_ECDSA_WITH_NULL_SHA",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "suite authenticates with EC; served certificate key is RSA"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "suite:TLS_ECDHE_RSA_WITH_NULL_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4057D099437F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDH_anon_WITH_NULL_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "401777B0C27F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_NULL_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40E77166757F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_NULL_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "403769DFC07F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_NULL_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40670E17587F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_ECDHE_PSK_WITH_NULL_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40275FC9847F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_NULL_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40B78F2B9F7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_NULL_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "4087CF0CAD7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_NULL_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40E700A3D67F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_NULL_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40274867107F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_PSK_WITH_NULL_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "409703ED997F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_DHE_PSK_WITH_NULL_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40C7E9A3DC7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_NULL_SHA",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40D7E207EE7F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_RSA_WITH_NULL_MD5",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40870756C87F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_NULL_SHA384",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40C7C860567F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_NULL_SHA256",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40372875CB7F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_PSK_WITH_NULL_SHA",
+   "outcome": "inconclusive",
+   "per_version": [
+    {
+     "version": "-tls1_2",
+     "outcome": "inconclusive",
+     "reason": "local:ssl_cipher_list_to_bytes:no ciphers available"
+    }
+   ],
+   "raw": "40C75F02377F0000:error:0A0000B5:SSL routines:ssl_cipher_list_to_bytes:no ciphers available:../ssl/statem/statem_clnt.c:3746:No ciphers enabled for max supported SSL/TLS version\n"
+  },
+  {
+   "asset": "suite:TLS_AES_128_GCM_SHA256",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "suite:TLS_AES_256_GCM_SHA384",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "suite:TLS_CHACHA20_POLY1305_SHA256",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "suite:TLS_AES_128_CCM_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "4017AB25607F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "suite:TLS_AES_128_CCM_8_SHA256",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40A7E753837F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "group:x25519",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "group:x448",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X448, 448 bits\nDONE\n"
+  },
+  {
+   "asset": "group:secp256r1",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: ECDH, prime256v1, 256 bits\nDONE\n"
+  },
+  {
+   "asset": "group:secp384r1",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: ECDH, secp384r1, 384 bits\nDONE\n"
+  },
+  {
+   "asset": "group:secp521r1",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: ECDH, secp521r1, 521 bits\nDONE\n"
+  },
+  {
+   "asset": "group:ffdhe2048",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "not-applicable",
+     "reason": "ffdhe groups are not negotiated via supported_groups in TLS 1.2 by OpenSSL 3.0"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: DH, 2048 bits\nDONE\n"
+  },
+  {
+   "asset": "group:ffdhe3072",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "not-applicable",
+     "reason": "ffdhe groups are not negotiated via supported_groups in TLS 1.2 by OpenSSL 3.0"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: DH, 3072 bits\nDONE\n"
+  },
+  {
+   "asset": "group:ffdhe4096",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "not-applicable",
+     "reason": "ffdhe groups are not negotiated via supported_groups in TLS 1.2 by OpenSSL 3.0"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: DH, 4096 bits\nDONE\n"
+  },
+  {
+   "asset": "group:ffdhe6144",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "not-applicable",
+     "reason": "ffdhe groups are not negotiated via supported_groups in TLS 1.2 by OpenSSL 3.0"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: DH, 6144 bits\nDONE\n"
+  },
+  {
+   "asset": "group:ffdhe8192",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "not-applicable",
+     "reason": "ffdhe groups are not negotiated via supported_groups in TLS 1.2 by OpenSSL 3.0"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nServer Temp Key: DH, 8192 bits\nDONE\n"
+  },
+  {
+   "asset": "sigalg:rsa_pss_rsae_sha256",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "sigalg:rsa_pss_rsae_sha384",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA384\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "sigalg:rsa_pss_rsae_sha512",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "enabled"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA512\nSignature type: RSA-PSS\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "sigalg:rsa_pkcs1_sha256",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "not-applicable",
+     "reason": "not allowed for TLS 1.3 handshake signatures (RFC 8446 4.2.3); may still appear in certificates"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA256\nSignature type: RSA\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "sigalg:rsa_pkcs1_sha384",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "not-applicable",
+     "reason": "not allowed for TLS 1.3 handshake signatures (RFC 8446 4.2.3); may still appear in certificates"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA384\nSignature type: RSA\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "sigalg:rsa_pkcs1_sha512",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "not-applicable",
+     "reason": "not allowed for TLS 1.3 handshake signatures (RFC 8446 4.2.3); may still appear in certificates"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "enabled"
+    }
+   ],
+   "raw": "Can't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.2\nCiphersuite: ECDHE-RSA-AES128-SHA\nPeer certificate: CN = localhost\nHash used: SHA512\nSignature type: RSA\nVerification: OK\nSupported Elliptic Curve Point Formats: uncompressed:ansiX962_compressed_prime:ansiX962_compressed_char2\nServer Temp Key: X25519, 253 bits\nDONE\n"
+  },
+  {
+   "asset": "sigalg:ecdsa_secp256r1_sha256",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "incompatible",
+     "reason": "scheme needs a different key type than the served RSA certificate"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "scheme needs a different key type than the served RSA certificate"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "sigalg:ecdsa_secp384r1_sha384",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "incompatible",
+     "reason": "scheme needs a different key type than the served RSA certificate"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "scheme needs a different key type than the served RSA certificate"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "sigalg:ed25519",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "incompatible",
+     "reason": "scheme needs a different key type than the served RSA certificate"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "scheme needs a different key type than the served RSA certificate"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "sigalg:rsa_pkcs1_sha1",
+   "outcome": "rejected",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "not-applicable",
+     "reason": "not allowed for TLS 1.3 handshake signatures (RFC 8446 4.2.3); may still appear in certificates"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "rejected_with_controls",
+     "peer_alert": "sslv3 alert handshake failure",
+     "alert_number": 40
+    }
+   ],
+   "raw": "40D7DF70997F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../ssl/record/rec_layer_s3.c:1599:SSL alert number 40\n"
+  },
+  {
+   "asset": "sigalg:ecdsa_sha1",
+   "outcome": "incompatible",
+   "per_version": [
+    {
+     "version": "-tls1_3",
+     "outcome": "not-applicable",
+     "reason": "not allowed for TLS 1.3 handshake signatures (RFC 8446 4.2.3); may still appear in certificates"
+    },
+    {
+     "version": "-tls1_2",
+     "outcome": "incompatible",
+     "reason": "scheme needs a different key type than the served RSA certificate"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "certsig:sha256WithRSAEncryption",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-",
+     "outcome": "enabled",
+     "source": "served certificate"
+    }
+   ],
+   "raw": ""
+  },
+  {
+   "asset": "certkey:RSA-2048",
+   "outcome": "enabled",
+   "per_version": [
+    {
+     "version": "-",
+     "outcome": "enabled",
+     "source": "served certificate"
+    }
+   ],
+   "raw": ""
+  }
+ ],
+ "probe_meta": {
+  "client": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+  "parser_profile": "validated",
+  "controls": {
+   "-tls1_3": {
+    "before": {
+     "ok": true,
+     "suite": "TLS_AES_256_GCM_SHA384",
+     "group": "x25519",
+     "sigalg": "rsa_pss_rsae_sha256"
+    },
+    "after": {
+     "ok": true,
+     "suite": "TLS_AES_256_GCM_SHA384",
+     "group": "x25519",
+     "sigalg": "rsa_pss_rsae_sha256"
+    }
+   },
+   "-tls1_2": {
+    "before": {
+     "ok": true,
+     "suite": "ECDHE-RSA-AES128-SHA",
+     "group": "x25519",
+     "sigalg": "rsa_pss_rsae_sha256"
+    },
+    "after": {
+     "ok": true,
+     "suite": "ECDHE-RSA-AES128-SHA",
+     "group": "x25519",
+     "sigalg": "rsa_pss_rsae_sha256"
+    }
+   }
+  }
+ },
+ "cross_check_python_ssl": {
+  "agree": 77,
+  "disagree": 0,
+  "disagreements": []
+ },
+ "workload": [
+  {
+   "tls_version": "max",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "tls_version": "max",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "tls_version": "max",
+   "rc": 0,
+   "err": ""
+  },
+  {
+   "tls_version": "tlsv1.2",
+   "rc": 0,
+   "err": ""
+  }
+ ],
+ "behaviour_summary": {
+  "status": "inconclusive",
+  "uses": 299,
+  "failed_uses": 0,
+  "repetitions": 0,
+  "token_domains": 1,
+  "contexts": {
+   "dec:AES-128-CBC@libssl.so.3#tls12-record": {
+    "contexts": 19,
+    "done": 0
+   },
+   "dec:AES-128-GCM@libssl.so.3#none": {
+    "contexts": 2,
+    "done": 2
+   },
+   "dec:AES-128-GCM@libssl.so.3#tls12-record": {
+    "contexts": 2,
+    "done": 0
+   },
+   "dec:AES-256-GCM@libssl.so.3#none": {
+    "contexts": 41,
+    "done": 41
+   },
+   "dec:AES-256-GCM@libssl.so.3#tls13-seq-nonce": {
+    "contexts": 4,
+    "done": 128
+   },
+   "dec:ChaCha20-Poly1305@libssl.so.3#none": {
+    "contexts": 2,
+    "done": 2
+   },
+   "enc:AES-128-CBC@libssl.so.3#tls12-record": {
+    "contexts": 19,
+    "done": 0
+   },
+   "enc:AES-128-GCM@libssl.so.3#tls12-record": {
+    "contexts": 2,
+    "done": 0
+   },
+   "enc:AES-128-GCM@libssl.so.3#tls13-seq-nonce": {
+    "contexts": 2,
+    "done": 7
+   },
+   "enc:AES-256-CBC@libssl.so.3#none": {
+    "contexts": 71,
+    "done": 71
+   },
+   "enc:AES-256-GCM@libssl.so.3#tls13-seq-nonce": {
+    "contexts": 46,
+    "done": 285
+   },
+   "enc:ChaCha20-Poly1305@libssl.so.3#tls13-seq-nonce": {
+    "contexts": 2,
+    "done": 7
+   }
+  },
+  "completed": {
+   "enc:AES-256-GCM@libssl.so.3": 285,
+   "dec:AES-256-GCM@libssl.so.3": 169,
+   "enc:AES-256-CBC@libssl.so.3": 71,
+   "dec:AES-128-CBC@libssl.so.3": 0,
+   "enc:AES-128-CBC@libssl.so.3": 0,
+   "dec:AES-128-GCM@libssl.so.3": 2,
+   "enc:AES-128-GCM@libssl.so.3": 7,
+   "enc:ChaCha20-Poly1305@libssl.so.3": 7,
+   "dec:ChaCha20-Poly1305@libssl.so.3": 2
+  },
+  "algorithms": {
+   "enc:AES-256-GCM": 46,
+   "dec:AES-256-GCM": 45,
+   "enc:AES-256-CBC": 71,
+   "dec:AES-128-CBC": 19,
+   "enc:AES-128-CBC": 19,
+   "dec:AES-128-GCM": 4,
+   "enc:AES-128-GCM": 4,
+   "enc:ChaCha20-Poly1305": 2,
+   "dec:ChaCha20-Poly1305": 2
+  },
+  "cross_context_key_reuse": [
+   "enc:AES-256-CBC@libssl.so.3"
+  ],
+  "digests": {
+   "SHA2-384@libssl.so.3": 161,
+   "SHA2-256@libssl.so.3": 77
+  },
+  "kdf": [],
+  "kdf_failed": [],
+  "processes": 1,
+  "integrity_errors": [],
+  "coverage_warnings": [
+   "CV_UNSUPPORTED internal_iv cipher=AES-128-GCM ctrl=0x12 ctx=366",
+   "CV_UNSUPPORTED internal_iv cipher=AES-128-GCM ctrl=0x12 ctx=54",
+   "CV_UNSUPPORTED params key=tls-version cipher=AES-128-GCM ctx=366",
+   "CV_UNSUPPORTED params key=tls-version cipher=AES-128-GCM ctx=54"
+  ],
+  "warnings": [
+   "CV_UNSUPPORTED internal_iv cipher=AES-128-GCM ctrl=0x12 ctx=366",
+   "CV_UNSUPPORTED internal_iv cipher=AES-128-GCM ctrl=0x12 ctx=54",
+   "CV_UNSUPPORTED params key=tls-version cipher=AES-128-GCM ctx=366",
+   "CV_UNSUPPORTED params key=tls-version cipher=AES-128-GCM ctx=54"
+  ],
+  "assurance": "finite observation of hooked EVP calls; not proof of absence"
+ },
+ "behaviour_assets": {
+  "alg:AES-128-CBC": {
+   "executed": true,
+   "purposes": [
+    "tls12-record"
+   ],
+   "callers": [
+    "libssl.so.3"
+   ],
+   "completed": 0,
+   "attrs": {},
+   "observations": []
+  },
+  "alg:AES-128-GCM": {
+   "executed": true,
+   "purposes": [
+    "tls12-record",
+    "tls13-record",
+    "unknown"
+   ],
+   "callers": [
+    "libssl.so.3"
+   ],
+   "completed": 9,
+   "attrs": {},
+   "observations": []
+  },
+  "alg:AES-256-GCM": {
+   "executed": true,
+   "purposes": [
+    "tls13-record",
+    "unknown"
+   ],
+   "callers": [
+    "libssl.so.3"
+   ],
+   "completed": 454,
+   "attrs": {},
+   "observations": []
+  },
+  "alg:ChaCha20-Poly1305": {
+   "executed": true,
+   "purposes": [
+    "tls13-record",
+    "unknown"
+   ],
+   "callers": [
+    "libssl.so.3"
+   ],
+   "completed": 9,
+   "attrs": {},
+   "observations": []
+  },
+  "alg:AES-256-CBC": {
+   "executed": true,
+   "purposes": [
+    "unknown"
+   ],
+   "callers": [
+    "libssl.so.3"
+   ],
+   "completed": 71,
+   "attrs": {},
+   "observations": [
+    "cross-context key reuse (libssl.so.3)"
+   ]
+  }
+ },
+ "behaviour_excluded": false,
+ "password_file_assets": [],
+ "evidence_live_assets": [
+  "alg:AES-128-CBC",
+  "alg:AES-128-GCM",
+  "alg:AES-256-CBC",
+  "alg:AES-256-GCM",
+  "alg:ChaCha20-Poly1305",
+  "certkey:RSA-2048",
+  "certsig:sha256WithRSAEncryption",
+  "group:ffdhe2048",
+  "group:ffdhe3072",
+  "group:ffdhe4096",
+  "group:ffdhe6144",
+  "group:ffdhe8192",
+  "group:secp256r1",
+  "group:secp384r1",
+  "group:secp521r1",
+  "group:x25519",
+  "group:x448",
+  "proto:tls1.2",
+  "proto:tls1.3",
+  "sigalg:rsa_pkcs1_sha256",
+  "sigalg:rsa_pkcs1_sha384",
+  "sigalg:rsa_pkcs1_sha512",
+  "sigalg:rsa_pss_rsae_sha256",
+  "sigalg:rsa_pss_rsae_sha384",
+  "sigalg:rsa_pss_rsae_sha512",
+  "suite:TLS_AES_128_GCM_SHA256",
+  "suite:TLS_AES_256_GCM_SHA384",
+  "suite:TLS_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+  "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_RSA_WITH_AES_128_CBC_SHA"
+ ],
+ "cboms": {
+  "literal": {
+   "schema_valid": true,
+   "schema_error": null,
+   "roundtrip_equal": true,
+   "parse_problems": [
+    "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA: protocol version not stated",
+    "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256: protocol version not stated",
+    "TLS_RSA_WITH_AES_128_CBC_SHA: protocol version not stated"
+   ],
+   "declared": [
+    "certkey:RSA-2048",
+    "certsig:sha256WithRSAEncryption",
+    "proto:tls1.1",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_RSA_WITH_AES_128_CBC_SHA"
+   ],
+   "report": {
+    "scope": "deployment",
+    "counts": {
+     "EXPLAINED": 1,
+     "UNDECLARED": 25,
+     "NOT_CLAIMED": 6,
+     "SUPPORTED": 5,
+     "CONTRADICTED": 1
+    },
+    "attribute_counts": {},
+    "assets": [
+     {
+      "asset": "alg:AES-128-CBC",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "tls12-record"
+      ],
+      "verdict": "EXPLAINED",
+      "verdict_by_scope": {
+       "deployment": "EXPLAINED",
+       "product": "EXPLAINED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "alg:AES-128-GCM",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "tls12-record",
+       "tls13-record",
+       "unknown"
+      ],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "purpose unknown and no declared, enabled claim implies this algorithm"
+      ]
+     },
+     {
+      "asset": "alg:AES-256-CBC",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "unknown"
+      ],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "purpose unknown and no declared, enabled claim implies this algorithm",
+       "cross-context key reuse (libssl.so.3)"
+      ]
+     },
+     {
+      "asset": "alg:AES-256-GCM",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "tls13-record",
+       "unknown"
+      ],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "purpose unknown and no declared, enabled claim implies this algorithm"
+      ]
+     },
+     {
+      "asset": "alg:ChaCha20-Poly1305",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "tls13-record",
+       "unknown"
+      ],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "purpose unknown and no declared, enabled claim implies this algorithm"
+      ]
+     },
+     {
+      "asset": "alg:SHA-1",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "alg:SHA-512",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "api:tls",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "unknown",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "certkey:RSA-2048",
+      "declared": true,
+      "region": "101",
+      "P_app": "unknown",
+      "P_lib": "unknown",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "certsig:sha256WithRSAEncryption",
+      "declared": true,
+      "region": "101",
+      "P_app": "unknown",
+      "P_lib": "unknown",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe2048",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe3072",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe4096",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe6144",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe8192",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:secp256r1",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:secp384r1",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:secp521r1",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:x25519",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:x448",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "kdf:PBKDF2-HMAC",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "unknown",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "kdf:PBKDF2-HMAC-SHA512",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "proto:tls1.1",
+      "declared": true,
+      "region": "110",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "rejected",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "CONTRADICTED",
+      "verdict_by_scope": {
+       "deployment": "CONTRADICTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "rejected under every probed condition"
+      ]
+     },
+     {
+      "asset": "proto:tls1.2",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "proto:tls1.3",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "rng:OpenSSL-DRBG",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "unknown",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pkcs1_sha256",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pkcs1_sha384",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pkcs1_sha512",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pss_rsae_sha256",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pss_rsae_sha384",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pss_rsae_sha512",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_AES_128_GCM_SHA256",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_AES_256_GCM_SHA384",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_CHACHA20_POLY1305_SHA256",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_RSA_WITH_AES_128_CBC_SHA",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     }
+    ]
+   },
+   "ablation": {
+    "I": {
+     "discrepancies": [],
+     "attribute_mismatch": [],
+     "unverified_claims": 6,
+     "unattributed": 0,
+     "supported_claims": 0
+    },
+    "E": {
+     "discrepancies": [
+      "group:ffdhe2048=UNDECLARED",
+      "group:ffdhe3072=UNDECLARED",
+      "group:ffdhe4096=UNDECLARED",
+      "group:ffdhe6144=UNDECLARED",
+      "group:ffdhe8192=UNDECLARED",
+      "group:secp256r1=UNDECLARED",
+      "group:secp384r1=UNDECLARED",
+      "group:secp521r1=UNDECLARED",
+      "group:x25519=UNDECLARED",
+      "group:x448=UNDECLARED",
+      "proto:tls1.1=CONTRADICTED",
+      "proto:tls1.2=UNDECLARED",
+      "proto:tls1.3=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha256=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha384=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha512=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha256=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha384=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha512=UNDECLARED",
+      "suite:TLS_AES_128_GCM_SHA256=UNDECLARED",
+      "suite:TLS_AES_256_GCM_SHA384=UNDECLARED",
+      "suite:TLS_CHACHA20_POLY1305_SHA256=UNDECLARED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 0,
+     "unattributed": 0,
+     "supported_claims": 5
+    },
+    "B": {
+     "discrepancies": [
+      "alg:AES-128-CBC=UNDECLARED",
+      "alg:AES-128-GCM=UNDECLARED",
+      "alg:AES-256-CBC=UNDECLARED",
+      "alg:AES-256-GCM=UNDECLARED",
+      "alg:ChaCha20-Poly1305=UNDECLARED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 6,
+     "unattributed": 0,
+     "supported_claims": 0
+    },
+    "IE": {
+     "discrepancies": [
+      "group:ffdhe2048=UNDECLARED",
+      "group:ffdhe3072=UNDECLARED",
+      "group:ffdhe4096=UNDECLARED",
+      "group:ffdhe6144=UNDECLARED",
+      "group:ffdhe8192=UNDECLARED",
+      "group:secp256r1=UNDECLARED",
+      "group:secp384r1=UNDECLARED",
+      "group:secp521r1=UNDECLARED",
+      "group:x25519=UNDECLARED",
+      "group:x448=UNDECLARED",
+      "proto:tls1.1=CONTRADICTED",
+      "proto:tls1.2=UNDECLARED",
+      "proto:tls1.3=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha256=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha384=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha512=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha256=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha384=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha512=UNDECLARED",
+      "suite:TLS_AES_128_GCM_SHA256=UNDECLARED",
+      "suite:TLS_AES_256_GCM_SHA384=UNDECLARED",
+      "suite:TLS_CHACHA20_POLY1305_SHA256=UNDECLARED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 0,
+     "unattributed": 0,
+     "supported_claims": 5
+    },
+    "IB": {
+     "discrepancies": [
+      "alg:AES-128-CBC=UNDECLARED",
+      "alg:AES-128-GCM=UNDECLARED",
+      "alg:AES-256-CBC=UNDECLARED",
+      "alg:AES-256-GCM=UNDECLARED",
+      "alg:ChaCha20-Poly1305=UNDECLARED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 6,
+     "unattributed": 0,
+     "supported_claims": 0
+    },
+    "EB": {
+     "discrepancies": [
+      "alg:AES-128-GCM=UNDECLARED",
+      "alg:AES-256-CBC=UNDECLARED",
+      "alg:AES-256-GCM=UNDECLARED",
+      "alg:ChaCha20-Poly1305=UNDECLARED",
+      "group:ffdhe2048=UNDECLARED",
+      "group:ffdhe3072=UNDECLARED",
+      "group:ffdhe4096=UNDECLARED",
+      "group:ffdhe6144=UNDECLARED",
+      "group:ffdhe8192=UNDECLARED",
+      "group:secp256r1=UNDECLARED",
+      "group:secp384r1=UNDECLARED",
+      "group:secp521r1=UNDECLARED",
+      "group:x25519=UNDECLARED",
+      "group:x448=UNDECLARED",
+      "proto:tls1.1=CONTRADICTED",
+      "proto:tls1.2=UNDECLARED",
+      "proto:tls1.3=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha256=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha384=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha512=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha256=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha384=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha512=UNDECLARED",
+      "suite:TLS_AES_128_GCM_SHA256=UNDECLARED",
+      "suite:TLS_AES_256_GCM_SHA384=UNDECLARED",
+      "suite:TLS_CHACHA20_POLY1305_SHA256=UNDECLARED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 0,
+     "unattributed": 0,
+     "supported_claims": 5
+    },
+    "IEB": {
+     "discrepancies": [
+      "alg:AES-128-GCM=UNDECLARED",
+      "alg:AES-256-CBC=UNDECLARED",
+      "alg:AES-256-GCM=UNDECLARED",
+      "alg:ChaCha20-Poly1305=UNDECLARED",
+      "group:ffdhe2048=UNDECLARED",
+      "group:ffdhe3072=UNDECLARED",
+      "group:ffdhe4096=UNDECLARED",
+      "group:ffdhe6144=UNDECLARED",
+      "group:ffdhe8192=UNDECLARED",
+      "group:secp256r1=UNDECLARED",
+      "group:secp384r1=UNDECLARED",
+      "group:secp521r1=UNDECLARED",
+      "group:x25519=UNDECLARED",
+      "group:x448=UNDECLARED",
+      "proto:tls1.1=CONTRADICTED",
+      "proto:tls1.2=UNDECLARED",
+      "proto:tls1.3=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha256=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha384=UNDECLARED",
+      "sigalg:rsa_pkcs1_sha512=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha256=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha384=UNDECLARED",
+      "sigalg:rsa_pss_rsae_sha512=UNDECLARED",
+      "suite:TLS_AES_128_GCM_SHA256=UNDECLARED",
+      "suite:TLS_AES_256_GCM_SHA384=UNDECLARED",
+      "suite:TLS_CHACHA20_POLY1305_SHA256=UNDECLARED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 0,
+     "unattributed": 0,
+     "supported_claims": 5
+    }
+   }
+  },
+  "doc_aware": {
+   "schema_valid": true,
+   "schema_error": null,
+   "roundtrip_equal": true,
+   "parse_problems": [],
+   "declared": [
+    "certkey:RSA-2048",
+    "certsig:sha256WithRSAEncryption",
+    "group:ffdhe2048",
+    "group:ffdhe3072",
+    "group:ffdhe4096",
+    "group:ffdhe6144",
+    "group:ffdhe8192",
+    "group:secp256r1",
+    "group:secp384r1",
+    "group:secp521r1",
+    "group:x25519",
+    "group:x448",
+    "proto:tls1.1",
+    "proto:tls1.2",
+    "proto:tls1.3",
+    "sigalg:rsa_pkcs1_sha256",
+    "sigalg:rsa_pkcs1_sha384",
+    "sigalg:rsa_pkcs1_sha512",
+    "sigalg:rsa_pss_rsae_sha256",
+    "sigalg:rsa_pss_rsae_sha384",
+    "sigalg:rsa_pss_rsae_sha512",
+    "suite:TLS_AES_128_GCM_SHA256",
+    "suite:TLS_AES_256_GCM_SHA384",
+    "suite:TLS_CHACHA20_POLY1305_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_RSA_WITH_AES_128_CBC_SHA"
+   ],
+   "report": {
+    "scope": "deployment",
+    "counts": {
+     "EXPLAINED": 1,
+     "UNATTRIBUTED": 3,
+     "UNDECLARED": 1,
+     "NOT_CLAIMED": 6,
+     "SUPPORTED": 26,
+     "CONTRADICTED": 1
+    },
+    "attribute_counts": {},
+    "assets": [
+     {
+      "asset": "alg:AES-128-CBC",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "tls12-record"
+      ],
+      "verdict": "EXPLAINED",
+      "verdict_by_scope": {
+       "deployment": "EXPLAINED",
+       "product": "EXPLAINED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "alg:AES-128-GCM",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "tls12-record",
+       "tls13-record",
+       "unknown"
+      ],
+      "verdict": "UNATTRIBUTED",
+      "verdict_by_scope": {
+       "deployment": "UNATTRIBUTED",
+       "product": "UNATTRIBUTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "used with unknown purpose (no API-usage signature, e.g. single-record context); a declared, enabled suite would explain it only if this were record protection - manual review"
+      ]
+     },
+     {
+      "asset": "alg:AES-256-CBC",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "unknown"
+      ],
+      "verdict": "UNDECLARED",
+      "verdict_by_scope": {
+       "deployment": "UNDECLARED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "purpose unknown and no declared, enabled claim implies this algorithm",
+       "cross-context key reuse (libssl.so.3)"
+      ]
+     },
+     {
+      "asset": "alg:AES-256-GCM",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "tls13-record",
+       "unknown"
+      ],
+      "verdict": "UNATTRIBUTED",
+      "verdict_by_scope": {
+       "deployment": "UNATTRIBUTED",
+       "product": "UNATTRIBUTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "used with unknown purpose (no API-usage signature, e.g. single-record context); a declared, enabled suite would explain it only if this were record protection - manual review"
+      ]
+     },
+     {
+      "asset": "alg:ChaCha20-Poly1305",
+      "declared": false,
+      "region": "011",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "executed",
+      "purposes": [
+       "tls13-record",
+       "unknown"
+      ],
+      "verdict": "UNATTRIBUTED",
+      "verdict_by_scope": {
+       "deployment": "UNATTRIBUTED",
+       "product": "UNATTRIBUTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "used with unknown purpose (no API-usage signature, e.g. single-record context); a declared, enabled suite would explain it only if this were record protection - manual review"
+      ]
+     },
+     {
+      "asset": "alg:SHA-1",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "alg:SHA-512",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "api:tls",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "unknown",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "certkey:RSA-2048",
+      "declared": true,
+      "region": "101",
+      "P_app": "unknown",
+      "P_lib": "unknown",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "certsig:sha256WithRSAEncryption",
+      "declared": true,
+      "region": "101",
+      "P_app": "unknown",
+      "P_lib": "unknown",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe2048",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe3072",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe4096",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe6144",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:ffdhe8192",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:secp256r1",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:secp384r1",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:secp521r1",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:x25519",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "group:x448",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "kdf:PBKDF2-HMAC",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "unknown",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "kdf:PBKDF2-HMAC-SHA512",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "present",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "proto:tls1.1",
+      "declared": true,
+      "region": "110",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "rejected",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "CONTRADICTED",
+      "verdict_by_scope": {
+       "deployment": "CONTRADICTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": [
+       "rejected under every probed condition"
+      ]
+     },
+     {
+      "asset": "proto:tls1.2",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "proto:tls1.3",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "rng:OpenSSL-DRBG",
+      "declared": false,
+      "region": "010",
+      "P_app": "present",
+      "P_lib": "unknown",
+      "E": "unknown",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "NOT_CLAIMED",
+      "verdict_by_scope": {
+       "deployment": "NOT_CLAIMED",
+       "product": "UNDECLARED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pkcs1_sha256",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pkcs1_sha384",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pkcs1_sha512",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pss_rsae_sha256",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pss_rsae_sha384",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "sigalg:rsa_pss_rsae_sha512",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_AES_128_GCM_SHA256",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_AES_256_GCM_SHA384",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_CHACHA20_POLY1305_SHA256",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     },
+     {
+      "asset": "suite:TLS_RSA_WITH_AES_128_CBC_SHA",
+      "declared": true,
+      "region": "111",
+      "P_app": "unknown",
+      "P_lib": "present",
+      "E": "enabled",
+      "X": "not-observed",
+      "purposes": [],
+      "verdict": "SUPPORTED",
+      "verdict_by_scope": {
+       "deployment": "SUPPORTED",
+       "product": "SUPPORTED"
+      },
+      "attributes": {},
+      "observed_attributes": {},
+      "reasons": []
+     }
+    ]
+   },
+   "ablation": {
+    "I": {
+     "discrepancies": [],
+     "attribute_mismatch": [],
+     "unverified_claims": 27,
+     "unattributed": 0,
+     "supported_claims": 0
+    },
+    "E": {
+     "discrepancies": [
+      "proto:tls1.1=CONTRADICTED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 0,
+     "unattributed": 0,
+     "supported_claims": 26
+    },
+    "B": {
+     "discrepancies": [
+      "alg:AES-128-CBC=UNDECLARED",
+      "alg:AES-128-GCM=UNDECLARED",
+      "alg:AES-256-CBC=UNDECLARED",
+      "alg:AES-256-GCM=UNDECLARED",
+      "alg:ChaCha20-Poly1305=UNDECLARED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 27,
+     "unattributed": 0,
+     "supported_claims": 0
+    },
+    "IE": {
+     "discrepancies": [
+      "proto:tls1.1=CONTRADICTED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 0,
+     "unattributed": 0,
+     "supported_claims": 26
+    },
+    "IB": {
+     "discrepancies": [
+      "alg:AES-128-CBC=UNDECLARED",
+      "alg:AES-128-GCM=UNDECLARED",
+      "alg:AES-256-CBC=UNDECLARED",
+      "alg:AES-256-GCM=UNDECLARED",
+      "alg:ChaCha20-Poly1305=UNDECLARED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 27,
+     "unattributed": 0,
+     "supported_claims": 0
+    },
+    "EB": {
+     "discrepancies": [
+      "alg:AES-256-CBC=UNDECLARED",
+      "proto:tls1.1=CONTRADICTED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 0,
+     "unattributed": 3,
+     "supported_claims": 26
+    },
+    "IEB": {
+     "discrepancies": [
+      "alg:AES-256-CBC=UNDECLARED",
+      "proto:tls1.1=CONTRADICTED"
+     ],
+     "attribute_mismatch": [],
+     "unverified_claims": 0,
+     "unattributed": 3,
+     "supported_claims": 26
+    }
+   }
+  }
+ },
+ "evidence_cbom": {
+  "schema_valid": true,
+  "baseline_counts": {
+   "SUPPORTED": 31,
+   "NOT_CLAIMED": 6
+  },
+  "baseline_attribute_counts": {}
+ },
+ "mutations": [
+  {
+   "operator": "drop_enabled_suite",
+   "target": "suite:TLS_AES_128_GCM_SHA256",
+   "expected": "UNDECLARED",
+   "observed": "UNDECLARED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  },
+  {
+   "operator": "add_rejected_suite",
+   "target": "suite:TLS_AES_128_CCM_8_SHA256",
+   "expected": "CONTRADICTED",
+   "observed": "CONTRADICTED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  },
+  {
+   "operator": "add_suite_absent_from_artifact",
+   "target": "suite:TLS_RSA_WITH_RC4_128_SHA",
+   "expected": "CONTRADICTED",
+   "observed": "CONTRADICTED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  },
+  {
+   "operator": "drop_enabled_protocol",
+   "target": "proto:tls1.2",
+   "expected": "UNDECLARED",
+   "observed": "UNDECLARED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  },
+  {
+   "operator": "add_rejected_protocol",
+   "target": "proto:tls1",
+   "expected": "CONTRADICTED",
+   "observed": "CONTRADICTED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  },
+  {
+   "operator": "drop_enabled_group",
+   "target": "group:ffdhe2048",
+   "expected": "UNDECLARED",
+   "observed": "UNDECLARED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  },
+  {
+   "operator": "wrong_certificate_key",
+   "target": "certkey:RSA-4096",
+   "expected": "CONTRADICTED",
+   "observed": "CONTRADICTED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  },
+  {
+   "operator": "drop_observed_algorithm",
+   "target": "alg:AES-256-CBC",
+   "expected": "UNDECLARED",
+   "observed": "UNDECLARED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  },
+  {
+   "operator": "add_unobserved_algorithm",
+   "target": "alg:AES-128-CCM",
+   "expected": "UNVERIFIED",
+   "observed": "UNVERIFIED",
+   "schema_valid": true,
+   "correct": true,
+   "side_effects": {}
+  }
+ ],
+ "policy": {
+  "version": "cryptoclaim-policy-2026.11.28c",
+  "sources": {
+   "SP800-52r2": "NIST SP 800-52 Rev. 2 (2019), TLS server guidance",
+   "SP800-132": "NIST SP 800-132 (2010), PBKDF for storage applications; recommends >= 1,000 iterations",
+   "OWASP-PSCS": "OWASP Password Storage Cheat Sheet, read 2026-11-28: PBKDF2-HMAC-SHA512 220,000 iterations (chosen advisory threshold)",
+   "OWASP-ASVS-5.0.0": "OWASP ASVS 5.0.0 (May 2025), V11.4.2 L2 and Appendix C: PBKDF2-HMAC-SHA-512 iterations >= 210,000"
+  },
+  "findings": [
+   {
+    "severity": "info",
+    "asset": "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+    "source": "SP800-52r2",
+    "rule": "CBC (non-AEAD) suite enabled"
+   },
+   {
+    "severity": "weak",
+    "asset": "suite:TLS_RSA_WITH_AES_128_CBC_SHA",
+    "source": "SP800-52r2",
+    "rule": "static-RSA key transport: no forward secrecy"
+   },
+   {
+    "severity": "info",
+    "asset": "group:*",
+    "source": "-",
+    "rule": "no post-quantum or hybrid key-exchange group enabled (none available in OpenSSL 3.0)"
+   }
+  ]
+ }
+}

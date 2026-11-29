@@ -1,0 +1,56 @@
+[
+  {
+    "mode": "standard",
+    "compiled_symbol_candidates": [
+      "MD5",
+      "SHA-256",
+      "SHA-512"
+    ],
+    "executed_call_site_lines": [
+      "SHA-256"
+    ],
+    "expected_present": [
+      "MD5",
+      "SHA-256",
+      "SHA-512"
+    ],
+    "expected_executed": [
+      "SHA-256"
+    ],
+    "asset_line_counts": {
+      "MD5": 0,
+      "SHA-256": 1,
+      "SHA-512": 0
+    },
+    "present_match": true,
+    "execution_match": true
+  },
+  {
+    "mode": "extended",
+    "compiled_symbol_candidates": [
+      "MD5",
+      "SHA-256",
+      "SHA-512"
+    ],
+    "executed_call_site_lines": [
+      "SHA-256",
+      "SHA-512"
+    ],
+    "expected_present": [
+      "MD5",
+      "SHA-256",
+      "SHA-512"
+    ],
+    "expected_executed": [
+      "SHA-256",
+      "SHA-512"
+    ],
+    "asset_line_counts": {
+      "MD5": 0,
+      "SHA-256": 1,
+      "SHA-512": 1
+    },
+    "present_match": true,
+    "execution_match": true
+  }
+]

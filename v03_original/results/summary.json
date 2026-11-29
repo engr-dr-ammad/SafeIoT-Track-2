@@ -1,0 +1,62 @@
+{
+  "nonce_workloads": 8,
+  "nonce_operations": 23,
+  "nonce_expected_events": 6,
+  "nonce_observed_events": 6,
+  "nonce_exact_workloads": 8,
+  "tls_probes": 16,
+  "targeted_success": 7,
+  "targeted_rejected": 5,
+  "mutations": 32,
+  "incorrect_cboms": 28,
+  "comparisons": {
+    "default_missing": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 12,
+      "precision": 1.0,
+      "recall": 0.5714285714285714
+    },
+    "default_extra": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 20,
+      "precision": null,
+      "recall": 0.0
+    },
+    "targeted_missing": {
+      "tp": 28,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "targeted_extra": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "config_missing": {
+      "tp": 28,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "config_extra": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "system": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "openssl_cli": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0"
+  }
+}

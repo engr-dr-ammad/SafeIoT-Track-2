@@ -1,0 +1,1067 @@
+{
+  "passed": 32,
+  "total": 32,
+  "monitor_sha256": "7233ad93cdab7b0dcc4b38f61826c12b21633928455253d50278aefafdae1f72",
+  "cases": [
+    {
+      "case": "oneshot128",
+      "pass": true,
+      "expected": {
+        "uses": 3,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 3,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 3
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 3,
+            "done": 3
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 3
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-128-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "oneshot192",
+      "pass": true,
+      "expected": {
+        "uses": 3,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 3,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-192-GCM@cases": 3
+        },
+        "contexts": {
+          "enc:AES-192-GCM@cases#none": {
+            "contexts": 3,
+            "done": 3
+          }
+        },
+        "algorithms": {
+          "enc:AES-192-GCM": 3
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-192-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "oneshot256",
+      "pass": true,
+      "expected": {
+        "uses": 3,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 3,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-256-GCM@cases": 3
+        },
+        "contexts": {
+          "enc:AES-256-GCM@cases#none": {
+            "contexts": 3,
+            "done": 3
+          }
+        },
+        "algorithms": {
+          "enc:AES-256-GCM": 3
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-256-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "oneshot256_repeat",
+      "pass": true,
+      "expected": {
+        "uses": 3,
+        "repetitions": 2,
+        "status": "repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 3,
+        "repetitions": 2,
+        "status": "repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-256-GCM@cases": 3
+        },
+        "contexts": {
+          "enc:AES-256-GCM@cases#none": {
+            "contexts": 3,
+            "done": 3
+          }
+        },
+        "algorithms": {
+          "enc:AES-256-GCM": 3
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-256-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "staged",
+      "pass": true,
+      "expected": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-256-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-256-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-256-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "staged_split",
+      "pass": true,
+      "expected": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "reuse_ctx_distinct",
+      "pass": true,
+      "expected": {
+        "uses": 3,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 3,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 3
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#tls13-seq-nonce": {
+            "contexts": 1,
+            "done": 3
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "reuse_ctx_same_iv",
+      "pass": true,
+      "expected": {
+        "uses": 3,
+        "repetitions": 2,
+        "status": "repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 3,
+        "repetitions": 2,
+        "status": "repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 3
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 3
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "chacha_repeat",
+      "pass": true,
+      "expected": {
+        "uses": 2,
+        "repetitions": 1,
+        "status": "repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 2,
+        "repetitions": 1,
+        "status": "repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:ChaCha20-Poly1305@cases": 2
+        },
+        "contexts": {
+          "enc:ChaCha20-Poly1305@cases#none": {
+            "contexts": 2,
+            "done": 2
+          }
+        },
+        "algorithms": {
+          "enc:ChaCha20-Poly1305": 2
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:ChaCha20-Poly1305@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "cipherinit_ex",
+      "pass": true,
+      "expected": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "decrypt_only",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": null
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [],
+        "completed": {
+          "dec:AES-128-GCM@cases": 0
+        },
+        "contexts": {
+          "dec:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 0
+          }
+        },
+        "algorithms": {
+          "dec:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "copy_both_used",
+      "pass": true,
+      "expected": {
+        "uses": 2,
+        "repetitions": 1,
+        "status": "repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 2,
+        "repetitions": 1,
+        "status": "repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 2
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 2,
+            "done": 2
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 2
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-128-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "internal_ivgen",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": "internal_iv"
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [
+          "CV_UNSUPPORTED internal_iv cipher=AES-128-GCM ctrl=0x12 ctx=2"
+        ],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": false
+    },
+    {
+      "case": "cbc",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": null
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-CBC@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-CBC@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-CBC": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "aad_only",
+      "pass": true,
+      "expected": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "legacy_init",
+      "pass": true,
+      "expected": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "multichunk",
+      "pass": true,
+      "expected": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "restart_fixed_iv",
+      "pass": true,
+      "expected": {
+        "uses": 2,
+        "repetitions": 1,
+        "status": "repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 2,
+        "repetitions": 1,
+        "status": "repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 2
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 2,
+            "done": 2
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 2
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-128-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "ivlen16",
+      "pass": true,
+      "expected": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 1,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "threads",
+      "pass": true,
+      "expected": {
+        "uses": 400,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 400,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 400
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 400,
+            "done": 400
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 400
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-128-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "fork_same_iv",
+      "pass": true,
+      "expected": {
+        "uses": 2,
+        "repetitions": 1,
+        "status": "repetition_observed",
+        "warning": "no CV_END"
+      },
+      "observed": {
+        "uses": 2,
+        "repetitions": 1,
+        "status": "repetition_observed",
+        "warnings": [
+          "pid 1269: no CV_END (process terminated abnormally or log truncated at end)"
+        ],
+        "completed": {
+          "enc:AES-128-GCM@cases": 2
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 2,
+            "done": 2
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 2
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-128-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "set_params_other",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": "params"
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [
+          "CV_UNSUPPORTED params key=tlsivfixed cipher=AES-128-GCM ctx=2"
+        ],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": false
+    },
+    {
+      "case": "different_keys_same_iv",
+      "pass": true,
+      "expected": {
+        "uses": 2,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 2,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 2
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 2,
+            "done": 2
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 2
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "kdf_zero_iter",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": null
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [],
+        "completed": {},
+        "contexts": {},
+        "algorithms": {},
+        "kdf": [],
+        "kdf_failed": [
+          {
+            "alg": "PBKDF2-HMAC",
+            "md": "SHA512",
+            "iter": 0,
+            "caller": "cases"
+          }
+        ],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "kdf_ok",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": null
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [],
+        "completed": {},
+        "contexts": {},
+        "algorithms": {},
+        "kdf": [
+          {
+            "alg": "PBKDF2-HMAC",
+            "md": "SHA512",
+            "iter": 101,
+            "caller": "cases"
+          }
+        ],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "digest_complete",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": null
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [],
+        "completed": {},
+        "contexts": {},
+        "algorithms": {},
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {
+          "SHA512@cases": 1
+        }
+      },
+      "output_identical": true
+    },
+    {
+      "case": "cbc_shared_key",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": null
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [],
+        "completed": {
+          "enc:AES-256-CBC@cases": 3
+        },
+        "contexts": {
+          "enc:AES-256-CBC@cases#none": {
+            "contexts": 3,
+            "done": 3
+          }
+        },
+        "algorithms": {
+          "enc:AES-256-CBC": 3
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-256-CBC@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "tls13_nonce_pattern",
+      "pass": true,
+      "expected": {
+        "uses": 4,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 4,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-256-GCM@cases": 4
+        },
+        "contexts": {
+          "enc:AES-256-GCM@cases#tls13-seq-nonce": {
+            "contexts": 1,
+            "done": 4
+          }
+        },
+        "algorithms": {
+          "enc:AES-256-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "random_ivs_same_ctx",
+      "pass": true,
+      "expected": {
+        "uses": 4,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 4,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-256-GCM@cases": 4
+        },
+        "contexts": {
+          "enc:AES-256-GCM@cases#none": {
+            "contexts": 1,
+            "done": 4
+          }
+        },
+        "algorithms": {
+          "enc:AES-256-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "tls12_param",
+      "pass": true,
+      "expected": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warning": "params"
+      },
+      "observed": {
+        "uses": 0,
+        "repetitions": 0,
+        "status": "inconclusive",
+        "warnings": [
+          "CV_UNSUPPORTED params key=tls-version cipher=AES-128-GCM ctx=2"
+        ],
+        "completed": {
+          "enc:AES-128-GCM@cases": 1
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#tls12-record": {
+            "contexts": 1,
+            "done": 1
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 1
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "ephemeral_two_ctx",
+      "pass": true,
+      "expected": {
+        "uses": 2,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warning": null
+      },
+      "observed": {
+        "uses": 2,
+        "repetitions": 0,
+        "status": "no_repetition_observed",
+        "warnings": [],
+        "completed": {
+          "enc:AES-128-GCM@cases": 2
+        },
+        "contexts": {
+          "enc:AES-128-GCM@cases#none": {
+            "contexts": 2,
+            "done": 2
+          }
+        },
+        "algorithms": {
+          "enc:AES-128-GCM": 2
+        },
+        "kdf": [],
+        "kdf_failed": [],
+        "cross_context_key_reuse": [
+          "enc:AES-128-GCM@cases"
+        ],
+        "digests": {}
+      },
+      "output_identical": true
+    },
+    {
+      "case": "shared_library_tls13_like_nonces",
+      "pass": true,
+      "observed": {
+        "contexts": {
+          "enc:AES-256-GCM@libpayload.so#tls13-seq-nonce": {
+            "contexts": 1,
+            "done": 4
+          }
+        },
+        "purposes": [
+          "unknown"
+        ],
+        "observations": [
+          "TLS-1.3-compatible nonce construction (not from libssl)"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+1795873580: Warning: Mosquitto should not be run as root/administrator.
+1795873580: mosquitto version 2.0.20 starting
+1795873580: Config loaded from /home/claude/cc04/results/e2e/S7_pw_legacy_sha512/mosquitto.conf.
+1795873580: Opening ipv4 listen socket on port 50041.
+1795873580: mosquitto version 2.0.20 running
+1795873580: Client connection from 127.0.0.1 failed: error:0A000126:SSL routines::unexpected eof while reading.
+1795873580: New connection from 127.0.0.1:57476 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795873580: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795873580: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795873580: New connection from 127.0.0.1:57508 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57510 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57514 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57528 on port 50041.
+1795873580: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873580: Client <unknown> disconnected: Protocol error.
+1795873580: New connection from 127.0.0.1:57544 on port 50041.
+1795873580: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873580: Client <unknown> disconnected: Protocol error.
+1795873580: New connection from 127.0.0.1:57552 on port 50041.
+1795873580: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873580: Client <unknown> disconnected: Protocol error.
+1795873580: New connection from 127.0.0.1:57568 on port 50041.
+1795873580: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873580: Client <unknown> disconnected: Protocol error.
+1795873580: New connection from 127.0.0.1:57574 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57584 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57592 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57608 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57614 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57616 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57622 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57626 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57628 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57644 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57656 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57666 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57668 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57680 on port 50041.
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57682 on port 50041.
+1795873580: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795873580: Client <unknown> disconnected: Protocol error.
+1795873580: New connection from 127.0.0.1:57698 on port 50041.
+1795873580: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795873580: Client <unknown> disconnected: Protocol error.
+1795873580: New connection from 127.0.0.1:57700 on port 50041.
+1795873580: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795873580: Client <unknown> disconnected: Protocol error.
+1795873580: New connection from 127.0.0.1:57704 on port 50041.
+1795873580: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873580: Client <unknown> closed its connection.
+1795873580: New connection from 127.0.0.1:57720 on port 50041.
+1795873580: New client connected from 127.0.0.1:57720 as auto-78C4EA26-E2A7-E899-E303-02C290062C8C (p2, c1, k60, u'device01').
+1795873580: No will message specified.
+1795873580: Sending CONNACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (0, 0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m1, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m2, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m3, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m4, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m5, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m6, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m7, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m8, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m9, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m10, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m11, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m12, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m13, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m14, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m15, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m16, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m17, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m18, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m19, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m20, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m21, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m22, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m23, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m24, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m25, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m26, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m27, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m28, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m29, rc0)
+1795873580: Received PUBLISH from auto-78C4EA26-E2A7-E899-E303-02C290062C8C (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-78C4EA26-E2A7-E899-E303-02C290062C8C (m30, rc0)
+1795873580: Received DISCONNECT from auto-78C4EA26-E2A7-E899-E303-02C290062C8C
+1795873580: Client auto-78C4EA26-E2A7-E899-E303-02C290062C8C disconnected.
+1795873580: New connection from 127.0.0.1:57734 on port 50041.
+1795873580: New client connected from 127.0.0.1:57734 as auto-A5C06A56-B005-4132-319C-2CBF388C65BB (p2, c1, k60, u'device01').
+1795873580: No will message specified.
+1795873580: Sending CONNACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (0, 0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m1, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m2, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m3, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m4, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m5, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m6, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m7, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m8, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m9, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m10, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m11, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m12, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m13, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m14, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m15, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m16, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m17, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m18, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m19, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m20, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m21, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m22, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m23, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m24, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m25, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m26, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m27, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m28, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m29, rc0)
+1795873580: Received PUBLISH from auto-A5C06A56-B005-4132-319C-2CBF388C65BB (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873580: Sending PUBACK to auto-A5C06A56-B005-4132-319C-2CBF388C65BB (m30, rc0)
+1795873580: Received DISCONNECT from auto-A5C06A56-B005-4132-319C-2CBF388C65BB
+1795873580: Client auto-A5C06A56-B005-4132-319C-2CBF388C65BB disconnected.
+1795873581: New connection from 127.0.0.1:57740 on port 50041.
+1795873581: New client connected from 127.0.0.1:57740 as auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (p2, c1, k60, u'device01').
+1795873581: No will message specified.
+1795873581: Sending CONNACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (0, 0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m1, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m2, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m3, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m4, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m5, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m6, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m7, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m8, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m9, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m10, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m11, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m12, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m13, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m14, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m15, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m16, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m17, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m18, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m19, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m20, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m21, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m22, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m23, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m24, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m25, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m26, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m27, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m28, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m29, rc0)
+1795873581: Received PUBLISH from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873581: Sending PUBACK to auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 (m30, rc0)
+1795873581: Received DISCONNECT from auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261
+1795873581: Client auto-558C79C4-50C9-4D9A-FC56-9B780BEA2261 disconnected.
+1795873581: New connection from 127.0.0.1:57752 on port 50041.
+1795873581: Sending CONNACK to auto-A9D32BC3-98CF-0277-AB6D-196C8D3836FD (0, 5)
+1795873581: Client auto-A9D32BC3-98CF-0277-AB6D-196C8D3836FD disconnected, not authorised.
+1795873581: mosquitto version 2.0.20 terminating

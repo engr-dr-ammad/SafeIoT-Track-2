@@ -1,0 +1,1471 @@
+[
+  {
+    "profile": "A",
+    "mask": 0,
+    "declared": [],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "A",
+    "mask": 1,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "A",
+    "mask": 2,
+    "declared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_extra": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "A",
+    "mask": 3,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "default_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "A",
+    "mask": 4,
+    "declared": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_extra": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "A",
+    "mask": 5,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "default_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "A",
+    "mask": 6,
+    "declared": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_extra": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "A",
+    "mask": 7,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "default_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "B",
+    "mask": 0,
+    "declared": [],
+    "truth_enabled": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "B",
+    "mask": 1,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_extra": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "B",
+    "mask": 2,
+    "declared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_enabled": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "B",
+    "mask": 3,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_enabled": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "default_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "B",
+    "mask": 4,
+    "declared": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_extra": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "B",
+    "mask": 5,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_extra": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "B",
+    "mask": 6,
+    "declared": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "default_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "B",
+    "mask": 7,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "default_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "C",
+    "mask": 0,
+    "declared": [],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "C",
+    "mask": 1,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "C",
+    "mask": 2,
+    "declared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_extra": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "C",
+    "mask": 3,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_extra": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "C",
+    "mask": 4,
+    "declared": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "C",
+    "mask": 5,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "C",
+    "mask": 6,
+    "declared": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_extra": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "default_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "C",
+    "mask": 7,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "default_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "D",
+    "mask": 0,
+    "declared": [],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "targeted_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "D",
+    "mask": 1,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "D",
+    "mask": 2,
+    "declared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "D",
+    "mask": 3,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "D",
+    "mask": 4,
+    "declared": [
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "D",
+    "mask": 5,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_256_GCM_SHA384"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "D",
+    "mask": 6,
+    "declared": [
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [
+        "TLS_AES_128_GCM_SHA256"
+      ],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  },
+  {
+    "profile": "D",
+    "mask": 7,
+    "declared": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_enabled": [
+      "TLS_AES_128_GCM_SHA256",
+      "TLS_AES_256_GCM_SHA384",
+      "TLS_CHACHA20_POLY1305_SHA256"
+    ],
+    "truth_undeclared": [],
+    "truth_extra": [],
+    "default_report": {
+      "supported": [
+        "TLS_AES_256_GCM_SHA384"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "targeted_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    },
+    "config_report": {
+      "supported": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "undeclared": [],
+      "not_negotiated_in_test": [],
+      "unverified": []
+    }
+  }
+]

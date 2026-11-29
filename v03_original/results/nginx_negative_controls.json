@@ -1,0 +1,72 @@
+[
+  {
+    "profile": "N1",
+    "kind": "hostname_mismatch",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=62:hostname mismatch\n40F7EDCE107F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N1",
+    "kind": "untrusted",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=18:self-signed certificate\n40D7C374D27F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N2",
+    "kind": "hostname_mismatch",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=62:hostname mismatch\n4057DEE03D7F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N2",
+    "kind": "untrusted",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=18:self-signed certificate\n40E72255CE7F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N3",
+    "kind": "hostname_mismatch",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=62:hostname mismatch\n40B7D6051A7F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N3",
+    "kind": "untrusted",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=18:self-signed certificate\n40E75256497F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N4",
+    "kind": "hostname_mismatch",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=62:hostname mismatch\n4087C05F367F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N4",
+    "kind": "untrusted",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=18:self-signed certificate\n403760F4FC7E0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N5",
+    "kind": "hostname_mismatch",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=62:hostname mismatch\n403732B9387F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  },
+  {
+    "profile": "N5",
+    "kind": "untrusted",
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\ndepth=0 CN=localhost\nverify error:num=18:self-signed certificate\n40D725F40F7F0000:error:0A000086:SSL routines:tls_post_process_server_certificate:certificate verify failed:../ssl/statem/statem_clnt.c:2124:\n",
+    "inconclusive": true
+  }
+]

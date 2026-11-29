@@ -1,0 +1,200 @@
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[sigconf,nonacm]{acmart}
+\settopmatter{printacmref=false,printfolios=true}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\usepackage{booktabs}
+\usepackage{xspace}
+\usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,fit}
+
+\newcommand{\id}[1]{\nolinkurl{#1}}
+\sloppy
+\newcommand{\tool}{CryptoClaim\xspace}
+\title{CryptoClaim: Scoped Evidence Reconciliation for Cryptographic Bills of Materials in IoT Software}
+\author{Ammad Aslam}
+\affiliation{\institution{SafeIoT Hackathon 2026, Track 2}\country{Germany}}
+\begin{abstract}
+A Cryptographic Bill of Materials (CBOM) states which algorithms, protocols and keys a product uses, yet the statement is rarely checked. Artifact-based verification, as done for SBOMs, is not enough for cryptography: what actually runs also depends on configuration, library defaults, system policy and data such as password files. We present \tool, which reconciles each claim of a CycloneDX~1.6 CBOM with scoped predicates over three kinds of evidence---presence in the artifact and its loaded libraries, enablement in the running deployment under controlled probing, and successful execution with purpose evidence derived from API usage---and reports a verdict per claim (supported, undeclared, contradicted, conflicting or unverified), with parameters such as iteration counts verified separately. Missing evidence is never treated as absence, and uses of unknown purpose are never explained away. On Eclipse Mosquitto with OpenSSL~3.0 under nine development configurations, configuration-derived CBOMs were inconsistent with the evidence in all nine, and a documentation-aware derivation in seven. An ablation over identical claims shows what each evidence layer adds; runtime evidence revealed an undeclared AES-256-CBC key, used across contexts, in every ticket-enabled configuration without a declared CBC suite, which a pre-registered dose-response experiment attributes to TLS session-ticket protection. On overlapping TLS assets, CryptoClaim's deployment evidence agrees with testssl.sh in every configuration. Across Mosquitto releases 2.0.20, 2.0.23 and 2.1.4, the unchanged verifier measured the new PBKDF2 default (20{,}000 iterations) and showed that an upgraded broker with carried-over password records still verifies passwords with the previously reported 101 iterations. It also detects nonce reuse across simulated device reboots, at 1.17$\times$ broker overhead. All results are development evidence; a frozen held-out protocol is provided.
+\end{abstract}
+\keywords{CBOM, CycloneDX, IoT, MQTT, TLS, evidence reconciliation, runtime verification}
+\begin{document}
+\maketitle
+
+\section{Problem and threat model}
+CBOMs are becoming supply-chain artifacts: CycloneDX~1.6 models algorithms, protocols, certificates and keys~\cite{cyclone}, and regulation such as the EU Cyber Resilience Act pushes manufacturers to document what products contain. Auditors and buyers then use CBOMs to answer questions such as ``does this gateway still accept TLS~1.1?'' or ``which devices need post-quantum migration?''. An inaccurate CBOM answers them wrongly.
+
+\textbf{Threat model.} The CBOM author need not be malicious. A CBOM may be (T1) \emph{incomplete}, (T2) \emph{over-claiming}, (T3) wrong on \emph{parameters} (iteration counts, key sizes), or (T4) silent about \emph{unsafe use} of a declared algorithm, such as AES-GCM nonce reuse. The verifier is trusted and runs the software in a controlled CI environment; evidence is collected locally and is not authenticated (\S\ref{sec:limits}).
+
+\textbf{Current defenses and the gap.} Discovery tools such as CBOMkit generate CBOMs from source~\cite{cbomkit}; TLS scanners such as testssl.sh enumerate negotiable parameters~\cite{testssl}; misuse detectors (CryptoGuard~\cite{cryptoguard}, CRYLOGGER~\cite{crylogger}, RVSec~\cite{rvsec}) find API misuse, mostly in Java. JBomAudit~\cite{jbomaudit}, this pipeline's reference tool, verifies Java SBOMs against the JARs they describe. Declared-inventory reconciliation for cryptography also exists: Gadriel Code Assurance reconciles assets discovered in a repository (source code, configuration files, lockfiles) against a declared inventory and flags undeclared ``shadow crypto''~\cite{gadriel}; its documentation does not describe binary or live-system evidence. We position \tool as a CBOM counterpart to such artifact-based verification that adds effective deployment and runtime evidence. Cryptography adds two complications: whether an asset is \emph{used} depends on configuration and policy outside the artifact, and the same algorithm can serve different \emph{purposes} (record protection vs.\ ticket protection), so a declaration may be true for one purpose and silent about another. Our contribution is not a new discovery technique but the scoped reconciliation of artifact presence, effective deployment enablement and runtime execution against CBOM declarations, with separate attribute verification and explicit uncertainty; we have not performed a systematic literature review.
+
+\section{Approach}
+Each CBOM claim is a normalised asset identifier (e.g.\ \id{proto:tls1.3}, \id{suite:TLS_AES_256_GCM_SHA384}, \id{group:x25519}, \id{certkey:RSA-2048}, \id{kdf:PBKDF2-HMAC-SHA512} with attribute \id{iterations}). Three analyses produce evidence (Table~\ref{tab:layers}, Fig.~\ref{fig:pipe}); the supported CycloneDX subset is documented, and unsupported or ambiguous constructs (unknown names, name/mode/OID disagreement, a TLS~1.3 suite under TLS~1.2) are reported and can never become supported or contradicted.
+
+\begin{table}[t]\small
+\caption{Evidence and predicates.}\label{tab:layers}
+\begin{tabular}{@{}p{1.3cm}p{3.6cm}p{2.8cm}@{}}\toprule
+Predicate & Source & Values\\\midrule
+Presence $P_{app}$ & application ELF: imports, digest-name strings, constant signatures & present / unknown\\
+Presence $P_{lib}$ & libraries the running process loaded (\texttt{/proc/pid/maps}), queried by \texttt{dlopen}: libssl suite table, groups, signature schemes, provider ciphers/digests/KDFs & present / absent / unknown\\
+Enablement $E$ & one-candidate TLS handshakes with baseline controls; served certificate; password file & enabled / rejected (with controls) / unknown\\
+Execution $X$, purpose & EVP interposer: successful operations; call site; API-usage signatures & executed + \{application, tls13-record, tls12-record, unknown\}\\\bottomrule
+\end{tabular}\end{table}
+\begin{figure*}[t]\centering
+\begin{tikzpicture}[font=\footnotesize,
+  box/.style={draw,rounded corners=2pt,align=center,minimum height=10mm,text width=33mm,inner sep=2pt},
+  ev/.style={box,fill=gray!12},
+  ar/.style={-{Latex[length=2mm]},thick},
+  hdr/.style={font=\footnotesize\bfseries,align=center,text width=33mm}]
+% column x positions and row y positions
+\def\cA{0} \def\cB{4.3} \def\cC{8.6} \def\cD{12.9}
+\def\rA{0} \def\rB{-1.4} \def\rC{-2.8} \def\rD{-4.2}
+% stage headers
+\node[hdr] at (\cA,1.0) {Stages 1--2\\analysis object};
+\node[hdr] at (\cB,1.0) {Stage 3\\evidence};
+\node[hdr] at (\cC,1.0) {Stage 3\\reconciliation};
+\node[hdr] at (\cD,1.0) {Stage 4\\output};
+% column 1: inputs
+\node[box] (cbom) at (\cA,\rA) {CBOM (CycloneDX 1.6)};
+\node[box] (art)  at (\cA,\rB) {Artifact + loaded libraries\\(Mosquitto, libssl, libcrypto)};
+\node[box] (dep)  at (\cA,\rC) {Deployment\\(config, OpenSSL policy, passwords)};
+\node[box] (run)  at (\cA,\rD) {Running broker\\+ MQTT/TLS workload};
+% column 2: evidence layers
+\node[ev] (prs) at (\cB,\rA) {CBOM parser\\schema, scope, identity};
+\node[ev] (inv) at (\cB,\rB) {Inventory: presence\\$P_{app}$, $P_{lib}$};
+\node[ev] (prb) at (\cB,\rC) {Controlled probing:\\enablement $E$};
+\node[ev] (mon) at (\cB,\rD) {Runtime monitor:\\execution $X$ + purpose};
+% column 3: engine spanning all rows
+\node[box,minimum height=52mm,text width=33mm] (eng) at (\cC,{(\rA+\rD)/2})
+  {Reconciliation engine\\[2mm] scoped predicates\\per claim\\[2mm] missing evidence\\$\neq$ absence};
+% column 4: outputs
+\node[box,fill=gray!12,minimum height=24mm] (ver) at (\cD,{(\rA+\rB)/2})
+  {Verdict per claim\\SUPPORTED, UNDECLARED,\\CONTRADICTED, CONFLICTING,\\UNVERIFIED, UNATTRIBUTED;\\attribute status};
+\node[box,minimum height=24mm] (pol) at (\cD,{(\rC+\rD)/2})
+  {Policy findings\\(versioned, cited;\\never change verdicts)};
+% straight horizontal arrows only
+\foreach \x/\y in {cbom/prs, art/inv, dep/prb, run/mon} \draw[ar] (\x.east) -- (\y.west);
+\foreach \y in {prs, inv, prb, mon} \draw[ar] (\y.east) -- (\y.east -| eng.west);
+\draw[ar] (eng.east |- ver.west) -- (ver.west);
+\draw[ar] (eng.east |- pol.west) -- (pol.west);
+\end{tikzpicture}
+\caption{\tool pipeline in the SafeIoT stages. Each input feeds one independent evidence layer; the engine combines them per CBOM claim and never infers absence from missing evidence.}\label{fig:pipe}
+\end{figure*}
+
+\textbf{Verdicts.} $P_{lib}$ is \emph{absent} only when the inventory for that class is complete \emph{and} the identifier is canonical (e.g.\ a known IANA suite name); otherwise it is \emph{unknown}. $E$ is \emph{rejected} only if, at every applicable version, an alert was received from the peer while exactly one parameter was varied, the others were pinned to values from a successful baseline handshake that succeeded again after the batch, and the candidate's prerequisites match the deployment; rejections without these controls are \emph{conditional} and count as no evidence (a peer alert reports a failed negotiation, not necessarily a disabled candidate). A different served value \emph{excludes} single-valued assets such as the certificate key. For a \emph{deployment}-scope CBOM, positive evidence is $E$=enabled or $X$=executed; negative evidence is $E$=rejected/excluded or $P_{lib}$=absent. For a \emph{product}-scope CBOM, positive evidence is presence or execution and negative evidence is $P_{lib}$=absent. A declared claim with positive evidence is \textsc{supported}, with negative evidence \textsc{contradicted}, with both \textsc{conflicting}, otherwise \textsc{unverified}; a missing scope makes scope-dependent verdicts unverified. Undeclared assets with positive evidence are \textsc{undeclared} unless a declared \emph{and enabled} claim explains them \emph{for an evidenced purpose}---e.g.\ AES-256-GCM record encryption under an enabled \id{TLS_AES_256_GCM_SHA384}---in which case they are \emph{explained}, not support. Uses of unknown purpose are never explained; if a declared, enabled claim would explain them only were they record protection, they are \textsc{unattributed} and left to manual review. Declared attributes are verified separately (verified, mismatch, unverified, conflicting). Policy findings are versioned, cite their source, and never change verdicts.
+
+\textbf{Deployment prober.} Each handshake offers one candidate with certificate verification and pins the other parameters to a working baseline; the negotiated value must equal the offered one (suite; group from the ephemeral key; signature scheme), otherwise the result is inconclusive---a TLS~1.2 static-RSA handshake demonstrates no group. Candidates whose prerequisites the deployment cannot meet (ECDSA authentication with an RSA certificate) are \emph{incompatible}; RSA-PKCS\#1 is \emph{not applicable} to TLS~1.3 handshake signatures (it remains valid in certificates). Only alerts received from the peer count; local client errors are inconclusive. Output parsers are validated for OpenSSL~3.0 clients and accept the newer 3.x formats best-effort (recorded as an unvalidated parser profile).
+
+\textbf{Runtime monitor.} An \texttt{LD\_PRELOAD} interposer for OpenSSL~3.x tracks each cipher context through a state machine (cipher, IV length, key and IV in any order over several calls; a new IV re-arms the context; copies inherit state). Only successful operations count: an AEAD epoch is recorded after its first successful data-bearing call, completions after successful \texttt{Final} calls, digests and PBKDF2 only when OpenSSL returns success. Each event carries
+\[ t=\mathrm{HMAC}_s\big(\text{nonce}\,\|\,\langle\kappa\rangle\,\|\,\langle n\rangle\big),\quad \kappa=\mathrm{HMAC}_s\big(\text{key}\,\|\,\langle k\rangle\big), \]
+with length-prefixed, domain-separated fields; no key or nonce is logged. A secret $s$ shared within one run makes tokens comparable across restarts. Purpose evidence comes from how the API is used, not from who calls it: a call site inside the main executable is \emph{application} use; a context called from the libssl object the process actually loaded whose successive nonces equal a static IV XOR the record sequence number, checked arithmetically per epoch (RFC~8446 \S5.3), is \emph{TLS~1.3 record} protection; a libssl context that receives the \id{tls-version} parameter or the TLS1\_AAD control is \emph{TLS~1.2 record} protection; the same patterns from any other module are only observations (an application library can use sequential nonces), and everything else is \emph{unknown}. A key fingerprint shared by several contexts is reported as cross-context reuse, which establishes neither key lifetime nor purpose. Logs carry a run identifier, per-process sequence numbers and end-of-process counters; malformed records, counter mismatches, mixed runs, gaps or write errors yield \emph{integrity failure} (no conclusion), missing end records yield \emph{inconclusive}, and tokens are compared only within one secret domain; a log that fails integrity checks contributes no behaviour evidence, while inventory and deployment evidence stand. Provider-internal IV generation (TLS~1.2 GCM records) is reported as unsupported.
+
+\section{Evaluation}
+\textbf{Setup.} Mosquitto 2.0.20~\cite{mosquitto} built from source; the running broker loaded the system \texttt{libssl.so.3}/\texttt{libcrypto.so.3} (OpenSSL~3.0.13, Ubuntu~24.04). Nine listener configurations (Table~\ref{tab:cfg}) were hashed before execution. Each scenario runs the broker under the monitor, probes it (187 controlled probes), and drives three TLS connections with 30 QoS~1 publishes (plus TLS~1.2 and correct/wrong password logins where applicable). Two configuration-derived CBOM baselines are evaluated: \emph{literal} (declares what the file states) and \emph{doc-aware} (applies documented semantics: Mosquitto's \texttt{tls\_version} is a minimum~\cite{mosquittoconf}, \texttt{ciphers} covers TLS$\le$1.2, OpenSSL default TLS~1.3 suites, groups and signature schemes). All 108 generated CBOMs validate against the CycloneDX~1.6 schema. A cross-interface check (CPython \texttt{ssl}) agrees with the prober in 401/401 conclusive protocol and TLS~1.2 suite outcomes; both use OpenSSL, so this is not an independent implementation.
+
+\begin{table}[t]\small
+\caption{Configuration-derived CBOMs vs.\ evidence: undeclared / contradicted / conflicting / unverified / unattributed.}\label{tab:cfg}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Scenario & live & literal & doc-aware\\\midrule
+S1 \texttt{tls\_version 1.2} + 2 GCM suites & 29 & 24/0/0/0/0 & 1/0/0/0/3\\
+S2 defaults & 48 & 45/0/0/0/0 & 0/0/0/37/4\\
+S3 TLS~1.3 only, 1 suite & 19 & 14/0/0/0/1 & 1/0/0/3/1\\
+S4 \texttt{tls\_version 1.1} & 31 & 25/1/0/0/0 & 1/1/0/0/3\\
+S5 legacy suites incl.\ 3DES & 30 & 24/1/0/0/0 & 1/0/0/0/3\\
+S6 OpenSSL system policy & 15 & 13/1/0/0/0 & 1/9/0/60/3\\
+S7 S3 + legacy \texttt{\$6\$} passwords & 21 & 14/0/0/0/1 & 1/0/0/3/1\\
+S8 S3 + PBKDF2 passwords & 20 & 14/0/0/0/1 & 1/0/0/3/1\\
+S9 S1, session tickets off & 28 & 23/0/0/0/0 & 0/0/0/0/3\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{RQ1: Are configuration-derived CBOMs consistent with the evidence?} No (Table~\ref{tab:cfg}). Literal CBOMs miss 13--45 live assets in every scenario, chiefly because \id{tls_version}~\id{tlsv1.2} also enables TLS~1.3. The doc-aware baseline has discrepancies in 7/9 scenarios: the undeclared CBC key (RQ3); TLS~1.1 permitted by configuration but refused by OpenSSL~3 (S4); and a system policy (\id{MinProtocol=TLSv1.3}, two groups) invisible to Mosquitto's configuration, which contradicts TLS~1.2 and eight groups (S6). Many other claims stay \textsc{unverified} rather than contradicted: the 57 TLS~1.2 suites in S6 cannot be probed once TLS~1.2 is refused; ECDSA suites are incompatible with the served RSA certificate (S2); RSA-PKCS\#1 schemes are not applicable to TLS~1.3 handshakes (S3, S7, S8). Record ciphers used in single-record contexts carry no purpose signature and are \textsc{unattributed} (1--4 per scenario). In S5 the literal CBOM declares \id{TLS_RSA_WITH_3DES_EDE_CBC_SHA}: the loaded libssl implements no 3DES suite, so the claim is contradicted, although the provider still implements DES-EDE3-CBC---suite and algorithm availability are distinct predicates.
+
+\begin{table}[t]\small
+\caption{Evidence-layer ablation: discrepancies found with the same claims, summed over S1--S9 (doc-aware / literal CBOMs), and the discrepancies lost when only that layer is removed (unique). Unique contributions: inventory = 3DES suite; deployment = protocols, groups (literal: also suites, signature schemes); behaviour = undeclared algorithms.}\label{tab:abl}
+\begin{tabular}{@{}lrrl@{}}\toprule
+Evidence & doc-aware & literal & unique (doc / lit.)\\\midrule
+Inventory only & 0 & 1 & 0 / 1\\
+Deployment only & 10 & 171 & 10 / 171\\
+Behaviour only & 33 & 33 & 7 / 27\\
+All three & 17 (+22 unattr.) & 199 (+3) & --\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{RQ2: What does each evidence layer add?} Table~\ref{tab:abl} evaluates identical claims with every layer combination. On literal claims deployment probing finds most discrepancies; on doc-aware claims, with conditional rejections no longer counted, it uniquely finds ten (TLS~1.1, TLS~1.2 under the system policy, eight groups). Behaviour evidence uniquely finds the undeclared CBC key in all seven ticket-enabled scenarios without a declared CBC suite. The inventory layer contributes one unique discrepancy (the 3DES suite) and the completeness basis that lets \textsc{contradicted} rest on absence. Behaviour alone over-reports record ciphers as undeclared (33 vs.\ 7 unique), because explaining them requires knowing which declared suites are enabled.
+
+\begin{table}[t]\small
+\caption{Ticket attribution: completed AES-256-CBC operations in the broker (predictions fixed before execution).}\label{tab:tick}
+\begin{tabular}{@{}lrrrrl@{}}\toprule
+Run & full HS & resumed & enc (pred.) & dec & keys\\\midrule
+TLS~1.3, $N$=1/2/4 & 1/2/4 & 0 & 2/4/8 (2/4/8) & 0 & 1\\
+TLS~1.3 resumption & 2 & 2 & 6 (\textbf{8}) & 2 & 1\\
+TLS~1.2, $N$=1/2/4 & 1/2/4 & 0 & 1/2/4 (1/2/4) & 0 & 1\\
+TLS~1.2 resumption & 2 & 2 & 2 (2) & 2 & 1\\
+tickets disabled (1.3, 1.2) & 2 & 0 & 0 (0) & 0 & 0\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{RQ3: Is the runtime finding attributable?} The CBC operations come from \texttt{libssl}, carry no record signature, and share one key fingerprint across contexts---which alone establishes neither lifetime nor purpose. Attribution therefore comes from a controlled experiment. Table~\ref{tab:tick} varies the number of handshakes: completed encryptions equal the number of tickets issued (two per full TLS~1.3 handshake and one per full TLS~1.2 handshake), each resumption adds exactly one decryption, a single key is used throughout, and disabling tickets removes all operations. One pre-registered prediction failed: TLS~1.3 resumptions added one ticket each rather than two; we report the deviation rather than adjust the prediction. Ticket protection with AES-256-CBC is not a vulnerability; the point is that a CBOM can omit a key and its algorithm that neither our configuration-derived CBOMs nor handshake enumeration revealed. Where a CBC suite is declared and enabled (S2), the same operations are reported as \textsc{unattributed}, not as support.
+
+\textbf{RQ4: Data-dependent cryptography and nonce reuse.} Mosquitto selects its password scheme from each password-file entry. With default entries the monitor observed four successful PBKDF2-HMAC-SHA512 calls with 101 iterations at login (S8). This default was already reported in a 2023 audit~\cite{tob}; \tool measures it independently at runtime. It isbelow the 1{,}000 iterations SP~800-132 recommends for storage applications~\cite{sp800132}, the 210{,}000 of OWASP ASVS~5.0.0 (V11.4.2, Appendix~C)~\cite{asvs} and the 220{,}000 of the OWASP Password Storage Cheat Sheet~\cite{owasp}; legacy entries use a single salted SHA-512 (S7). For AEAD use, a synthetic MQTT device encrypting payloads with AES-128-GCM (staged initialisation) ran three boots of ten messages per strategy: random nonces and a persisted counter gave 30 uses and no repetition; a RAM counter reset at boot gave exactly the expected 20 repetitions and a fixed nonce 29, separated from TLS record encryption in the same process (42 uses, none repeated). The v0.3 prototype observed none of these operations.
+
+\textbf{RQ5: Correctness tests and cost.} 32 native monitor tests (lifecycle, staged initialisation, copies, threads, \texttt{fork}, restarts, failed PBKDF2, decrypt-only contexts, purpose signatures, and reviewer counterexamples such as an ephemeral key in two contexts and an application library with sequential nonces) and 56 engine, parser, log-analyser and prober tests (fourteen counterexamples from three adversarial reviews, eight malformed or ambiguous CBOMs, sixteen log integrity controls) pass. 81/81 CBOM mutations receive their a-priori verdict without side effects---a check of the engine against its specification, not of detection accuracy. A smoke test runs the held-out machinery on a development fixture and confirms that modified scenarios or a changed OpenSSL environment are refused; the freeze fails closed if a required binary is missing and hashes the contents of the effective OpenSSL configuration and its includes. The monitored broker took a median 1.17$\times$ the unmonitored time for three TLS~1.3 clients publishing 1{,}000 QoS~1 messages each; the microbenchmark cost is 6.6\,\textmu s per encryption (v0.3: 21\,\textmu s). After the build, the core run (all tests, S1--S9 with ablation and mutations, the device and ticket experiments, and the overhead benchmarks) took 49\,s; the expanded reproduction from a fresh clone of the SafeIoT pipeline, which also builds three Mosquitto releases, fetches testssl.sh at a pinned commit and runs RQ6 and RQ7, took 5.4\,min.
+
+\begin{table}[t]\small
+\caption{External baseline on identical configurations S1--S9: enabled assets found by both tools / only testssl.sh / only CryptoClaim (deployment evidence).}\label{tab:testssl}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Asset class & both & testssl.sh only & CryptoClaim only\\\midrule
+Protocol versions & 14 & 0 & 0\\
+Cipher suites & 50 & 0 & 0\\
+Key-exchange groups & 82 & 0 & 0\\
+Signature schemes & 42 & 5 (\id{rsa_pkcs1_sha224}) & 0\\
+Certificate key / signature & 18 & 0 & 0\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{table}[t]\small
+\caption{Continuous assurance: V1's evidence-derived CBOM (Mosquitto 2.0.20) re-verified unchanged against later deployments. Iterations predicted before execution; all predictions held.}\label{tab:ver}
+\begin{tabular}{@{}llrll@{}}\toprule
+Release & passwords & iter. & iter.\ claim & other change\\\midrule
+2.0.20 & new & 101 & verified & --\\
+2.0.23 & new & 101 & verified & --\\
+2.1.4 & new & 20{,}000 & mismatch & --\\
+2.1.4 & carried over & 101 & verified & --\\
+2.1.4 + policy & new & 20{,}000 & mismatch & TLS~1.2 contradicted\\
+2.1.4 + policy & carried over & 101 & verified & TLS~1.2 contradicted\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{RQ6: How does it compare with an established TLS scanner?} We ran testssl.sh~\cite{testssl} (\texttt{-p -E -f -S}) against the same nine configurations and compared only overlapping capabilities (Table~\ref{tab:testssl}). The enabled protocols, suites, groups and certificate properties agree exactly; testssl.sh additionally reports \id{rsa_pkcs1_sha224}, which lies outside CryptoClaim's candidate list (a limitation of our prober). testssl.sh also reports whether session tickets are issued: it found a 7200\,s ticket lifetime in the TLS~1.2-capable configurations and none advertised in the four TLS~1.3-only ones, where CryptoClaim's monitor observed AES-256-CBC ticket encryption. testssl.sh is not designed to verify CBOMs or to observe non-handshake cryptography, so this is a comparison of evidence, not of detection quality; it averaged 23\,s per configuration.
+
+\textbf{RQ7: Can it track cryptographic change across releases?} Mosquitto~2.1.3 raised the default PBKDF2 iteration count to 20{,}000~\cite{mosq213}; 2.0.23 keeps 101 (\texttt{src/password\_mosq.h}). Using the unchanged verifier, we built 2.0.20, 2.0.23 and 2.1.4 and re-verified the 2.0.20 deployment's CBOM against each (Table~\ref{tab:ver}). Fresh 2.1.4 password files are verified with 20{,}000 iterations, so the declared parameter becomes a \emph{mismatch}; but a 2.1.4 broker upgraded with its existing password file still verifies passwords with 101 iterations---a version check alone would suggest otherwise. A system TLS policy change contradicts the CBOM's TLS~1.2 claim. Every correct login succeeded and every wrong password was rejected. 20{,}000 iterations satisfies the SP~800-132 minimum but remains below both OWASP thresholds.
+
+\textbf{Coverage.} Of the 324 declared doc-aware claims, 208 (64.2\%) are supported, 10 (3.1\%) contradicted and 106 (32.7\%) unverified; 7 undeclared and 22 unattributed uses lie outside this denominator. A third of the claims remain open under the tested conditions---mostly suites that cannot be probed once their protocol is refused, PSK suites without credentials and prerequisites the deployment does not meet. We report them as open rather than convert them into unsupported assurances.
+
+\textbf{Practical use.} \emph{Manufacturers} can run \tool in CI on every release or configuration change and learn which CBOM entries need updating (Table~\ref{tab:ver}). \emph{Auditors} receive a per-claim verdict with the probe record, monitor event or inventory entry behind it. \emph{Regulators and buyers} can request that supplier CBOMs be accompanied by such a report, and treat unverified and unattributed entries as review items rather than assurances.
+
+\section{Limitations and threats to validity}\label{sec:limits}
+\textbf{Development data.} All scenarios were written during development, and 28 changes were made after inspecting results (listed in \texttt{DEVLOG.md}), many prompted by three adversarial reviews. The results demonstrate capability, not accuracy. The held-out protocol enforces a freeze of the implementation, harness, packages, broker build, OpenSSL libraries and configuration, policy and procedure; scenarios, CBOMs and expected verdicts are written by someone who has not read the engine, hashed before the run, and every disagreement is adjudicated against raw evidence. Evaluation completion, agreement on completed scenarios, end-to-end agreement (failed scenarios count against it) and invalid CBOM documents are reported separately. \textbf{External validity.} One broker family (three releases) and one OpenSSL build; the cross-interface check shares the library; testssl.sh is compared only on overlapping TLS assets; other targets (wolfSSL/Mbed~TLS devices) remain future work. The prober's candidate lists are finite (testssl.sh found one scheme outside them). The held-out evaluation has not yet been run. \textbf{Coverage.} \texttt{LD\_PRELOAD} cannot observe statically linked or microcontroller firmware, calls internal to libcrypto, or other libraries; TLS~1.2 GCM nonces are provider-internal; PSK/SRP suites remain unverified without credentials; behaviour covers exercised paths only. Purpose signatures are specific to OpenSSL~3.0's TLS record layers and require libssl provenance; single-record contexts remain unattributed, and the ticket purpose is established only by the controlled experiment. \textbf{Evidence trust.} Evidence is not authenticated; signed attestations are needed before third parties rely on reports.
+
+\section{Automation, manual review, pipeline fit}
+\emph{Automated:} parsing and schema validation, inventory of the loaded libraries, probing, monitoring, reconciliation, policy. \emph{Manual review:} CBOM scope, unsupported or ambiguous constructs, unverified claims, workload representativeness. \emph{Cannot be verified:} absence on unexercised paths and nonce safety on unobservable paths---reported as such. \tool follows the SafeIoT four-stage layout with a harness that runs from a fresh clone; code is MIT-licensed.
+
+\section{Conclusion}
+CBOM claims can be checked, but only with evidence beyond the artifact: deployment probing exposes most configuration-dependent discrepancies, and runtime evidence exposes cryptography that neither configuration nor handshakes reveal. \tool makes each claim's evidential status explicit, including what remains unverified.
+
+\section*{AI Assistance Declaration}
+Generative AI tools (ChatGPT and Claude) were used to accelerate the research, implementation and validation process under the author's direction. The author retains full intellectual responsibility for the research contribution, scientific conclusions and final manuscript.
+
+\begin{thebibliography}{16}
+\bibitem{cyclone} OWASP CycloneDX. CycloneDX 1.6 specification. \url{https://cyclonedx.org/docs/1.6/json/}.
+\bibitem{cbomkit} IBM. CBOMkit. \url{https://github.com/cbomkit}.
+\bibitem{testssl} testssl.sh, commit e921d68 (2026-11-28). \url{https://github.com/testssl/testssl.sh}.
+\bibitem{cryptoguard} S.~Rahaman et al. CryptoGuard: High precision detection of cryptographic vulnerabilities in massive-sized Java projects. ACM CCS, 2019.
+\bibitem{crylogger} L.~Piccolboni, G.~Di~Guglielmo, L.~P.~Carloni, S.~Sethumadhavan. CRYLOGGER: Detecting crypto misuses dynamically. IEEE S\&P, 2021.
+\bibitem{rvsec} Runtime verification of crypto APIs: An empirical study. IEEE, 2023. \url{https://ieeexplore.ieee.org/document/10225251}.
+\bibitem{jbomaudit} JBomAudit: Assessing the landscape, compliance, and security implications of Java SBOMs. NDSS, 2025.
+\bibitem{mosquitto} R.~A.~Light. Mosquitto: server and client implementation of the MQTT protocol. Journal of Open Source Software 2(13), 2017.
+\bibitem{mosquittoconf} Eclipse Mosquitto. mosquitto.conf(5), option \texttt{tls\_version}; source \texttt{src/net.c}, v2.0.20.
+\bibitem{sp800132} M.~S.~Turan, E.~Barker, W.~Burr, L.~Chen. NIST SP 800-132: Recommendation for Password-Based Key Derivation, Part 1. 2010.
+\bibitem{asvs} OWASP. Application Security Verification Standard 5.0.0, May 2025: V11.4.2 and Appendix~C (PBKDF2-HMAC-SHA-512 $\geq$ 210{,}000 iterations). \url{https://github.com/OWASP/ASVS/tree/v5.0.0}.
+\bibitem{gadriel} Gadriel. Code Assurance: CBOM generation and declared-inventory reconciliation (\texttt{--declared}). \url{https://gadriel.ai/docs/gca/cbom.html}, accessed 2026-11-29.
+\bibitem{tob} Trail of Bits for OSTIF. Eclipse Mosquitto Security Assessment, April 2023. Finding: insufficient default number of PBKDF2 iterations.
+\bibitem{mosq213} Eclipse Mosquitto. Versions 2.1.4, 2.1.3 and 2.0.23 released, 2026-11-17. \url{https://mosquitto.org/blog/2026/11/version-2-1-3-released/}.
+\bibitem{owasp} OWASP. Password Storage Cheat Sheet. \url{https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html}, accessed 2026-11-28.
+\bibitem{safeiot} SafeIoT. Supply chain pipeline. \url{https://github.com/systemsecurity-uiuc/safeiot-supply-chain-pipeline}.
+\end{thebibliography}
+\end{document}

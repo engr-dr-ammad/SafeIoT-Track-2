@@ -1,0 +1,10 @@
+test_all (test_verify.ReconciliationTests.test_all) ... ok
+test_conflicting_evidence (test_verify.ReconciliationTests.test_conflicting_evidence) ... ok
+test_outside_scope (test_verify.ReconciliationTests.test_outside_scope) ... ok
+test_partial_is_unknown (test_verify.ReconciliationTests.test_partial_is_unknown) ... ok
+test_wrong_profile (test_verify.ReconciliationTests.test_wrong_profile) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

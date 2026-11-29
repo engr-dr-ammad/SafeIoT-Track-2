@@ -1,0 +1,195 @@
+{
+  "format_version": "2",
+  "gcc_version": "14.2.0",
+  "current_working_directory": "/tmp/tmp7zw3h75f",
+  "data_file": "presence.c",
+  "files": [
+    {
+      "file": "presence.c",
+      "functions": [
+        {
+          "name": "digest",
+          "demangled_name": "digest",
+          "start_line": 5,
+          "start_column": 12,
+          "end_line": 8,
+          "end_column": 1,
+          "blocks": 4,
+          "blocks_executed": 4,
+          "execution_count": 2
+        },
+        {
+          "name": "retired",
+          "demangled_name": "retired",
+          "start_line": 10,
+          "start_column": 43,
+          "end_line": 12,
+          "end_column": 1,
+          "blocks": 3,
+          "blocks_executed": 0,
+          "execution_count": 0
+        },
+        {
+          "name": "main",
+          "demangled_name": "main",
+          "start_line": 13,
+          "start_column": 5,
+          "end_line": 20,
+          "end_column": 1,
+          "blocks": 16,
+          "blocks_executed": 11,
+          "execution_count": 1
+        }
+      ],
+      "lines": [
+        {
+          "line_number": 5,
+          "function_name": "digest",
+          "count": 2,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 6,
+          "function_name": "digest",
+          "count": 2,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 7,
+          "function_name": "digest",
+          "count": 2,
+          "unexecuted_block": false,
+          "block_ids": [
+            2,
+            3
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 10,
+          "function_name": "retired",
+          "count": 0,
+          "unexecuted_block": true,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 11,
+          "function_name": "retired",
+          "count": 0,
+          "unexecuted_block": true,
+          "block_ids": [
+            2,
+            3
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 13,
+          "function_name": "main",
+          "count": 1,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 14,
+          "function_name": "main",
+          "count": 1,
+          "unexecuted_block": true,
+          "block_ids": [
+            2,
+            3
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 15,
+          "function_name": "main",
+          "count": 1,
+          "unexecuted_block": true,
+          "block_ids": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 16,
+          "function_name": "main",
+          "count": 1,
+          "unexecuted_block": false,
+          "block_ids": [
+            8
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 17,
+          "function_name": "main",
+          "count": 1,
+          "unexecuted_block": true,
+          "block_ids": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 18,
+          "function_name": "main",
+          "count": 0,
+          "unexecuted_block": true,
+          "block_ids": [
+            13,
+            14
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 19,
+          "function_name": "main",
+          "count": 1,
+          "unexecuted_block": false,
+          "block_ids": [
+            15,
+            16
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        }
+      ]
+    }
+  ]
+}

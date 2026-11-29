@@ -1,0 +1,14 @@
+                 U EVP_CIPHER_CTX_ctrl@OPENSSL_3.0.0
+                 U EVP_CIPHER_CTX_free@OPENSSL_3.0.0
+                 U EVP_CIPHER_CTX_new@OPENSSL_3.0.0
+                 U EVP_EncryptFinal_ex@OPENSSL_3.0.0
+                 U EVP_EncryptInit_ex2@OPENSSL_3.0.0
+                 U EVP_EncryptUpdate@OPENSSL_3.0.0
+                 U EVP_aes_128_gcm@OPENSSL_3.0.0
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 w __cxa_finalize@GLIBC_2.2.5
+                 w __gmon_start__
+                 U __isoc99_scanf@GLIBC_2.7
+                 U __libc_start_main@GLIBC_2.34
+                 U printf@GLIBC_2.2.5

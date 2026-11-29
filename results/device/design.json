@@ -1,0 +1,26 @@
+{
+ "boots": 3,
+ "messages": 10,
+ "expect": {
+  "random": [
+   30,
+   0,
+   "no_repetition_observed"
+  ],
+  "counter_persisted": [
+   30,
+   0,
+   "no_repetition_observed"
+  ],
+  "counter_ram": [
+   30,
+   20,
+   "repetition_observed"
+  ],
+  "fixed": [
+   30,
+   29,
+   "repetition_observed"
+  ]
+ }
+}

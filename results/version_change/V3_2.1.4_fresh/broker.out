@@ -1,0 +1,1012 @@
+1795990098: Info: running mosquitto as user: root.
+1795990098: Warning: Mosquitto should not be run as root/administrator.
+1795990098: mosquitto version 2.1.4 starting
+1795990098: Config loaded from /home/claude/cc04/results/version_change/V3_2.1.4_fresh/mosquitto.conf.
+1795990098: Bridge support available.
+1795990098: Persistence support available.
+1795990098: TLS support available.
+1795990098: TLS-PSK support available.
+1795990098: Websockets support NOT available.
+1795990098: Plugin builtin-security has registered to receive 'basic-auth' events.
+1795990098: Opening ipv4 listen socket on port 40155.
+1795990098: mosquitto version 2.1.4 running
+1795990099: New connection from 127.0.0.1:60804 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990099: Client 127.0.0.1 [127.0.0.1:60804] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60810 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:60810] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:60824 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990099: Client 127.0.0.1 [127.0.0.1:60824] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60836 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990099: Client 127.0.0.1 [127.0.0.1:60836] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60846 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:60846] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:60860 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:60860] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:60866 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:60866] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:60874 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:60874] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:60890 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:60890] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:60896 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60896] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60900 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60900] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60906 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60906] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60910 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60910] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60922 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60922] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60932 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60932] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60938 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60938] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60944 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60944] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60956 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60956] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60964 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60964] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60968 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:60968] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:60984 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60984] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:60998 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:60998] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32770 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32770] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32784 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32784] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32800 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32800] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32802 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32802] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32804 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32804] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32818 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32818] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32822 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32822] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32828 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32828] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32830 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32830] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32842 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32842] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32850 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32850] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32858 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32858] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32874 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32874] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32888 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32888] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32898 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32898] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32900 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32900] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32916 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32916] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32926 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32926] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32942 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32942] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32952 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32952] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32954 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32954] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32970 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32970] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32986 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32986] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:32998 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:32998] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33006 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33006] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33020 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33020] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33034 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33034] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33050 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33050] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33056 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33056] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33066 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33066] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33082 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33082] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33094 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33094] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33096 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33096] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33110 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33110] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33122 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33122] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33136 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33136] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33150 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33150] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33160 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33160] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33162 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33162] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33168 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33168] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33172 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33172] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33174 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33174] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33178 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33178] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33182 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33182] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33198 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33198] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33212 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33212] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33228 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33228] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33238 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33238] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33254 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33254] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33262 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33262] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33276 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33276] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33284 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33284] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33286 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33286] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33300 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33300] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33302 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33302] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33312 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33312] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33322 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33322] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33324 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33324] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33334 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33334] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33340 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33340] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33346 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33346] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33360 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33360] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33370 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33370] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33372 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33372] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33376 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33376] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33380 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33380] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33386 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33386] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33400 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33400] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33412 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33412] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33420 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33420] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33432 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33432] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33446 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33446] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33458 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33458] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33464 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33464] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33472 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33472] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33488 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33488] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33502 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33502] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33514 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33514] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33516 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33516] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33532 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33532] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33538 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33538] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33548 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33548] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33562 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33562] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33572 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33572] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33580 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33580] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33596 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33596] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33598 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33598] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33614 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33614] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33626 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33626] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33638 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33638] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33648 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33648] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33658 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33658] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33660 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33660] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33676 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33676] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33682 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33682] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33694 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33694] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33710 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33710] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33724 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33724] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33730 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33730] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33740 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33740] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33746 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33746] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33762 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33762] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33764 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33764] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33776 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33776] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33778 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33778] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33792 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33792] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33794 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33794] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33810 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33810] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33816 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33816] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33828 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33828] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33830 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33830] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33840 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33840] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33854 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33854] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33866 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33866] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33868 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33868] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33880 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33880] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33888 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33888] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33900 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33900] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33916 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33916] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33932 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33932] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33944 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33944] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33956 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:33956] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33968 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33968] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33970 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33970] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33974 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990099: Client 127.0.0.1 [127.0.0.1:33974] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:33978 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:33978] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:33990 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:33990] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:33996 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:33996] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:34006 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:34006] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:34014 on port 40155.
+1795990099: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990099: Client 127.0.0.1 [127.0.0.1:34014] disconnected: Protocol error.
+1795990099: New connection from 127.0.0.1:34028 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:34028] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:34032 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:34032] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:34042 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:34042] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:34044 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:34044] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:34058 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:34058] disconnected: connection closed by client.
+1795990099: New connection from 127.0.0.1:34072 on port 40155.
+1795990099: Client 127.0.0.1 [127.0.0.1:34072] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34080 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34080] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34088 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34088] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34092 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34092] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34100 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34100] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34116 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34116] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34132 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34132] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34144 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34144] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34146 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34146] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34156 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34156] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34170 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34170] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34174 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34174] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34188 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34188] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34196 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34196] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34206 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34206] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34210 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34210] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34216 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34216] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34228 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34228] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34238 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34238] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34246 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A000178:SSL routines::no shared signature algorithms
+1795990100: Client 127.0.0.1 [127.0.0.1:34246] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34254 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34254] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34268 on port 40155.
+1795990100: Client 127.0.0.1 [127.0.0.1:34268] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34274 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990100: Client 127.0.0.1 [127.0.0.1:34274] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34284 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990100: Client 127.0.0.1 [127.0.0.1:34284] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34288 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990100: Client 127.0.0.1 [127.0.0.1:34288] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34304 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990100: Client 127.0.0.1 [127.0.0.1:34304] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34310 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990100: Client 127.0.0.1 [127.0.0.1:34310] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34320 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34320] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34336 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34336] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34342 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34342] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34350 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34350] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34358 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34358] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34370 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34370] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34374 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34374] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34384 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34384] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34394 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34394] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34400 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34400] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34410 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990100: Client 127.0.0.1 [127.0.0.1:34410] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34418 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34418] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34434 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34434] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34438 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34438] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34444 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34444] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34450 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34450] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34462 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34462] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34472 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34472] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34486 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34486] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34500 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34500] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34512 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34512] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34522 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34522] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34536 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34536] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34548 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34548] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34560 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34560] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34564 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34564] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34572 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34572] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34578 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34578] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34592 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34592] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34600 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34600] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34610 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34610] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34620 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34620] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34626 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34626] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34634 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34634] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34646 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34646] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34648 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34648] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34662 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34662] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34670 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34670] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34674 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34674] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34676 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34676] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34686 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34686] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34694 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34694] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34704 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34704] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34712 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34712] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34720 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34720] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34732 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34732] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34734 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34734] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34738 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34738] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34742 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34742] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34752 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34752] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34760 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34760] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34764 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34764] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34770 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34770] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34778 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34778] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34788 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34788] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34802 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34802] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34806 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34806] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34822 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34822] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34832 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34832] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34846 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34846] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34848 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34848] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34860 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34860] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34862 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34862] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34864 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34864] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34870 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34870] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34872 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34872] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34880 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34880] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34894 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34894] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34906 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34906] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34912 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34912] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34922 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34922] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34936 on port 40155.
+1795990100: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990100: Client 127.0.0.1 [127.0.0.1:34936] disconnected: Protocol error.
+1795990100: New connection from 127.0.0.1:34948 on port 40155.
+1795990100: New client connected from 127.0.0.1:34948 as auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (p4, c1, k60, u'device01').
+1795990100: No will message specified.
+1795990100: Client auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1795990100: Sending CONNACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (0, 0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m1, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m2, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m3, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m4, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m5, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m6, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m7, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m8, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m9, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m10, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m11, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m12, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m13, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m14, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m15, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m16, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m17, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m18, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m19, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m20, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m21, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m22, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m23, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m24, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m25, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m26, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m27, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m28, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m29, rc0)
+1795990100: Received PUBLISH from auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B (m30, rc0)
+1795990100: Client auto-A3ABFBED-832B-7F48-4ECE-1C8D746F421B [127.0.0.1:34948] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34954 on port 40155.
+1795990100: New client connected from 127.0.0.1:34954 as auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (p4, c1, k60, u'device01').
+1795990100: No will message specified.
+1795990100: Client auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1795990100: Sending CONNACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (0, 0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m1, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m2, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m3, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m4, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m5, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m6, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m7, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m8, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m9, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m10, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m11, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m12, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m13, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m14, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m15, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m16, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m17, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m18, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m19, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m20, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m21, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m22, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m23, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m24, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m25, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m26, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m27, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m28, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m29, rc0)
+1795990100: Received PUBLISH from auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 (m30, rc0)
+1795990100: Client auto-6ECB7F64-31E2-1C37-FACA-DB03310FDB72 [127.0.0.1:34954] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34964 on port 40155.
+1795990100: New client connected from 127.0.0.1:34964 as auto-A99FDC7B-A100-9611-699E-9CDBA972808F (p4, c1, k60, u'device01').
+1795990100: No will message specified.
+1795990100: Client auto-A99FDC7B-A100-9611-699E-9CDBA972808F negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1795990100: Sending CONNACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (0, 0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m1, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m2, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m3, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m4, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m5, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m6, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m7, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m8, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m9, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m10, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m11, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m12, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m13, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m14, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m15, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m16, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m17, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m18, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m19, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m20, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m21, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m22, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m23, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m24, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m25, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m26, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m27, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m28, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m29, rc0)
+1795990100: Received PUBLISH from auto-A99FDC7B-A100-9611-699E-9CDBA972808F (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-A99FDC7B-A100-9611-699E-9CDBA972808F (m30, rc0)
+1795990100: Client auto-A99FDC7B-A100-9611-699E-9CDBA972808F [127.0.0.1:34964] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34966 on port 40155.
+1795990100: New client connected from 127.0.0.1:34966 as auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (p4, c1, k60, u'device01').
+1795990100: No will message specified.
+1795990100: Client auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1795990100: Sending CONNACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (0, 0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m1, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m2, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m3, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m4, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m5, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m6, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m7, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m8, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m9, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m10, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m11, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m12, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m13, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m14, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m15, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m16, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m17, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m18, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m19, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m20, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m21, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m22, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m23, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m24, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m25, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m26, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m27, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m28, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m29, rc0)
+1795990100: Received PUBLISH from auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990100: Sending PUBACK to auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 (m30, rc0)
+1795990100: Client auto-8945FE91-3582-F123-6ED0-A8BFF21FC427 [127.0.0.1:34966] disconnected: connection closed by client.
+1795990100: New connection from 127.0.0.1:34970 on port 40155.
+1795990100: Sending CONNACK to auto-0E12B4DE-EE4C-68A9-1919-982CAC9C3F79 (0, 5)
+1795990100: Client auto-0E12B4DE-EE4C-68A9-1919-982CAC9C3F79 [127.0.0.1:34970] disconnected: not authorised.
+1795990100: mosquitto version 2.1.4 terminating

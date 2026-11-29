@@ -1,0 +1,478 @@
+[
+         {
+              "id"           : "engine_problem",
+              "ip"           : "/",
+              "port"         : "443",
+              "severity"     : "WARN",
+              "finding"      : "No engine or GOST support via engine with your /home/claude/ext/testssl.sh/bin/openssl.Linux.x86_64"
+          }
+,         {
+              "id"           : "cmdline_ip-target",
+              "ip"           : "/",
+              "port"         : "443",
+              "severity"     : "WARN",
+              "finding"      : "Target is not a server name: results may be completely wrong, at minimum trust may show false results."
+          }
+,         {
+              "id"           : "service",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "DEBUG",
+              "finding"      : "Couldn't determine service, skipping all HTTP checks"
+          }
+,         {
+              "id"           : "pre_128cipher",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "No 128 cipher limit bug"
+          }
+,         {
+              "id"           : "SSLv2",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "SSLv3",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "TLS1",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "TLS1_1",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "TLS1_2",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "TLS1_3",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "offered with final"
+          }
+,         {
+              "id"           : "NPN",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "WARN",
+              "finding"      : "not possible for TLS 1.3-only hosts"
+          }
+,         {
+              "id"           : "ALPN",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "FS",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "offered"
+          }
+,         {
+              "id"           : "FS_ciphers",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "TLS_AES_128_GCM_SHA256"
+          }
+,         {
+              "id"           : "FS_KEMs",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "LOW",
+              "finding"      : "No KEMs offered"
+          }
+,         {
+              "id"           : "FS_ECDHE_curves",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "prime256v1 secp384r1 secp521r1 X25519 X448"
+          }
+,         {
+              "id"           : "DH_groups",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "ffdhe2048 ffdhe3072 ffdhe4096 ffdhe6144 ffdhe8192"
+          }
+,         {
+              "id"           : "FS_TLS13_sig_algs",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "RSA-PSS-RSAE+SHA256 RSA-PSS-RSAE+SHA384 RSA-PSS-RSAE+SHA512"
+          }
+,         {
+              "id"           : "TLS_extensions",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "'supported_groups/#10' 'supported versions/#43' 'key share/#51'"
+          }
+,         {
+              "id"           : "TLS_session_ticket",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "no -- no lifetime advertised"
+          }
+,         {
+              "id"           : "SSL_sessionID_support",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "no"
+          }
+,         {
+              "id"           : "sessionresumption_ticket",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "not supported"
+          }
+,         {
+              "id"           : "sessionresumption_ID",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "No Session ID, no resumption"
+          }
+,         {
+              "id"           : "early_data",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "No early data: no session SSL ID"
+          }
+,         {
+              "id"           : "TLS_timestamp",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "random"
+          }
+,         {
+              "id"           : "certificate_compression",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "none"
+          }
+,         {
+              "id"           : "clientAuth",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "none"
+          }
+,         {
+              "id"           : "cert_numbers",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "1"
+          }
+,         {
+              "id"           : "cert_signatureAlgorithm",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "SHA256 with RSA"
+          }
+,         {
+              "id"           : "cert_keySize",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "RSA 2048 bits (exponent is 65537)"
+          }
+,         {
+              "id"           : "cert_keyUsage",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "No server key usage information"
+          }
+,         {
+              "id"           : "cert_extKeyUsage",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "No server extended key usage information"
+          }
+,         {
+              "id"           : "cert_serialNumber",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "68D50F6927ABEBF4559E488D2CDEC69E921EBEE1"
+          }
+,         {
+              "id"           : "cert_serialNumberLen",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "20"
+          }
+,         {
+              "id"           : "cert_fingerprintSHA1",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "70F790BF45BDE34116CAED36FFBB30CFFB36FD6C"
+          }
+,         {
+              "id"           : "cert_fingerprintSHA256",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "C9C147092D6063FA23AEED51524F7C0E972182DE785C25125367F1B1AE0462AA"
+          }
+,         {
+              "id"           : "cert",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "-----BEGIN CERTIFICATE-----\\\\nMIIDHjCCAgagAwIBAgIUaNUPaSer6/RVnkiNLN7GnpIevuEwDQYJKoZIhvcNAQELBQAwHjEcMBoGA1UEAwwTQ3J5cHRvQ2xhaW0gVGVzdCBDQTAeFw0yNjExMjkyMjAyNDFaFw0yNjEyMjkyMjAyNDFaMBQxEjAQBgNVBAMMCWxvY2FsaG9zdDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANcg21iEF+ChV5OPZZDSNQKJ0czKzX2juAwU2G6/N7PzRBloBWZSBa+5npG5yUHi6NUs8Lo2cHftyhqcAosmj5tM/Y8gRwinZhwq1dqZbTLB7Y0wHiiEq1B/cUtkFN+pARAX2hmP7W5tlN9dtvOcUvfQpR6vQFxBBgRD+hNfYSiFJQPJfZ5Hq6WlcyWBb4uJR4IzRpbDDWMwKkOWgomJPDQYVgmqDCxg1jmj6A11BgMzzn8SEESqjwYdnVSzgw9JP+vEqRtBuBoygTp0qXNFegmbHFv05lNE3H+G1LE/6PinPsRUNWaX8OfP5+ymgUu2ShG+4XJjpna07Drxpdwx7TMCAwEAAaNeMFwwGgYDVR0RBBMwEYIJbG9jYWxob3N0hwR/AAABMB0GA1UdDgQWBBS5v1hji3wGfZtAyBIOwXzWo/jzXjAfBgNVHSMEGDAWgBR6Wd+AHW5SZSxMKI+JRQm8vi5tkDANBgkqhkiG9w0BAQsFAAOCAQEAboNF3OET6H46ZNziSjSuU5PKRBJPsAYSx+daxYSXkmznZr9Y6f8UDDHX2yvuOqEcRM5mdLr3CVlwVa40I4RT5t5il2YrbxJomh9vOifaKnJUGitzsBJSPfmcCMy8EB7OwCN5fHxRxSG04XkByMtqAG7hV1xhwqh5D39YnXFV+fPgaA8Fl/MNLIskeY2cjnFH4P/YwBRDPC0C2Z53fW//T78N7vwzIXIzsd/2tYvv0QvWtGNlg12AJSMQ0QGIQcZlWGaA1aIrR9LIKtxyyDXlY4BbKgovkT5Q2x0FccxuPY7bAh51aBNBVPJT9ysEtTPXWWUgah1bkBqUFgRR6n59WA==\\\\n-----END CERTIFICATE-----"
+          }
+,         {
+              "id"           : "cert_commonName",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "localhost"
+          }
+,         {
+              "id"           : "cert_commonName_wo_SNI",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "localhost"
+          }
+,         {
+              "id"           : "cert_subjectAltName",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "localhost 127.0.0.1"
+          }
+,         {
+              "id"           : "cert_trust",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "Ok via SAN"
+          }
+,         {
+              "id"           : "cert_chain_of_trust",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "CRITICAL",
+              "finding"      : "failed (self signed CA in chain)."
+          }
+,         {
+              "id"           : "cert_certificatePolicies_EV",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "no"
+          }
+,         {
+              "id"           : "cert_expirationStatus",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "HIGH",
+              "finding"      : "expires < 30 days (29)"
+          }
+,         {
+              "id"           : "cert_notBefore",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "2026-11-29 22:02"
+          }
+,         {
+              "id"           : "cert_notAfter",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "HIGH",
+              "finding"      : "2026-12-29 22:02"
+          }
+,         {
+              "id"           : "cert_extlifeSpan",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "certificate has no extended life time according to browser forum"
+          }
+,         {
+              "id"           : "cert_eTLS",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "not present"
+          }
+,         {
+              "id"           : "cert_crlDistributionPoints",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "cert_ocspURL",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "cert_revocation",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "HIGH",
+              "finding"      : "Neither CRL nor OCSP URI provided"
+          }
+,         {
+              "id"           : "OCSP_stapling",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "not offered"
+          }
+,         {
+              "id"           : "cert_mustStapleExtension",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "--"
+          }
+,         {
+              "id"           : "DNS_CAArecord",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "not checked IP address scan, no domain to query"
+          }
+,         {
+              "id"           : "certificate_transparency",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "N/A"
+          }
+,         {
+              "id"           : "certs_countServer",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "2"
+          }
+,         {
+              "id"           : "certs_list_ordering_problem",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "no"
+          }
+,         {
+              "id"           : "cert_caIssuers",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "CryptoClaim Test CA"
+          }
+,         {
+              "id"           : "intermediate_cert <#1>",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "-----BEGIN CERTIFICATE-----\\\\nMIIDHTCCAgWgAwIBAgIUC0TRNbHnjuwkz1LjK5AfqXG2+2IwDQYJKoZIhvcNAQELBQAwHjEcMBoGA1UEAwwTQ3J5cHRvQ2xhaW0gVGVzdCBDQTAeFw0yNjExMjkyMjAyNDBaFw0yNjEyMjkyMjAyNDBaMB4xHDAaBgNVBAMME0NyeXB0b0NsYWltIFRlc3QgQ0EwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCCvP6wzuM0JmyYQIxzddq/5qiInaNsxt488GsbaWzm68pfKQyfPYK1jBxhIWi9FRvZN7Si8BlV1VSa1sxievnbOF0YnIwJ82exkA80Eq/LYTgaZRnZ1pNcCcOldIu0hqEQ37fmbXeFCa2Jo3FUk59IuaQCpV9jUNMNkD1uYjt8XO3m5ks5qrSCJjCMpEN/nGFYgk6GrrPDJJwMsWEqBECObVIa9O/XHlGuy3nLzMQVqH2UUh26XtJh9eVAiiAmhLbXC+BodlD09yW7Z03OZBWayDEsDpgfenAwzN/nC5fsSO93+syOrHtKLoKjvA6jsCcGUywPdg+NWJQurhsPYNgZAgMBAAGjUzBRMB0GA1UdDgQWBBR6Wd+AHW5SZSxMKI+JRQm8vi5tkDAfBgNVHSMEGDAWgBR6Wd+AHW5SZSxMKI+JRQm8vi5tkDAPBgNVHRMBAf8EBTADAQH/MA0GCSqGSIb3DQEBCwUAA4IBAQBaTk2h3UFItiqZ6X4FD6Fj9FxbGyiKIhOSqbMjrWQvVgX37JnDY3l9c6ys4NirNkO3Dujr03LKoMrZv7oFHHYEzrTVyoP4T6Pj5ZwavgqGV/r3WRryJ3SiCgLElaralpsEf9Oic2udMQqrl7PErl3La6SlTuwn/0zvudwiQHiyzU3OKQPpZiFC8hoR1fFHfqQveBDbMnydd6QwlBL2DBGjl/4sQmD5FsQ/sTCf2gM2vu2Z0Ow+vrLaZPLMuvnazol/nr0zE/TWoxMalPj6BIGe5GX9PqvJM3e5WI2U5Bf8BkB1hF5WiciTd7IUbV8OhvKzItXKSSLO0I1QYhf+u2SB\\\\n-----END CERTIFICATE-----"
+          }
+,         {
+              "id"           : "intermediate_cert_fingerprintSHA256 <#1>",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "3ED485CFF6C1E4A02E344F46E4A3737C1DFF6D329115B6C51BCC37BDDA64FAA8"
+          }
+,         {
+              "id"           : "intermediate_cert_notBefore <#1>",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "2026-11-29 22:02"
+          }
+,         {
+              "id"           : "intermediate_cert_notAfter <#1>",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "MEDIUM",
+              "finding"      : "2026-12-29 22:02"
+          }
+,         {
+              "id"           : "intermediate_cert_expiration <#1>",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "MEDIUM",
+              "finding"      : "expires <= 40 days"
+          }
+,         {
+              "id"           : "intermediate_cert_chain <#1>",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "CryptoClaim Test CA <-- CryptoClaim Test CA CryptoClaim Test CA"
+          }
+,         {
+              "id"           : "intermediate_cert_badOCSP",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "intermediate certificate(s) is/are ok"
+          }
+,         {
+              "id"           : "cipher-tls1_3_x1301",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "OK",
+              "finding"      : "TLSv1.3   x1301   TLS_AES_128_GCM_SHA256            ECDH 253   AESGCM      128      TLS_AES_128_GCM_SHA256"
+          }
+,         {
+              "id"           : "supportedciphers_TLSv1_3",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "TLS_AES_128_GCM_SHA256"
+          }
+,         {
+              "id"           : "scanTime",
+              "ip"           : "127.0.0.1/127.0.0.1",
+              "port"         : "42201",
+              "severity"     : "INFO",
+              "finding"      : "22"
+          }
+]

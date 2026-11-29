@@ -1,0 +1,45 @@
+{
+  "design_sha256": "aa053a52525682374550b0819b051f270c27038769e86687cf54fa31fd25757a",
+  "binary_sha256": "edad05422fefd6dc2403732a49642cb0938b9999d8cd30b1e3d6b22850f849de",
+  "workloads": 60,
+  "operations": 1200,
+  "expected_events": 229,
+  "observed_events": 229,
+  "exact_workloads": 0,
+  "output_equal": 64,
+  "controls": 4,
+  "controls_flagged": 4,
+  "timing_pairs_seconds": [
+    {
+      "bare": 0.015883327999972607,
+      "monitor": 0.1496043260000306
+    },
+    {
+      "monitor": 0.1419043089999832,
+      "bare": 0.01654171600000609
+    },
+    {
+      "bare": 0.014986567999926592,
+      "monitor": 0.16769482099994093
+    },
+    {
+      "monitor": 0.147088675999953,
+      "bare": 0.015008491000003232
+    },
+    {
+      "bare": 0.05791910999994343,
+      "monitor": 0.1635619510000197
+    },
+    {
+      "monitor": 0.19407304799995018,
+      "bare": 0.016246186999978818
+    },
+    {
+      "bare": 0.01549586700002692,
+      "monitor": 0.16360530500003279
+    }
+  ],
+  "median_bare_seconds": 0.015883327999972607,
+  "median_monitor_seconds": 0.1635619510000197,
+  "median_paired_ratio": 9.800364073904653
+}

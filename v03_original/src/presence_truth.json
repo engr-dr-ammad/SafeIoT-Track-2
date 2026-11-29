@@ -1,0 +1,1 @@
+{"present":["MD5","SHA-256","SHA-512"],"standard":["SHA-256"],"extended":["SHA-256","SHA-512"],"reachability":{"MD5":"retained but unreachable from main","SHA-256":"always reached in supported configurations","SHA-512":"configuration-dependent"}}

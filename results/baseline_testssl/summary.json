@@ -1,0 +1,546 @@
+{
+ "testssl_version": "\u001b[1m\n#####################################################################\u001b[m\n  \u001b[1mtestssl.sh\u001b[m version \u001b[1m3.3dev\u001b[m from \u001b[1mhttps://testssl.sh/dev/\u001b[m\n\u001b[1m\n  This program is free software. Distribution and modification under\n  GPLv2 permitted. USAGE w/o ANY WARRANTY. USE IT AT YOUR OWN RISK!\u001b[m\n\n  Please file bugs @ \u001b[1mhttps://testssl.sh/bugs/\u001b[m\n\u001b[1m#########################################",
+ "testssl_commit": "e921d68e5e748cba438dd600b7e9923a1e1bd316 2026-11-28",
+ "rows": [
+  {
+   "scenario": "S1_min12_gcm",
+   "testssl_seconds": 23.7,
+   "comparison": {
+    "proto": {
+     "both": 2,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 5,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 10,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 6,
+     "testssl_only": [
+      "sigalg:rsa_pkcs1_sha224"
+     ],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": [
+      "sigalg:rsa_pkcs1_sha224"
+     ]
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "valid for 7200 seconds only (<daily)"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-GCM",
+    "alg:AES-256-CBC",
+    "alg:AES-256-GCM",
+    "alg:ChaCha20-Poly1305"
+   ],
+   "cryptoclaim_status_counts": {
+    "UNATTRIBUTED": 3,
+    "UNDECLARED": 1,
+    "NOT_CLAIMED": 6,
+    "SUPPORTED": 25
+   }
+  },
+  {
+   "scenario": "S2_defaults",
+   "testssl_seconds": 27.5,
+   "comparison": {
+    "proto": {
+     "both": 2,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 23,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 10,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 6,
+     "testssl_only": [
+      "sigalg:rsa_pkcs1_sha224"
+     ],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": [
+      "sigalg:rsa_pkcs1_sha224"
+     ]
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "valid for 7200 seconds only (<daily)"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-CBC",
+    "alg:AES-128-GCM",
+    "alg:AES-256-CBC",
+    "alg:AES-256-GCM",
+    "alg:ChaCha20-Poly1305"
+   ],
+   "cryptoclaim_status_counts": {
+    "EXPLAINED": 1,
+    "UNATTRIBUTED": 4,
+    "NOT_CLAIMED": 6,
+    "SUPPORTED": 43,
+    "UNVERIFIED": 37
+   }
+  },
+  {
+   "scenario": "S3_strict13",
+   "testssl_seconds": 21.5,
+   "comparison": {
+    "proto": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 10,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 3,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "no -- no lifetime advertised"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-GCM",
+    "alg:AES-256-CBC"
+   ],
+   "cryptoclaim_status_counts": {
+    "UNATTRIBUTED": 1,
+    "UNDECLARED": 1,
+    "NOT_CLAIMED": 6,
+    "SUPPORTED": 17,
+    "UNVERIFIED": 3
+   }
+  },
+  {
+   "scenario": "S4_legacy11",
+   "testssl_seconds": 24.4,
+   "comparison": {
+    "proto": {
+     "both": 2,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 6,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 10,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 6,
+     "testssl_only": [
+      "sigalg:rsa_pkcs1_sha224"
+     ],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": [
+      "sigalg:rsa_pkcs1_sha224"
+     ]
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "valid for 7200 seconds only (<daily)"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-CBC",
+    "alg:AES-128-GCM",
+    "alg:AES-256-CBC",
+    "alg:AES-256-GCM",
+    "alg:ChaCha20-Poly1305"
+   ],
+   "cryptoclaim_status_counts": {
+    "EXPLAINED": 1,
+    "UNATTRIBUTED": 3,
+    "UNDECLARED": 1,
+    "NOT_CLAIMED": 6,
+    "SUPPORTED": 26,
+    "CONTRADICTED": 1
+   }
+  },
+  {
+   "scenario": "S5_legacy_suites",
+   "testssl_seconds": 23.8,
+   "comparison": {
+    "proto": {
+     "both": 2,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 5,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 10,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 6,
+     "testssl_only": [
+      "sigalg:rsa_pkcs1_sha224"
+     ],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": [
+      "sigalg:rsa_pkcs1_sha224"
+     ]
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "valid for 7200 seconds only (<daily)"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-CBC",
+    "alg:AES-128-GCM",
+    "alg:AES-256-CBC",
+    "alg:AES-256-GCM",
+    "alg:ChaCha20-Poly1305"
+   ],
+   "cryptoclaim_status_counts": {
+    "EXPLAINED": 1,
+    "UNATTRIBUTED": 3,
+    "UNDECLARED": 1,
+    "NOT_CLAIMED": 6,
+    "SUPPORTED": 25
+   }
+  },
+  {
+   "scenario": "S6_system_policy",
+   "testssl_seconds": 21.1,
+   "comparison": {
+    "proto": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 3,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 2,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 3,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "no -- no lifetime advertised"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-GCM",
+    "alg:AES-256-CBC",
+    "alg:AES-256-GCM",
+    "alg:ChaCha20-Poly1305"
+   ],
+   "cryptoclaim_status_counts": {
+    "UNATTRIBUTED": 3,
+    "UNDECLARED": 1,
+    "NOT_CLAIMED": 6,
+    "SUPPORTED": 11,
+    "CONTRADICTED": 9,
+    "UNVERIFIED": 60
+   }
+  },
+  {
+   "scenario": "S7_pw_legacy_sha512",
+   "testssl_seconds": 22.7,
+   "comparison": {
+    "proto": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 10,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 3,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "no -- no lifetime advertised"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-GCM",
+    "alg:AES-256-CBC",
+    "alg:SHA-512"
+   ],
+   "cryptoclaim_status_counts": {
+    "UNATTRIBUTED": 1,
+    "UNDECLARED": 1,
+    "NOT_CLAIMED": 5,
+    "EXPLAINED": 1,
+    "SUPPORTED": 18,
+    "UNVERIFIED": 3
+   }
+  },
+  {
+   "scenario": "S8_pw_default_pbkdf2",
+   "testssl_seconds": 21.7,
+   "comparison": {
+    "proto": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 10,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 3,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "no -- no lifetime advertised"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-GCM",
+    "alg:AES-256-CBC",
+    "kdf:PBKDF2-HMAC-SHA512"
+   ],
+   "cryptoclaim_status_counts": {
+    "UNATTRIBUTED": 1,
+    "UNDECLARED": 1,
+    "NOT_CLAIMED": 5,
+    "SUPPORTED": 18,
+    "UNVERIFIED": 3
+   }
+  },
+  {
+   "scenario": "S9_min12_gcm_no_tickets",
+   "testssl_seconds": 23.3,
+   "comparison": {
+    "proto": {
+     "both": 2,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "suite": {
+     "both": 5,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "group": {
+     "both": 10,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "sigalg": {
+     "both": 6,
+     "testssl_only": [
+      "sigalg:rsa_pkcs1_sha224"
+     ],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": [
+      "sigalg:rsa_pkcs1_sha224"
+     ]
+    },
+    "certkey": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    },
+    "certsig": {
+     "both": 1,
+     "testssl_only": [],
+     "cryptoclaim_only": [],
+     "testssl_only_outside_cryptoclaim_candidates": []
+    }
+   },
+   "testssl_extra": {
+    "session_ticket": "no -- no lifetime advertised"
+   },
+   "cryptoclaim_runtime_only": [
+    "alg:AES-128-GCM",
+    "alg:AES-256-GCM",
+    "alg:ChaCha20-Poly1305"
+   ],
+   "cryptoclaim_status_counts": {
+    "UNATTRIBUTED": 3,
+    "NOT_CLAIMED": 6,
+    "SUPPORTED": 25
+   }
+  }
+ ]
+}

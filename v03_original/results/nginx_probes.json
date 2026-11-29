@@ -1,0 +1,402 @@
+[
+  {
+    "profile": "N1",
+    "client": "openssl",
+    "offer": "default",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748"
+  },
+  {
+    "profile": "N1",
+    "client": "openssl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748"
+  },
+  {
+    "profile": "N1",
+    "client": "openssl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n40076DF16D7F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n",
+    "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748"
+  },
+  {
+    "profile": "N1",
+    "client": "openssl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n40E79C7E987F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n",
+    "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748"
+  },
+  {
+    "profile": "N1",
+    "client": "curl",
+    "offer": "default",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:44659:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:44659...\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1491 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 44659\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:44659\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n* Request completely sent off\n{ [5 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:44 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748"
+  },
+  {
+    "profile": "N1",
+    "client": "curl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:44659:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:44659...\n* TLS 1.3 cipher selection: TLS_AES_128_GCM_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 44659\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:44659\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:44 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748"
+  },
+  {
+    "profile": "N1",
+    "client": "curl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 35,
+    "raw": "* Added localhost:44659:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:44659...\n* TLS 1.3 cipher selection: TLS_AES_256_GCM_SHA384\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS alert, handshake failure (552):\n{ [2 bytes data]\n* OpenSSL/3.5.5: error:0A000410:SSL routines::ssl/tls alert handshake failure\n* closing connection #0\n",
+    "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748"
+  },
+  {
+    "profile": "N1",
+    "client": "curl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 35,
+    "raw": "* Added localhost:44659:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:44659...\n* TLS 1.3 cipher selection: TLS_CHACHA20_POLY1305_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS alert, handshake failure (552):\n{ [2 bytes data]\n* OpenSSL/3.5.5: error:0A000410:SSL routines::ssl/tls alert handshake failure\n* closing connection #0\n",
+    "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748"
+  },
+  {
+    "profile": "N2",
+    "client": "openssl",
+    "offer": "default",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "73f41b527ea4e593346a14e2159337a717698cef896b0081c5c39995db1d1bad"
+  },
+  {
+    "profile": "N2",
+    "client": "openssl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n40A733AAEB7F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n",
+    "config_sha256": "73f41b527ea4e593346a14e2159337a717698cef896b0081c5c39995db1d1bad"
+  },
+  {
+    "profile": "N2",
+    "client": "openssl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "73f41b527ea4e593346a14e2159337a717698cef896b0081c5c39995db1d1bad"
+  },
+  {
+    "profile": "N2",
+    "client": "openssl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n40073A54647F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n",
+    "config_sha256": "73f41b527ea4e593346a14e2159337a717698cef896b0081c5c39995db1d1bad"
+  },
+  {
+    "profile": "N2",
+    "client": "curl",
+    "offer": "default",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:40209:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:40209...\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1491 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [52 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [52 bytes data]\n* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 40209\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:40209\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [281 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:44 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "73f41b527ea4e593346a14e2159337a717698cef896b0081c5c39995db1d1bad"
+  },
+  {
+    "profile": "N2",
+    "client": "curl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 35,
+    "raw": "* Added localhost:40209:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:40209...\n* TLS 1.3 cipher selection: TLS_AES_128_GCM_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS alert, handshake failure (552):\n{ [2 bytes data]\n* OpenSSL/3.5.5: error:0A000410:SSL routines::ssl/tls alert handshake failure\n* closing connection #0\n",
+    "config_sha256": "73f41b527ea4e593346a14e2159337a717698cef896b0081c5c39995db1d1bad"
+  },
+  {
+    "profile": "N2",
+    "client": "curl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:40209:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:40209...\n* TLS 1.3 cipher selection: TLS_AES_256_GCM_SHA384\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [52 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [52 bytes data]\n* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 40209\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:40209\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [281 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:44 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "73f41b527ea4e593346a14e2159337a717698cef896b0081c5c39995db1d1bad"
+  },
+  {
+    "profile": "N2",
+    "client": "curl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 35,
+    "raw": "* Added localhost:40209:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:40209...\n* TLS 1.3 cipher selection: TLS_CHACHA20_POLY1305_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS alert, handshake failure (552):\n{ [2 bytes data]\n* OpenSSL/3.5.5: error:0A000410:SSL routines::ssl/tls alert handshake failure\n* closing connection #0\n",
+    "config_sha256": "73f41b527ea4e593346a14e2159337a717698cef896b0081c5c39995db1d1bad"
+  },
+  {
+    "profile": "N3",
+    "client": "openssl",
+    "offer": "default",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "b8784c7f6905fc1e50922d1ba6b5d35318493045780afd4b01f80952d4192a06"
+  },
+  {
+    "profile": "N3",
+    "client": "openssl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n40475C0C867F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n",
+    "config_sha256": "b8784c7f6905fc1e50922d1ba6b5d35318493045780afd4b01f80952d4192a06"
+  },
+  {
+    "profile": "N3",
+    "client": "openssl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n40E76CECA27F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n",
+    "config_sha256": "b8784c7f6905fc1e50922d1ba6b5d35318493045780afd4b01f80952d4192a06"
+  },
+  {
+    "profile": "N3",
+    "client": "openssl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "b8784c7f6905fc1e50922d1ba6b5d35318493045780afd4b01f80952d4192a06"
+  },
+  {
+    "profile": "N3",
+    "client": "curl",
+    "offer": "default",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:50225:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:50225...\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1491 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_CHACHA20_POLY1305_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 50225\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:50225\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:44 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "b8784c7f6905fc1e50922d1ba6b5d35318493045780afd4b01f80952d4192a06"
+  },
+  {
+    "profile": "N3",
+    "client": "curl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 35,
+    "raw": "* Added localhost:50225:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:50225...\n* TLS 1.3 cipher selection: TLS_AES_128_GCM_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS alert, handshake failure (552):\n{ [2 bytes data]\n* OpenSSL/3.5.5: error:0A000410:SSL routines::ssl/tls alert handshake failure\n* closing connection #0\n",
+    "config_sha256": "b8784c7f6905fc1e50922d1ba6b5d35318493045780afd4b01f80952d4192a06"
+  },
+  {
+    "profile": "N3",
+    "client": "curl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 35,
+    "raw": "* Added localhost:50225:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:50225...\n* TLS 1.3 cipher selection: TLS_AES_256_GCM_SHA384\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS alert, handshake failure (552):\n{ [2 bytes data]\n* OpenSSL/3.5.5: error:0A000410:SSL routines::ssl/tls alert handshake failure\n* closing connection #0\n",
+    "config_sha256": "b8784c7f6905fc1e50922d1ba6b5d35318493045780afd4b01f80952d4192a06"
+  },
+  {
+    "profile": "N3",
+    "client": "curl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:50225:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:50225...\n* TLS 1.3 cipher selection: TLS_CHACHA20_POLY1305_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_CHACHA20_POLY1305_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 50225\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:50225\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:44 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "b8784c7f6905fc1e50922d1ba6b5d35318493045780afd4b01f80952d4192a06"
+  },
+  {
+    "profile": "N4",
+    "client": "openssl",
+    "offer": "default",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "ddcb563acb690d7ba2b3d4293a7fd91037707b804ca518ceb42e18865d32de60"
+  },
+  {
+    "profile": "N4",
+    "client": "openssl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "ddcb563acb690d7ba2b3d4293a7fd91037707b804ca518ceb42e18865d32de60"
+  },
+  {
+    "profile": "N4",
+    "client": "openssl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n401734A4527F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n",
+    "config_sha256": "ddcb563acb690d7ba2b3d4293a7fd91037707b804ca518ceb42e18865d32de60"
+  },
+  {
+    "profile": "N4",
+    "client": "openssl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "ddcb563acb690d7ba2b3d4293a7fd91037707b804ca518ceb42e18865d32de60"
+  },
+  {
+    "profile": "N4",
+    "client": "curl",
+    "offer": "default",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:32981:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:32981...\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1491 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_CHACHA20_POLY1305_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 32981\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:32981\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:44 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "ddcb563acb690d7ba2b3d4293a7fd91037707b804ca518ceb42e18865d32de60"
+  },
+  {
+    "profile": "N4",
+    "client": "curl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:32981:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:32981...\n* TLS 1.3 cipher selection: TLS_AES_128_GCM_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 32981\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:32981\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:45 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "ddcb563acb690d7ba2b3d4293a7fd91037707b804ca518ceb42e18865d32de60"
+  },
+  {
+    "profile": "N4",
+    "client": "curl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 35,
+    "raw": "* Added localhost:32981:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:32981...\n* TLS 1.3 cipher selection: TLS_AES_256_GCM_SHA384\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS alert, handshake failure (552):\n{ [2 bytes data]\n* OpenSSL/3.5.5: error:0A000410:SSL routines::ssl/tls alert handshake failure\n* closing connection #0\n",
+    "config_sha256": "ddcb563acb690d7ba2b3d4293a7fd91037707b804ca518ceb42e18865d32de60"
+  },
+  {
+    "profile": "N4",
+    "client": "curl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:32981:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:32981...\n* TLS 1.3 cipher selection: TLS_CHACHA20_POLY1305_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_CHACHA20_POLY1305_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 32981\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:32981\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:45 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "ddcb563acb690d7ba2b3d4293a7fd91037707b804ca518ceb42e18865d32de60"
+  },
+  {
+    "profile": "N5",
+    "client": "openssl",
+    "offer": "default",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "16b537e6843e97b432d87b683b0efe4537a738d1e0a3cb8014fefa6e6e97dc11"
+  },
+  {
+    "profile": "N5",
+    "client": "openssl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "16b537e6843e97b432d87b683b0efe4537a738d1e0a3cb8014fefa6e6e97dc11"
+  },
+  {
+    "profile": "N5",
+    "client": "openssl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "16b537e6843e97b432d87b683b0efe4537a738d1e0a3cb8014fefa6e6e97dc11"
+  },
+  {
+    "profile": "N5",
+    "client": "openssl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n",
+    "config_sha256": "16b537e6843e97b432d87b683b0efe4537a738d1e0a3cb8014fefa6e6e97dc11"
+  },
+  {
+    "profile": "N5",
+    "client": "curl",
+    "offer": "default",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:49905:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:49905...\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1491 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [52 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [52 bytes data]\n* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 49905\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:49905\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [281 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:45 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "16b537e6843e97b432d87b683b0efe4537a738d1e0a3cb8014fefa6e6e97dc11"
+  },
+  {
+    "profile": "N5",
+    "client": "curl",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:49905:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:49905...\n* TLS 1.3 cipher selection: TLS_AES_128_GCM_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 49905\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:49905\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:45 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "16b537e6843e97b432d87b683b0efe4537a738d1e0a3cb8014fefa6e6e97dc11"
+  },
+  {
+    "profile": "N5",
+    "client": "curl",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:49905:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:49905...\n* TLS 1.3 cipher selection: TLS_AES_256_GCM_SHA384\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [52 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [52 bytes data]\n* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 49905\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:49905\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [281 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [281 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:45 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "16b537e6843e97b432d87b683b0efe4537a738d1e0a3cb8014fefa6e6e97dc11"
+  },
+  {
+    "profile": "N5",
+    "client": "curl",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "cryptoclaim* Added localhost:49905:127.0.0.1 to DNS cache\n* Hostname localhost was found in DNS cache\n*   Trying 127.0.0.1:49905...\n* TLS 1.3 cipher selection: TLS_CHACHA20_POLY1305_SHA256\n* ALPN: curl offers h2,http/1.1\n} [5 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Client hello (1):\n} [1487 bytes data]\n*  CAfile: /tmp/tmpseo437i8/cert.pem\n*  CApath: /etc/ssl/certs\n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Server hello (2):\n{ [1210 bytes data]\n* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):\n{ [1 bytes data]\n* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):\n{ [25 bytes data]\n* TLSv1.3 (IN), TLS handshake, Certificate (11):\n{ [816 bytes data]\n* TLSv1.3 (IN), TLS handshake, CERT verify (15):\n{ [264 bytes data]\n* TLSv1.3 (IN), TLS handshake, Finished (20):\n{ [36 bytes data]\n* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):\n} [1 bytes data]\n* TLSv1.3 (OUT), TLS handshake, Finished (20):\n} [36 bytes data]\n* SSL connection using TLSv1.3 / TLS_CHACHA20_POLY1305_SHA256 / X25519MLKEM768 / RSASSA-PSS\n* ALPN: server accepted http/1.1\n* Server certificate:\n*  subject: CN=localhost\n*  start date: Nov 28 10:08:44 2026 GMT\n*  expire date: Nov 30 10:08:44 2026 GMT\n*  subjectAltName: host \"localhost\" matched cert's \"localhost\"\n*  issuer: CN=localhost\n*  SSL certificate verify ok.\n*   Certificate level 0: Public key type RSA (2048/112 Bits/secBits), signed using sha256WithRSAEncryption\n* Connected to localhost (127.0.0.1) port 49905\n* using HTTP/1.x\n} [5 bytes data]\n> GET / HTTP/1.1\n> Host: localhost:49905\n> User-Agent: curl/8.10.1\n> Accept: */*\n> \n{ [5 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [249 bytes data]\n* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):\n{ [265 bytes data]\n< HTTP/1.1 200 OK\n< Server: nginx/1.26.3\n< Date: Sat, 28 Nov 2026 10:08:45 GMT\n< Content-Type: text/plain\n< Content-Length: 11\n< Connection: keep-alive\n< \n{ [11 bytes data]\n* Connection #0 to host localhost left intact\n",
+    "config_sha256": "16b537e6843e97b432d87b683b0efe4537a738d1e0a3cb8014fefa6e6e97dc11"
+  }
+]

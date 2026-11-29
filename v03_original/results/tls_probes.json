@@ -1,0 +1,130 @@
+[
+  {
+    "profile": "A",
+    "offer": "default",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "A",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "A",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n401798F9567F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n"
+  },
+  {
+    "profile": "A",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n4087B645757F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n"
+  },
+  {
+    "profile": "B",
+    "offer": "default",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "B",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n40877DF1C07F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n"
+  },
+  {
+    "profile": "B",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "B",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n4097FF4B797F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n"
+  },
+  {
+    "profile": "C",
+    "offer": "default",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "C",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "C",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": null,
+    "explicit_rejection": true,
+    "returncode": 1,
+    "raw": "Connecting to 127.0.0.1\n40F7B24A9E7F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../ssl/record/rec_layer_s3.c:918:SSL alert number 40\n"
+  },
+  {
+    "profile": "C",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "D",
+    "offer": "default",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "D",
+    "offer": "TLS_AES_128_GCM_SHA256",
+    "negotiated": "TLS_AES_128_GCM_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_128_GCM_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "D",
+    "offer": "TLS_AES_256_GCM_SHA384",
+    "negotiated": "TLS_AES_256_GCM_SHA384",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_AES_256_GCM_SHA384\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  },
+  {
+    "profile": "D",
+    "offer": "TLS_CHACHA20_POLY1305_SHA256",
+    "negotiated": "TLS_CHACHA20_POLY1305_SHA256",
+    "explicit_rejection": false,
+    "returncode": 0,
+    "raw": "Connecting to 127.0.0.1\nCan't use SSL_get_servername\nCONNECTION ESTABLISHED\nProtocol version: TLSv1.3\nCiphersuite: TLS_CHACHA20_POLY1305_SHA256\nPeer certificate: CN=localhost\nHash used: SHA256\nSignature type: rsa_pss_rsae_sha256\nVerification: OK\nVerified peername: localhost\nNegotiated TLS1.3 group: X25519MLKEM768\nDONE\n"
+  }
+]

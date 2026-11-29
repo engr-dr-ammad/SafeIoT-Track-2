@@ -1,0 +1,26 @@
+{
+  "author": "<your name - must not have read engine.py>",
+  "written_at": "<ISO date>",
+  "description": "Development fixture only (used by scripts/smoke_heldout.sh; never part of an evaluation).",
+  "mosquitto_conf": {
+    "tls_version": "tlsv1.2",
+    "ciphers": "ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  "openssl_conf": null,
+  "password": null,
+  "cbom_scope": "deployment",
+  "cbom_assets": [
+    "proto:tls1.2",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+    "suite:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+    "certkey:RSA-2048"
+  ],
+  "cbom_attributes": {},
+  "labels": {
+    "proto:tls1.2": "SUPPORTED",
+    "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256": "SUPPORTED",
+    "certkey:RSA-2048": "SUPPORTED",
+    "proto:tls1.3": "UNDECLARED"
+  },
+  "attribute_labels": {}
+}

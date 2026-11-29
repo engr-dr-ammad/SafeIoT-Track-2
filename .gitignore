@@ -1,0 +1,5 @@
+.work/
+__pycache__/
+build/
+*.so
+results/heldout/

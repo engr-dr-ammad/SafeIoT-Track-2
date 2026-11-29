@@ -1,0 +1,145 @@
+{
+ "monitor_sha256": "7233ad93cdab7b0dcc4b38f61826c12b21633928455253d50278aefafdae1f72",
+ "rows": [
+  {
+   "strategy": "random",
+   "boot_rc": [
+    0,
+    0,
+    0
+   ],
+   "expected": {
+    "uses": 30,
+    "repetitions": 0,
+    "status": "no_repetition_observed"
+   },
+   "payload": {
+    "uses": 30,
+    "repetitions": 0,
+    "status": "no_repetition_observed",
+    "warnings": [],
+    "completed": {
+     "enc:AES-128-GCM@device_client": 30,
+     "dec:AES-256-GCM@libssl.so.3": 19,
+     "enc:AES-256-GCM@libssl.so.3": 42
+    }
+   },
+   "tls_records": {
+    "uses": 42,
+    "repetitions": 0,
+    "status": "no_repetition_observed",
+    "completed": {
+     "enc:AES-128-GCM@device_client": 30,
+     "dec:AES-256-GCM@libssl.so.3": 19,
+     "enc:AES-256-GCM@libssl.so.3": 42
+    }
+   },
+   "correct": true
+  },
+  {
+   "strategy": "counter_persisted",
+   "boot_rc": [
+    0,
+    0,
+    0
+   ],
+   "expected": {
+    "uses": 30,
+    "repetitions": 0,
+    "status": "no_repetition_observed"
+   },
+   "payload": {
+    "uses": 30,
+    "repetitions": 0,
+    "status": "no_repetition_observed",
+    "warnings": [],
+    "completed": {
+     "enc:AES-128-GCM@device_client": 30,
+     "dec:AES-256-GCM@libssl.so.3": 21,
+     "enc:AES-256-GCM@libssl.so.3": 42
+    }
+   },
+   "tls_records": {
+    "uses": 42,
+    "repetitions": 0,
+    "status": "no_repetition_observed",
+    "completed": {
+     "enc:AES-128-GCM@device_client": 30,
+     "dec:AES-256-GCM@libssl.so.3": 21,
+     "enc:AES-256-GCM@libssl.so.3": 42
+    }
+   },
+   "correct": true
+  },
+  {
+   "strategy": "counter_ram",
+   "boot_rc": [
+    0,
+    0,
+    0
+   ],
+   "expected": {
+    "uses": 30,
+    "repetitions": 20,
+    "status": "repetition_observed"
+   },
+   "payload": {
+    "uses": 30,
+    "repetitions": 20,
+    "status": "repetition_observed",
+    "warnings": [],
+    "completed": {
+     "enc:AES-128-GCM@device_client": 30,
+     "dec:AES-256-GCM@libssl.so.3": 20,
+     "enc:AES-256-GCM@libssl.so.3": 42
+    }
+   },
+   "tls_records": {
+    "uses": 42,
+    "repetitions": 0,
+    "status": "no_repetition_observed",
+    "completed": {
+     "enc:AES-128-GCM@device_client": 30,
+     "dec:AES-256-GCM@libssl.so.3": 20,
+     "enc:AES-256-GCM@libssl.so.3": 42
+    }
+   },
+   "correct": true
+  },
+  {
+   "strategy": "fixed",
+   "boot_rc": [
+    0,
+    0,
+    0
+   ],
+   "expected": {
+    "uses": 30,
+    "repetitions": 29,
+    "status": "repetition_observed"
+   },
+   "payload": {
+    "uses": 30,
+    "repetitions": 29,
+    "status": "repetition_observed",
+    "warnings": [],
+    "completed": {
+     "enc:AES-128-GCM@device_client": 30,
+     "dec:AES-256-GCM@libssl.so.3": 19,
+     "enc:AES-256-GCM@libssl.so.3": 42
+    }
+   },
+   "tls_records": {
+    "uses": 42,
+    "repetitions": 0,
+    "status": "no_repetition_observed",
+    "completed": {
+     "enc:AES-128-GCM@device_client": 30,
+     "dec:AES-256-GCM@libssl.so.3": 19,
+     "enc:AES-256-GCM@libssl.so.3": 42
+    }
+   },
+   "correct": true
+  }
+ ]
+}

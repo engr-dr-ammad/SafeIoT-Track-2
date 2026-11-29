@@ -1,0 +1,55 @@
+{
+ "plan": [
+  [
+   "V1_2.0.20_fresh",
+   "2.0.20",
+   "fresh",
+   null,
+   101
+  ],
+  [
+   "V2_2.0.23_fresh",
+   "2.0.23",
+   "fresh",
+   null,
+   101
+  ],
+  [
+   "V3_2.1.4_fresh",
+   "2.1.4",
+   "fresh",
+   null,
+   20000
+  ],
+  [
+   "V4_2.1.4_carried",
+   "2.1.4",
+   "carry",
+   null,
+   101
+  ],
+  [
+   "V5_2.1.4_fresh_policy",
+   "2.1.4",
+   "fresh",
+   "MinProtocol = TLSv1.3\n",
+   20000
+  ],
+  [
+   "V6_2.1.4_carried_policy",
+   "2.1.4",
+   "carry",
+   "MinProtocol = TLSv1.3\n",
+   101
+  ]
+ ],
+ "listener": {
+  "tls_version": "tlsv1.2",
+  "ciphers": "ECDHE-RSA-AES128-GCM-SHA256:ECDHE-RSA-AES256-GCM-SHA384"
+ },
+ "trees": {
+  "2.0.20": "/home/claude/src-mosquitto",
+  "2.0.23": "/home/claude/mosq-2.0.23",
+  "2.1.4": "/home/claude/mosq-2.1.4"
+ }
+}

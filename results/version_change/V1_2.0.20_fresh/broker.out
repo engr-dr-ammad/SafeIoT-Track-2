@@ -1,0 +1,715 @@
+1795990094: Warning: Mosquitto should not be run as root/administrator.
+1795990094: mosquitto version 2.0.20 starting
+1795990094: Config loaded from /home/claude/cc04/results/version_change/V1_2.0.20_fresh/mosquitto.conf.
+1795990094: Opening ipv4 listen socket on port 55875.
+1795990094: mosquitto version 2.0.20 running
+1795990094: Client connection from 127.0.0.1 failed: error:0A000126:SSL routines::unexpected eof while reading.
+1795990094: New connection from 127.0.0.1:42328 on port 55875.
+1795990094: Client <unknown> closed its connection.
+1795990094: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795990094: New connection from 127.0.0.1:42350 on port 55875.
+1795990094: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990094: Client <unknown> disconnected: Protocol error.
+1795990094: New connection from 127.0.0.1:42362 on port 55875.
+1795990094: Client <unknown> closed its connection.
+1795990094: New connection from 127.0.0.1:42364 on port 55875.
+1795990094: Client <unknown> closed its connection.
+1795990094: New connection from 127.0.0.1:42368 on port 55875.
+1795990094: Client <unknown> closed its connection.
+1795990094: New connection from 127.0.0.1:42382 on port 55875.
+1795990094: Client <unknown> closed its connection.
+1795990094: New connection from 127.0.0.1:42384 on port 55875.
+1795990094: Client <unknown> closed its connection.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: New connection from 127.0.0.1:42500 on port 55875.
+1795990094: Client <unknown> closed its connection.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: New connection from 127.0.0.1:42778 on port 55875.
+1795990094: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990094: Client <unknown> disconnected: Protocol error.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990094: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: New connection from 127.0.0.1:43418 on port 55875.
+1795990095: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990095: Client <unknown> disconnected: Protocol error.
+1795990095: New connection from 127.0.0.1:43432 on port 55875.
+1795990095: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990095: Client <unknown> disconnected: Protocol error.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: New connection from 127.0.0.1:43520 on port 55875.
+1795990095: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990095: Client <unknown> disconnected: Protocol error.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: New connection from 127.0.0.1:43534 on port 55875.
+1795990095: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795990095: Client <unknown> disconnected: Protocol error.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795990095: New connection from 127.0.0.1:43598 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43604 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43612 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43616 on port 55875.
+1795990095: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990095: Client <unknown> disconnected: Protocol error.
+1795990095: New connection from 127.0.0.1:43630 on port 55875.
+1795990095: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990095: Client <unknown> disconnected: Protocol error.
+1795990095: New connection from 127.0.0.1:43642 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43650 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43654 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43662 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43678 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43686 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43702 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43712 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43722 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43724 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43734 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43746 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43756 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43772 on port 55875.
+1795990095: Client <unknown> closed its connection.
+1795990095: New connection from 127.0.0.1:43788 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43794 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43808 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43810 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43820 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43824 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43828 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43844 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43858 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43868 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: Client connection from 127.0.0.1 failed: error:0A000178:SSL routines::no shared signature algorithms.
+1795990096: New connection from 127.0.0.1:43876 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43878 on port 55875.
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43886 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:43896 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:43900 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43904 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43906 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:43912 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:43928 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: New connection from 127.0.0.1:43940 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:43956 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:43968 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: New connection from 127.0.0.1:43986 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:43994 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44008 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44018 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990096: Client <unknown> closed its connection.
+1795990096: New connection from 127.0.0.1:44032 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44046 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44056 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44058 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44070 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44082 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44086 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44090 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44092 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44104 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44120 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44122 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44126 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44140 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44142 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44144 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44152 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: New connection from 127.0.0.1:44214 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44222 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44230 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44236 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44238 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44244 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44254 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44270 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44278 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44282 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44298 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44308 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44318 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44322 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44332 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44346 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44354 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44362 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44364 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44368 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44376 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44378 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: New connection from 127.0.0.1:44398 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44406 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44414 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44428 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44438 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44444 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44446 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44454 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44456 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44464 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44466 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795990096: New connection from 127.0.0.1:44514 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44516 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44526 on port 55875.
+1795990096: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990096: Client <unknown> disconnected: Protocol error.
+1795990096: New connection from 127.0.0.1:44532 on port 55875.
+1795990096: New client connected from 127.0.0.1:44532 as auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (p2, c1, k60, u'device01').
+1795990096: No will message specified.
+1795990096: Sending CONNACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (0, 0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m1, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m2, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m3, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m4, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m5, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m6, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m7, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m8, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m9, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m10, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m11, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m12, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m13, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m14, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m15, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m16, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m17, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m18, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m19, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m20, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m21, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m22, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m23, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m24, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m25, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m26, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m27, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m28, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m29, rc0)
+1795990096: Received PUBLISH from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 (m30, rc0)
+1795990096: Received DISCONNECT from auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8
+1795990096: Client auto-65F15147-FA9C-8AD3-ACA9-A55649EAEDE8 disconnected.
+1795990096: New connection from 127.0.0.1:44538 on port 55875.
+1795990096: New client connected from 127.0.0.1:44538 as auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (p2, c1, k60, u'device01').
+1795990096: No will message specified.
+1795990096: Sending CONNACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (0, 0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m1, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m2, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m3, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m4, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m5, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m6, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m7, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m8, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m9, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m10, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m11, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m12, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m13, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m14, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m15, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m16, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m17, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m18, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m19, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m20, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m21, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m22, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m23, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m24, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m25, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m26, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m27, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m28, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m29, rc0)
+1795990096: Received PUBLISH from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB (m30, rc0)
+1795990096: Received DISCONNECT from auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB
+1795990096: Client auto-56939FC8-912C-C3C2-F4E1-0B33E4F701BB disconnected.
+1795990096: New connection from 127.0.0.1:44546 on port 55875.
+1795990096: New client connected from 127.0.0.1:44546 as auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (p2, c1, k60, u'device01').
+1795990096: No will message specified.
+1795990096: Sending CONNACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (0, 0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m1, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m2, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m3, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m4, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m5, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m6, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m7, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m8, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m9, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m10, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m11, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m12, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m13, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m14, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m15, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m16, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m17, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m18, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m19, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m20, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m21, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m22, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m23, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m24, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m25, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m26, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m27, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m28, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m29, rc0)
+1795990096: Received PUBLISH from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 (m30, rc0)
+1795990096: Received DISCONNECT from auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96
+1795990096: Client auto-6B7519CC-7FA6-467B-A39E-4F15B01C3C96 disconnected.
+1795990096: New connection from 127.0.0.1:44550 on port 55875.
+1795990096: New client connected from 127.0.0.1:44550 as auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (p2, c1, k60, u'device01').
+1795990096: No will message specified.
+1795990096: Sending CONNACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (0, 0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m1, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m2, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m3, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m4, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m5, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m6, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m7, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m8, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m9, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m10, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m11, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m12, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m13, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m14, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m15, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m16, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m17, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m18, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m19, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m20, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m21, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m22, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m23, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m24, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m25, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m26, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m27, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m28, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m29, rc0)
+1795990096: Received PUBLISH from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990096: Sending PUBACK to auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 (m30, rc0)
+1795990096: Received DISCONNECT from auto-210546F5-FA2C-6633-F1DE-50B7218EDD58
+1795990096: Client auto-210546F5-FA2C-6633-F1DE-50B7218EDD58 disconnected.
+1795990096: New connection from 127.0.0.1:44556 on port 55875.
+1795990096: Sending CONNACK to auto-A4A91993-7A55-DE72-871C-4472FEACCB85 (0, 5)
+1795990096: Client auto-A4A91993-7A55-DE72-871C-4472FEACCB85 disconnected, not authorised.
+1795990096: mosquitto version 2.0.20 terminating

@@ -1,0 +1,67 @@
+{
+  "tls": {
+    "scope": {
+      "profile": "N1",
+      "client": "curl",
+      "config_sha256": "cc0fa78968df382451950a1c86854f5f0350784b895d26517e637e71ba7cc748",
+      "candidate_suites": [
+        "TLS_AES_128_GCM_SHA256",
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ],
+      "evidence_trust": "local trusted; not authenticated",
+      "schema_validation": "scoped parser only"
+    },
+    "runtime_supported": [],
+    "runtime_undeclared": [
+      "TLS_AES_128_GCM_SHA256"
+    ],
+    "rejected_under_test_conditions": [],
+    "unknown": [],
+    "conflict": [],
+    "outside_candidate_universe": [],
+    "coverage": {
+      "conclusive": 3,
+      "candidates": 3
+    },
+    "manual_review": [
+      "certificate trust and endpoint identity",
+      "CBOM scope and completeness",
+      "unsupported cryptoProperties and algorithm references",
+      "no global claim of absence from negative negotiation"
+    ]
+  },
+  "nonce_examples": [
+    {
+      "scope": "single process; completed explicit AES-128-GCM ex2 calls; 96-bit IV",
+      "status": "no_repetition_observed",
+      "events": 0,
+      "observed_operations": 20,
+      "coverage_warnings": [],
+      "assurance": "finite observation, not proof of safety"
+    },
+    {
+      "scope": "single process; completed explicit AES-128-GCM ex2 calls; 96-bit IV",
+      "status": "repetition_observed",
+      "events": 3,
+      "observed_operations": 20,
+      "coverage_warnings": [],
+      "assurance": "finite observation, not proof of safety"
+    },
+    {
+      "scope": "single process; completed explicit AES-128-GCM ex2 calls; 96-bit IV",
+      "status": "inconclusive",
+      "events": 0,
+      "observed_operations": 0,
+      "coverage_warnings": [
+        "CV_UNSUPPORTED_INIT",
+        "CV_UNSUPPORTED_INIT",
+        "CV_UNOBSERVED_FINAL",
+        "CV_UNSUPPORTED_INIT",
+        "CV_UNSUPPORTED_INIT",
+        "CV_UNOBSERVED_FINAL"
+      ],
+      "assurance": "finite observation, not proof of safety"
+    }
+  ]
+}

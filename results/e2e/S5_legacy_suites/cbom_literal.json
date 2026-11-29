@@ -1,0 +1,80 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "mosquitto",
+   "bom-ref": "subject"
+  },
+  "properties": [
+   {
+    "name": "cryptoclaim:scope",
+    "value": "deployment"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "proto:tls1.2",
+   "name": "TLS 1.2",
+   "cryptoProperties": {
+    "assetType": "protocol",
+    "protocolProperties": {
+     "type": "tls",
+     "version": "1.2",
+     "cipherSuites": [
+      {
+       "name": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+       "identifiers": [
+        "0xC0,0x2F"
+       ]
+      },
+      {
+       "name": "TLS_RSA_WITH_3DES_EDE_CBC_SHA"
+      },
+      {
+       "name": "TLS_RSA_WITH_AES_128_CBC_SHA",
+       "identifiers": [
+        "0x00,0x2F"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "certkey:RSA-2048",
+   "name": "server certificate key RSA-2048",
+   "cryptoProperties": {
+    "assetType": "related-crypto-material",
+    "oid": "1.2.840.113549.1.1.1",
+    "relatedCryptoMaterialProperties": {
+     "type": "public-key",
+     "size": 2048
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "certsig:sha256WithRSAEncryption",
+   "name": "sha256WithRSAEncryption",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "signature"
+    },
+    "oid": "1.2.840.113549.1.1.11"
+   },
+   "properties": [
+    {
+     "name": "cryptoclaim:role",
+     "value": "certificate-signature"
+    }
+   ]
+  }
+ ]
+}

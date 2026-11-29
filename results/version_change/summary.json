@@ -1,0 +1,356 @@
+{
+ "V1_2.0.20_fresh": {
+  "mosquitto": "2.0.20",
+  "binary_sha256": "3856ac819e8c39614025f9c88ffe78eb98f5392c3f35a40c773638e2f56d987f",
+  "password_file": "fresh",
+  "policy": null,
+  "predicted_iterations": 101,
+  "observed_iterations": [
+   101
+  ],
+  "file_iterations": {
+   "kdf:PBKDF2-HMAC-SHA512": {
+    "iterations": "101"
+   }
+  },
+  "prediction_holds": true,
+  "logins_ok": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "monitor_status": "inconclusive",
+  "vs_manufacturer_cbom": {
+   "counts": {
+    "SUPPORTED": 30,
+    "NOT_CLAIMED": 5
+   },
+   "discrepancies": [],
+   "attributes": {
+    "kdf:PBKDF2-HMAC-SHA512|iterations": {
+     "status": "verified",
+     "declared": "101",
+     "observed": "101",
+     "source": "behaviour"
+    }
+   }
+  },
+  "policy_findings": [
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "SP800-132",
+    "rule": "password verification uses 101 PBKDF2 iterations; SP 800-132 recommends at least 1,000 (storage applications)"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-PSCS",
+    "rule": "101 < 220,000 iterations for PBKDF2-HMAC-SHA512 password storage"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-ASVS-5.0.0",
+    "rule": "101 < 210,000 iterations (ASVS 5.0.0 V11.4.2, Appendix C)"
+   }
+  ]
+ },
+ "V2_2.0.23_fresh": {
+  "mosquitto": "2.0.23",
+  "binary_sha256": "16245b8069b2073c6e83fb7cc6fd79b3625d6712524d7e5e2a94d4fc73074507",
+  "password_file": "fresh",
+  "policy": null,
+  "predicted_iterations": 101,
+  "observed_iterations": [
+   101
+  ],
+  "file_iterations": {
+   "kdf:PBKDF2-HMAC-SHA512": {
+    "iterations": "101"
+   }
+  },
+  "prediction_holds": true,
+  "logins_ok": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "monitor_status": "inconclusive",
+  "vs_manufacturer_cbom": {
+   "counts": {
+    "SUPPORTED": 30,
+    "NOT_CLAIMED": 5
+   },
+   "discrepancies": [],
+   "attributes": {
+    "kdf:PBKDF2-HMAC-SHA512|iterations": {
+     "status": "verified",
+     "declared": "101",
+     "observed": "101",
+     "source": "behaviour"
+    }
+   }
+  },
+  "policy_findings": [
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "SP800-132",
+    "rule": "password verification uses 101 PBKDF2 iterations; SP 800-132 recommends at least 1,000 (storage applications)"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-PSCS",
+    "rule": "101 < 220,000 iterations for PBKDF2-HMAC-SHA512 password storage"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-ASVS-5.0.0",
+    "rule": "101 < 210,000 iterations (ASVS 5.0.0 V11.4.2, Appendix C)"
+   }
+  ]
+ },
+ "V3_2.1.4_fresh": {
+  "mosquitto": "2.1.4",
+  "binary_sha256": "6e779149fdac42edc9958cd85246a47a045f14d346a4558e61925b60d2e8d7c6",
+  "password_file": "fresh",
+  "policy": null,
+  "predicted_iterations": 20000,
+  "observed_iterations": [
+   20000
+  ],
+  "file_iterations": {
+   "kdf:PBKDF2-HMAC-SHA512": {
+    "iterations": "20000"
+   }
+  },
+  "prediction_holds": true,
+  "logins_ok": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "monitor_status": "inconclusive",
+  "vs_manufacturer_cbom": {
+   "counts": {
+    "SUPPORTED": 30,
+    "NOT_CLAIMED": 4
+   },
+   "discrepancies": [],
+   "attributes": {
+    "kdf:PBKDF2-HMAC-SHA512|iterations": {
+     "status": "mismatch",
+     "declared": "101",
+     "observed": "20000",
+     "source": "behaviour"
+    }
+   }
+  },
+  "policy_findings": [
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-PSCS",
+    "rule": "20000 < 220,000 iterations for PBKDF2-HMAC-SHA512 password storage"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-ASVS-5.0.0",
+    "rule": "20000 < 210,000 iterations (ASVS 5.0.0 V11.4.2, Appendix C)"
+   }
+  ]
+ },
+ "V4_2.1.4_carried": {
+  "mosquitto": "2.1.4",
+  "binary_sha256": "6e779149fdac42edc9958cd85246a47a045f14d346a4558e61925b60d2e8d7c6",
+  "password_file": "carry",
+  "policy": null,
+  "predicted_iterations": 101,
+  "observed_iterations": [
+   101
+  ],
+  "file_iterations": {
+   "kdf:PBKDF2-HMAC-SHA512": {
+    "iterations": "101"
+   }
+  },
+  "prediction_holds": true,
+  "logins_ok": [
+   0,
+   0,
+   0,
+   0,
+   5
+  ],
+  "monitor_status": "inconclusive",
+  "vs_manufacturer_cbom": {
+   "counts": {
+    "SUPPORTED": 30,
+    "NOT_CLAIMED": 4
+   },
+   "discrepancies": [],
+   "attributes": {
+    "kdf:PBKDF2-HMAC-SHA512|iterations": {
+     "status": "verified",
+     "declared": "101",
+     "observed": "101",
+     "source": "behaviour"
+    }
+   }
+  },
+  "policy_findings": [
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "SP800-132",
+    "rule": "password verification uses 101 PBKDF2 iterations; SP 800-132 recommends at least 1,000 (storage applications)"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-PSCS",
+    "rule": "101 < 220,000 iterations for PBKDF2-HMAC-SHA512 password storage"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-ASVS-5.0.0",
+    "rule": "101 < 210,000 iterations (ASVS 5.0.0 V11.4.2, Appendix C)"
+   }
+  ]
+ },
+ "V5_2.1.4_fresh_policy": {
+  "mosquitto": "2.1.4",
+  "binary_sha256": "6e779149fdac42edc9958cd85246a47a045f14d346a4558e61925b60d2e8d7c6",
+  "password_file": "fresh",
+  "policy": "MinProtocol = TLSv1.3\n",
+  "predicted_iterations": 20000,
+  "observed_iterations": [
+   20000
+  ],
+  "file_iterations": {
+   "kdf:PBKDF2-HMAC-SHA512": {
+    "iterations": "20000"
+   }
+  },
+  "prediction_holds": true,
+  "logins_ok": [
+   0,
+   0,
+   0,
+   5
+  ],
+  "monitor_status": "no_repetition_observed",
+  "vs_manufacturer_cbom": {
+   "counts": {
+    "SUPPORTED": 24,
+    "NOT_CLAIMED": 4,
+    "CONTRADICTED": 1,
+    "UNVERIFIED": 5
+   },
+   "discrepancies": [
+    [
+     "proto:tls1.2",
+     "CONTRADICTED"
+    ]
+   ],
+   "attributes": {
+    "kdf:PBKDF2-HMAC-SHA512|iterations": {
+     "status": "mismatch",
+     "declared": "101",
+     "observed": "20000",
+     "source": "behaviour"
+    }
+   }
+  },
+  "policy_findings": [
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-PSCS",
+    "rule": "20000 < 220,000 iterations for PBKDF2-HMAC-SHA512 password storage"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-ASVS-5.0.0",
+    "rule": "20000 < 210,000 iterations (ASVS 5.0.0 V11.4.2, Appendix C)"
+   }
+  ]
+ },
+ "V6_2.1.4_carried_policy": {
+  "mosquitto": "2.1.4",
+  "binary_sha256": "6e779149fdac42edc9958cd85246a47a045f14d346a4558e61925b60d2e8d7c6",
+  "password_file": "carry",
+  "policy": "MinProtocol = TLSv1.3\n",
+  "predicted_iterations": 101,
+  "observed_iterations": [
+   101
+  ],
+  "file_iterations": {
+   "kdf:PBKDF2-HMAC-SHA512": {
+    "iterations": "101"
+   }
+  },
+  "prediction_holds": true,
+  "logins_ok": [
+   0,
+   0,
+   0,
+   5
+  ],
+  "monitor_status": "no_repetition_observed",
+  "vs_manufacturer_cbom": {
+   "counts": {
+    "SUPPORTED": 24,
+    "NOT_CLAIMED": 4,
+    "CONTRADICTED": 1,
+    "UNVERIFIED": 5
+   },
+   "discrepancies": [
+    [
+     "proto:tls1.2",
+     "CONTRADICTED"
+    ]
+   ],
+   "attributes": {
+    "kdf:PBKDF2-HMAC-SHA512|iterations": {
+     "status": "verified",
+     "declared": "101",
+     "observed": "101",
+     "source": "behaviour"
+    }
+   }
+  },
+  "policy_findings": [
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "SP800-132",
+    "rule": "password verification uses 101 PBKDF2 iterations; SP 800-132 recommends at least 1,000 (storage applications)"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-PSCS",
+    "rule": "101 < 220,000 iterations for PBKDF2-HMAC-SHA512 password storage"
+   },
+   {
+    "severity": "below-recommendation",
+    "asset": "kdf:PBKDF2-HMAC-SHA512",
+    "source": "OWASP-ASVS-5.0.0",
+    "rule": "101 < 210,000 iterations (ASVS 5.0.0 V11.4.2, Appendix C)"
+   }
+  ]
+ }
+}

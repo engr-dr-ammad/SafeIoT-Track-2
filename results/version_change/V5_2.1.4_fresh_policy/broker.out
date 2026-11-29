@@ -1,0 +1,284 @@
+1795990103: Info: running mosquitto as user: root.
+1795990103: Warning: Mosquitto should not be run as root/administrator.
+1795990103: mosquitto version 2.1.4 starting
+1795990103: Config loaded from /home/claude/cc04/results/version_change/V5_2.1.4_fresh_policy/mosquitto.conf.
+1795990103: Bridge support available.
+1795990103: Persistence support available.
+1795990103: TLS support available.
+1795990103: TLS-PSK support available.
+1795990103: Websockets support NOT available.
+1795990103: Plugin builtin-security has registered to receive 'basic-auth' events.
+1795990103: Opening ipv4 listen socket on port 41319.
+1795990103: mosquitto version 2.1.4 running
+1795990103: New connection from 127.0.0.1:33248 on port 41319.
+1795990103: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990103: Client 127.0.0.1 [127.0.0.1:33248] disconnected: Protocol error.
+1795990103: New connection from 127.0.0.1:33264 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33264] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33278 on port 41319.
+1795990103: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990103: Client 127.0.0.1 [127.0.0.1:33278] disconnected: Protocol error.
+1795990103: New connection from 127.0.0.1:33282 on port 41319.
+1795990103: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990103: Client 127.0.0.1 [127.0.0.1:33282] disconnected: Protocol error.
+1795990103: New connection from 127.0.0.1:33286 on port 41319.
+1795990103: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990103: Client 127.0.0.1 [127.0.0.1:33286] disconnected: Protocol error.
+1795990103: New connection from 127.0.0.1:33294 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33294] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33308 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33308] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33314 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33314] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33330 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33330] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33344 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33344] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33350 on port 41319.
+1795990103: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990103: Client 127.0.0.1 [127.0.0.1:33350] disconnected: Protocol error.
+1795990103: New connection from 127.0.0.1:33352 on port 41319.
+1795990103: OpenSSL Error while trying to get the error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795990103: Client 127.0.0.1 [127.0.0.1:33352] disconnected: Protocol error.
+1795990103: New connection from 127.0.0.1:33354 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33354] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33364 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33364] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33372 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33372] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33382 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33382] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33392 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33392] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33398 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33398] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33412 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33412] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33418 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33418] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33422 on port 41319.
+1795990103: Client 127.0.0.1 [127.0.0.1:33422] disconnected: connection closed by client.
+1795990103: New connection from 127.0.0.1:33428 on port 41319.
+1795990104: Client 127.0.0.1 [127.0.0.1:33428] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33444 on port 41319.
+1795990104: Client 127.0.0.1 [127.0.0.1:33444] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33454 on port 41319.
+1795990104: Client 127.0.0.1 [127.0.0.1:33454] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33464 on port 41319.
+1795990104: Client 127.0.0.1 [127.0.0.1:33464] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33468 on port 41319.
+1795990104: Client 127.0.0.1 [127.0.0.1:33468] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33476 on port 41319.
+1795990104: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990104: Client 127.0.0.1 [127.0.0.1:33476] disconnected: Protocol error.
+1795990104: New connection from 127.0.0.1:33490 on port 41319.
+1795990104: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990104: Client 127.0.0.1 [127.0.0.1:33490] disconnected: Protocol error.
+1795990104: New connection from 127.0.0.1:33496 on port 41319.
+1795990104: OpenSSL Error while trying to get the error[0]: error:0A000102:SSL routines::unsupported protocol
+1795990104: Client 127.0.0.1 [127.0.0.1:33496] disconnected: Protocol error.
+1795990104: New connection from 127.0.0.1:33512 on port 41319.
+1795990104: OpenSSL Error while trying to get the error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795990104: Client 127.0.0.1 [127.0.0.1:33512] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33520 on port 41319.
+1795990104: New client connected from 127.0.0.1:33520 as auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (p4, c1, k60, u'device01').
+1795990104: No will message specified.
+1795990104: Client auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1795990104: Sending CONNACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (0, 0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m1, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m2, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m3, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m4, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m5, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m6, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m7, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m8, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m9, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m10, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m11, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m12, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m13, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m14, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m15, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m16, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m17, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m18, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m19, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m20, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m21, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m22, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m23, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m24, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m25, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m26, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m27, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m28, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m29, rc0)
+1795990104: Received PUBLISH from auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 (m30, rc0)
+1795990104: Client auto-288EA9DE-2CFC-4697-B4F8-C6A37A882017 [127.0.0.1:33520] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33522 on port 41319.
+1795990104: New client connected from 127.0.0.1:33522 as auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (p4, c1, k60, u'device01').
+1795990104: No will message specified.
+1795990104: Client auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1795990104: Sending CONNACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (0, 0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m1, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m2, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m3, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m4, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m5, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m6, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m7, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m8, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m9, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m10, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m11, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m12, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m13, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m14, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m15, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m16, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m17, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m18, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m19, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m20, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m21, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m22, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m23, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m24, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m25, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m26, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m27, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m28, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m29, rc0)
+1795990104: Received PUBLISH from auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A (m30, rc0)
+1795990104: Client auto-49D2C649-4B03-0B26-DAFF-C9EA35F3EA5A [127.0.0.1:33522] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33528 on port 41319.
+1795990104: New client connected from 127.0.0.1:33528 as auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (p4, c1, k60, u'device01').
+1795990104: No will message specified.
+1795990104: Client auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 negotiated TLSv1.3 cipher TLS_AES_256_GCM_SHA384
+1795990104: Sending CONNACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (0, 0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m1, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m2, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m3, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m4, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m5, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m6, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m7, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m8, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m9, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m10, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m11, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m12, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m13, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m14, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m15, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m16, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m17, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m18, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m19, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m20, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m21, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m22, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m23, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m24, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m25, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m26, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m27, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m28, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m29, rc0)
+1795990104: Received PUBLISH from auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795990104: Sending PUBACK to auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 (m30, rc0)
+1795990104: Client auto-BE59D7DA-1313-2C7A-4479-C54107A1F006 [127.0.0.1:33528] disconnected: connection closed by client.
+1795990104: New connection from 127.0.0.1:33542 on port 41319.
+1795990104: Sending CONNACK to auto-D2154634-4358-BC75-CE84-BD0C9B7CE4EB (0, 5)
+1795990104: Client auto-D2154634-4358-BC75-CE84-BD0C9B7CE4EB [127.0.0.1:33542] disconnected: not authorised.
+1795990104: mosquitto version 2.1.4 terminating

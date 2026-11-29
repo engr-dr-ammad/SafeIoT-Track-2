@@ -1,0 +1,776 @@
+1795873571: Warning: Mosquitto should not be run as root/administrator.
+1795873571: mosquitto version 2.0.20 starting
+1795873571: Config loaded from /home/claude/cc04/results/e2e/S2_defaults/mosquitto.conf.
+1795873571: Opening ipv4 listen socket on port 42295.
+1795873571: mosquitto version 2.0.20 running
+1795873571: Client connection from 127.0.0.1 failed: error:0A000126:SSL routines::unexpected eof while reading.
+1795873572: New connection from 127.0.0.1:53914 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795873572: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795873572: New connection from 127.0.0.1:53938 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:53942 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:53952 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:53964 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:53978 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54004 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54008 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54020 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54116 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54130 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54134 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54148 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54184 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54190 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54240 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54242 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54256 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54306 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54312 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54350 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54366 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54370 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54408 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: New connection from 127.0.0.1:54420 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: New connection from 127.0.0.1:54428 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: New connection from 127.0.0.1:54430 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:54448 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:54476 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: New connection from 127.0.0.1:54486 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: New connection from 127.0.0.1:54496 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:54508 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:54664 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54690 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: New connection from 127.0.0.1:54694 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:54720 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: New connection from 127.0.0.1:54734 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:54838 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: New connection from 127.0.0.1:54842 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:54872 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:54902 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: New connection from 127.0.0.1:54918 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: New connection from 127.0.0.1:54934 on port 42295.
+1795873572: OpenSSL Error[0]: error:0A0000F4:SSL routines::unexpected message
+1795873572: Client <unknown> disconnected: Protocol error.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: New connection from 127.0.0.1:55028 on port 42295.
+1795873572: Client <unknown> closed its connection.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873572: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873573: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873573: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873573: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873573: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873573: Client connection from 127.0.0.1 failed: error:0A0000C1:SSL routines::no shared cipher.
+1795873573: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873573: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873573: Client connection from 127.0.0.1 failed: error:0A0000F4:SSL routines::unexpected message.
+1795873573: New connection from 127.0.0.1:55244 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55256 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55260 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55268 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55270 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55282 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55296 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55304 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55312 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55328 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55344 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55360 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55370 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55386 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55396 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55402 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55414 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55424 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55430 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55434 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55450 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55462 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55466 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55476 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55488 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55496 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55504 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55506 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55518 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: Client connection from 127.0.0.1 failed: error:0A000178:SSL routines::no shared signature algorithms.
+1795873573: New connection from 127.0.0.1:55536 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55552 on port 42295.
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55554 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55570 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55582 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55586 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55596 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55600 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55612 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55622 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55638 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55654 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55670 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55682 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55692 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55698 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55712 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55714 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55722 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55738 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55754 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55756 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55760 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55774 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55788 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55792 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55808 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55822 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55832 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55836 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55840 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55856 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55870 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55882 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55888 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55890 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55902 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55916 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55924 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55938 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55940 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55942 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55956 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55960 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:55968 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55978 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:55992 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56006 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56014 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56016 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56018 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:56022 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:56038 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56052 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56062 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56066 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56076 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56086 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56100 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:56102 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56110 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56126 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56132 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:56140 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56144 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56152 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56162 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:56174 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56184 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:56190 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56198 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:56212 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56224 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873573: Client <unknown> closed its connection.
+1795873573: New connection from 127.0.0.1:56230 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56234 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56246 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56252 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56268 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56274 on port 42295.
+1795873573: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873573: Client <unknown> disconnected: Protocol error.
+1795873573: New connection from 127.0.0.1:56282 on port 42295.
+1795873573: New client connected from 127.0.0.1:56282 as auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (p2, c1, k60).
+1795873573: No will message specified.
+1795873573: Sending CONNACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (0, 0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m1, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m2, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m3, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m4, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m5, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m6, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m7, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m8, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m9, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m10, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m11, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m12, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m13, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m14, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m15, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m16, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m17, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m18, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m19, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m20, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m21, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m22, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m23, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m24, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m25, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m26, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m27, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m28, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m29, rc0)
+1795873573: Received PUBLISH from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 (m30, rc0)
+1795873573: Received DISCONNECT from auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033
+1795873573: Client auto-B7DEFC23-26F7-B034-D7C5-D86EF3484033 disconnected.
+1795873573: New connection from 127.0.0.1:56290 on port 42295.
+1795873573: New client connected from 127.0.0.1:56290 as auto-F9740195-35A5-0BEF-9E62-CE613A21018A (p2, c1, k60).
+1795873573: No will message specified.
+1795873573: Sending CONNACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (0, 0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m1, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m2, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m3, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m4, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m5, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m6, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m7, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m8, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m9, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m10, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m11, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m12, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m13, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m14, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m15, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m16, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m17, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m18, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m19, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m20, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m21, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m22, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m23, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m24, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m25, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m26, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m27, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m28, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m29, rc0)
+1795873573: Received PUBLISH from auto-F9740195-35A5-0BEF-9E62-CE613A21018A (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873573: Sending PUBACK to auto-F9740195-35A5-0BEF-9E62-CE613A21018A (m30, rc0)
+1795873573: Received DISCONNECT from auto-F9740195-35A5-0BEF-9E62-CE613A21018A
+1795873573: Client auto-F9740195-35A5-0BEF-9E62-CE613A21018A disconnected.
+1795873573: New connection from 127.0.0.1:56296 on port 42295.
+1795873573: New client connected from 127.0.0.1:56296 as auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (p2, c1, k60).
+1795873573: No will message specified.
+1795873573: Sending CONNACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (0, 0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m1, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m2, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m3, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m4, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m5, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m6, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m7, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m8, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m9, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m10, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m11, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m12, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m13, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m14, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m15, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m16, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m17, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m18, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m19, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m20, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m21, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m22, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m23, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m24, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m25, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m26, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m27, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m28, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m29, rc0)
+1795873574: Received PUBLISH from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 (m30, rc0)
+1795873574: Received DISCONNECT from auto-43BAA55B-0F47-3BF3-F04C-CE7265028382
+1795873574: Client auto-43BAA55B-0F47-3BF3-F04C-CE7265028382 disconnected.
+1795873574: New connection from 127.0.0.1:56304 on port 42295.
+1795873574: New client connected from 127.0.0.1:56304 as auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (p2, c1, k60).
+1795873574: No will message specified.
+1795873574: Sending CONNACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (0, 0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m1, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m2, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m3, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m4, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m5, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m6, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m7, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m8, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m9, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m10, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m11, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m12, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m13, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m14, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m15, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m16, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m17, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m18, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m19, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m20, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m21, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m22, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m23, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m24, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m25, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m26, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m27, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m28, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m29, rc0)
+1795873574: Received PUBLISH from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873574: Sending PUBACK to auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 (m30, rc0)
+1795873574: Received DISCONNECT from auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308
+1795873574: Client auto-BF0739ED-DDEE-2C68-E942-8E785C4E4308 disconnected.
+1795873574: mosquitto version 2.0.20 terminating

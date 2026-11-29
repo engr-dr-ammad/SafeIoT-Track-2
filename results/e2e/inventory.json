@@ -1,0 +1,788 @@
+{
+ "binary": "/home/claude/src-mosquitto/src/mosquitto",
+ "needed": [
+  "libm.so.6",
+  "libssl.so.3",
+  "libcrypto.so.3",
+  "libc.so.6"
+ ],
+ "present": [
+  "alg:SHA-1",
+  "alg:SHA-512",
+  "api:digest",
+  "api:tls",
+  "kdf:PBKDF2-HMAC",
+  "kdf:PBKDF2-HMAC-SHA512",
+  "rng:OpenSSL-DRBG"
+ ],
+ "capabilities": [
+  "group:ffdhe2048",
+  "group:ffdhe3072",
+  "group:ffdhe4096",
+  "group:ffdhe6144",
+  "group:ffdhe8192",
+  "group:secp256r1",
+  "group:secp384r1",
+  "group:secp521r1",
+  "group:x25519",
+  "group:x448",
+  "proto:tls1",
+  "proto:tls1.1",
+  "proto:tls1.2",
+  "proto:tls1.3",
+  "sigalg:ecdsa_secp256r1_sha256",
+  "sigalg:ecdsa_secp384r1_sha384",
+  "sigalg:ecdsa_sha1",
+  "sigalg:ed25519",
+  "sigalg:rsa_pkcs1_sha1",
+  "sigalg:rsa_pkcs1_sha256",
+  "sigalg:rsa_pkcs1_sha384",
+  "sigalg:rsa_pkcs1_sha512",
+  "sigalg:rsa_pss_rsae_sha256",
+  "sigalg:rsa_pss_rsae_sha384",
+  "sigalg:rsa_pss_rsae_sha512",
+  "suite:TLS_AES_128_CCM_8_SHA256",
+  "suite:TLS_AES_128_CCM_SHA256",
+  "suite:TLS_AES_128_GCM_SHA256",
+  "suite:TLS_AES_256_GCM_SHA384",
+  "suite:TLS_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA",
+  "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_DHE_DSS_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA",
+  "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA256",
+  "suite:TLS_DHE_DSS_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_DHE_DSS_WITH_ARIA_128_GCM_SHA256",
+  "suite:TLS_DHE_DSS_WITH_ARIA_256_GCM_SHA384",
+  "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA",
+  "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA",
+  "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA256",
+  "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA",
+  "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_DHE_PSK_WITH_AES_128_CCM",
+  "suite:TLS_DHE_PSK_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA",
+  "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA384",
+  "suite:TLS_DHE_PSK_WITH_AES_256_CCM",
+  "suite:TLS_DHE_PSK_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_DHE_PSK_WITH_ARIA_128_GCM_SHA256",
+  "suite:TLS_DHE_PSK_WITH_ARIA_256_GCM_SHA384",
+  "suite:TLS_DHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_DHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+  "suite:TLS_DHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_DHE_PSK_WITH_NULL_SHA",
+  "suite:TLS_DHE_PSK_WITH_NULL_SHA256",
+  "suite:TLS_DHE_PSK_WITH_NULL_SHA384",
+  "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA",
+  "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_DHE_RSA_WITH_AES_128_CCM",
+  "suite:TLS_DHE_RSA_WITH_AES_128_CCM_8",
+  "suite:TLS_DHE_RSA_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA",
+  "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA256",
+  "suite:TLS_DHE_RSA_WITH_AES_256_CCM",
+  "suite:TLS_DHE_RSA_WITH_AES_256_CCM_8",
+  "suite:TLS_DHE_RSA_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_DHE_RSA_WITH_ARIA_128_GCM_SHA256",
+  "suite:TLS_DHE_RSA_WITH_ARIA_256_GCM_SHA384",
+  "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA",
+  "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA",
+  "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+  "suite:TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA",
+  "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_DH_anon_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA",
+  "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA256",
+  "suite:TLS_DH_anon_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA",
+  "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA",
+  "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA256",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM_8",
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256",
+  "suite:TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384",
+  "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384",
+  "suite:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_ECDHE_ECDSA_WITH_NULL_SHA",
+  "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA",
+  "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA",
+  "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA384",
+  "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+  "suite:TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_ECDHE_PSK_WITH_NULL_SHA",
+  "suite:TLS_ECDHE_PSK_WITH_NULL_SHA256",
+  "suite:TLS_ECDHE_PSK_WITH_NULL_SHA384",
+  "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+  "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+  "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384",
+  "suite:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256",
+  "suite:TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384",
+  "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384",
+  "suite:TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_ECDHE_RSA_WITH_NULL_SHA",
+  "suite:TLS_ECDH_anon_WITH_AES_128_CBC_SHA",
+  "suite:TLS_ECDH_anon_WITH_AES_256_CBC_SHA",
+  "suite:TLS_ECDH_anon_WITH_NULL_SHA",
+  "suite:TLS_PSK_DHE_WITH_AES_128_CCM_8",
+  "suite:TLS_PSK_DHE_WITH_AES_256_CCM_8",
+  "suite:TLS_PSK_WITH_AES_128_CBC_SHA",
+  "suite:TLS_PSK_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_PSK_WITH_AES_128_CCM",
+  "suite:TLS_PSK_WITH_AES_128_CCM_8",
+  "suite:TLS_PSK_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_PSK_WITH_AES_256_CBC_SHA",
+  "suite:TLS_PSK_WITH_AES_256_CBC_SHA384",
+  "suite:TLS_PSK_WITH_AES_256_CCM",
+  "suite:TLS_PSK_WITH_AES_256_CCM_8",
+  "suite:TLS_PSK_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_PSK_WITH_ARIA_128_GCM_SHA256",
+  "suite:TLS_PSK_WITH_ARIA_256_GCM_SHA384",
+  "suite:TLS_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+  "suite:TLS_PSK_WITH_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_PSK_WITH_NULL_SHA",
+  "suite:TLS_PSK_WITH_NULL_SHA256",
+  "suite:TLS_PSK_WITH_NULL_SHA384",
+  "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA",
+  "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_RSA_PSK_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA",
+  "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA384",
+  "suite:TLS_RSA_PSK_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_RSA_PSK_WITH_ARIA_128_GCM_SHA256",
+  "suite:TLS_RSA_PSK_WITH_ARIA_256_GCM_SHA384",
+  "suite:TLS_RSA_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_RSA_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+  "suite:TLS_RSA_PSK_WITH_CHACHA20_POLY1305_SHA256",
+  "suite:TLS_RSA_PSK_WITH_NULL_SHA",
+  "suite:TLS_RSA_PSK_WITH_NULL_SHA256",
+  "suite:TLS_RSA_PSK_WITH_NULL_SHA384",
+  "suite:TLS_RSA_WITH_AES_128_CBC_SHA",
+  "suite:TLS_RSA_WITH_AES_128_CBC_SHA256",
+  "suite:TLS_RSA_WITH_AES_128_CCM",
+  "suite:TLS_RSA_WITH_AES_128_CCM_8",
+  "suite:TLS_RSA_WITH_AES_128_GCM_SHA256",
+  "suite:TLS_RSA_WITH_AES_256_CBC_SHA",
+  "suite:TLS_RSA_WITH_AES_256_CBC_SHA256",
+  "suite:TLS_RSA_WITH_AES_256_CCM",
+  "suite:TLS_RSA_WITH_AES_256_CCM_8",
+  "suite:TLS_RSA_WITH_AES_256_GCM_SHA384",
+  "suite:TLS_RSA_WITH_ARIA_128_GCM_SHA256",
+  "suite:TLS_RSA_WITH_ARIA_256_GCM_SHA384",
+  "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA",
+  "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+  "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA",
+  "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+  "suite:TLS_RSA_WITH_NULL_MD5",
+  "suite:TLS_RSA_WITH_NULL_SHA",
+  "suite:TLS_RSA_WITH_NULL_SHA256",
+  "suite:TLS_SRP_SHA_DSS_WITH_AES_128_CBC_SHA",
+  "suite:TLS_SRP_SHA_DSS_WITH_AES_256_CBC_SHA",
+  "suite:TLS_SRP_SHA_RSA_WITH_AES_128_CBC_SHA",
+  "suite:TLS_SRP_SHA_RSA_WITH_AES_256_CBC_SHA",
+  "suite:TLS_SRP_SHA_WITH_AES_128_CBC_SHA",
+  "suite:TLS_SRP_SHA_WITH_AES_256_CBC_SHA"
+ ],
+ "reasons": {
+  "api:tls": [
+   "imports SSL_CTX_new"
+  ],
+  "api:digest": [
+   "imports EVP_DigestInit_ex"
+  ],
+  "kdf:PBKDF2-HMAC": [
+   "imports PKCS5_PBKDF2_HMAC"
+  ],
+  "rng:OpenSSL-DRBG": [
+   "imports RAND_bytes"
+  ],
+  "alg:SHA-512": [
+   "digest name string \"sha512\" with EVP digest API"
+  ],
+  "alg:SHA-1": [
+   "digest name string \"sha1\" with EVP digest API"
+  ],
+  "kdf:PBKDF2-HMAC-SHA512": [
+   "PBKDF2 import + sha512 digest name (pairing inferred, not proven)"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_SRP_SHA_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:rsa_pss_rsae_sha384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_NULL_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_CHACHA20_POLY1305_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_DHE_WITH_AES_128_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:rsa_pkcs1_sha256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:ed25519": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_ARIA_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_NULL_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_NULL_MD5": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_128_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "proto:tls1": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_256_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDH_anon_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_CAMELLIA_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_SRP_SHA_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:rsa_pss_rsae_sha512": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_NULL_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_NULL_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_CHACHA20_POLY1305_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_256_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_NULL_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:ecdsa_secp256r1_sha256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_128_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:rsa_pss_rsae_sha256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_ARIA_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_NULL_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_ARIA_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDH_anon_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_128_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "proto:tls1.3": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:ecdsa_sha1": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_CAMELLIA_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:ffdhe4096": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_128_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_256_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_256_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:rsa_pkcs1_sha512": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_AES_256_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_256_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_NULL_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:secp521r1": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_SRP_SHA_DSS_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "proto:tls1.1": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_ARIA_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_CAMELLIA_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_ARIA_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_ARIA_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:ffdhe8192": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_NULL_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_AES_128_CCM_8_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_NULL_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_128_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_AES_128_CCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_AES_128_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_256_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_DHE_WITH_AES_256_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_CAMELLIA_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:rsa_pkcs1_sha384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_SRP_SHA_RSA_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_256_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_NULL_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_CHACHA20_POLY1305_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_SRP_SHA_DSS_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_ARIA_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_ARIA_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:secp384r1": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDH_anon_WITH_NULL_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_AES_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:ffdhe6144": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:rsa_pkcs1_sha1": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_128_CCM": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_NULL_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_ARIA_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_AES_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_ARIA_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "proto:tls1.2": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_AES_256_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_CHACHA20_POLY1305_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:ffdhe2048": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:secp256r1": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_SRP_SHA_RSA_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_RSA_WITH_NULL_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_WITH_AES_128_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_ARIA_256_GCM_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_NULL_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_RSA_WITH_AES_256_CBC_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_NULL_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_CAMELLIA_256_CBC_SHA384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_DSS_WITH_AES_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DH_anon_WITH_AES_128_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:x25519": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_RSA_PSK_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_ARIA_128_GCM_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_AES_256_CBC_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_PSK_WITH_NULL_SHA256": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_ECDHE_ECDSA_WITH_AES_256_CCM_8": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:x448": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "sigalg:ecdsa_secp384r1_sha384": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "group:ffdhe3072": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ],
+  "suite:TLS_DHE_PSK_WITH_NULL_SHA": [
+   "capability of linked libssl (OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024))"
+  ]
+ },
+ "coverage": {
+  "certificate": false,
+  "kdf_iterations": false,
+  "role_of_digest": false
+ }
+}

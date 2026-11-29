@@ -1,0 +1,8 @@
+openssl_conf = openssl_init
+[openssl_init]
+ssl_conf = ssl_sect
+[ssl_sect]
+system_default = sys_sect
+[sys_sect]
+MinProtocol = TLSv1.3
+Groups = x25519:secp256r1

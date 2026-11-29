@@ -1,0 +1,10 @@
+[
+ {"id":"unique_nonce","ops":[[1,1,1],[1,2,2],[1,3,3]],"expected_repeat":0},
+ {"id":"same_key_nonce","ops":[[1,1,1],[1,1,2]],"expected_repeat":1},
+ {"id":"same_nonce_different_keys","ops":[[1,1,1],[2,1,2],[3,1,3]],"expected_repeat":0},
+ {"id":"nonadjacent_repeat","ops":[[1,1,1],[1,2,2],[1,1,3]],"expected_repeat":1},
+ {"id":"repeat_identical_message","ops":[[1,1,1],[1,1,1]],"expected_repeat":1},
+ {"id":"two_repeat_events","ops":[[1,1,1],[1,1,2],[1,1,3]],"expected_repeat":2},
+ {"id":"mixed_keys_and_nonce","ops":[[1,1,1],[2,1,2],[1,2,3],[2,2,4]],"expected_repeat":0},
+ {"id":"key_returns","ops":[[1,1,1],[2,1,2],[1,1,3]],"expected_repeat":1}
+]

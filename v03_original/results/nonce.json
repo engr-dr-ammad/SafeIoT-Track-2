@@ -1,0 +1,90 @@
+[
+  {
+    "id": "unique_nonce",
+    "expected_repeat": 0,
+    "observed_repeat": 0,
+    "expected_ops": 3,
+    "observed_ops": 3,
+    "same_stdout": true,
+    "coverage_errors": [],
+    "raw_monitor_log": "CV_GCM_COMPLETE 362c4be996775ecf57bfd8e3c6faa3c0eb70eb0359620fdb7ad00f92d57274f4\nCV_GCM_COMPLETE 03604ffa9aef0913fc3ee5a214ea97d29c81dcb837312a68d88159b7e959c198\nCV_GCM_COMPLETE 3800070a153273b3ae19252b941b307a06d9984425e6d3bcf5d0c675936240bc\n",
+    "binary_sha256": "f8a30106cfd4cef6392475f656d39621a83de4b0c6130eeeded279a8d48f366f"
+  },
+  {
+    "id": "same_key_nonce",
+    "expected_repeat": 1,
+    "observed_repeat": 1,
+    "expected_ops": 2,
+    "observed_ops": 2,
+    "same_stdout": true,
+    "coverage_errors": [],
+    "raw_monitor_log": "CV_GCM_COMPLETE 336f209eed10c1c4c2734d7145ed91ac467fc9130330baaba84ada659cb606bc\nCV_GCM_COMPLETE 336f209eed10c1c4c2734d7145ed91ac467fc9130330baaba84ada659cb606bc\n",
+    "binary_sha256": "f8a30106cfd4cef6392475f656d39621a83de4b0c6130eeeded279a8d48f366f"
+  },
+  {
+    "id": "same_nonce_different_keys",
+    "expected_repeat": 0,
+    "observed_repeat": 0,
+    "expected_ops": 3,
+    "observed_ops": 3,
+    "same_stdout": true,
+    "coverage_errors": [],
+    "raw_monitor_log": "CV_GCM_COMPLETE 3a9e31d537e52f5117d97db7be81f06873f3acff80f52395473a34bf4a30bb96\nCV_GCM_COMPLETE 383f595c206e3700d5372a8442aa8f7bae3b33a9f866a21fce9ff7c614563558\nCV_GCM_COMPLETE 03bdf751db5ba574a144a68fc843fcddfcecde1a1d397cf630d02f3965f3963c\n",
+    "binary_sha256": "f8a30106cfd4cef6392475f656d39621a83de4b0c6130eeeded279a8d48f366f"
+  },
+  {
+    "id": "nonadjacent_repeat",
+    "expected_repeat": 1,
+    "observed_repeat": 1,
+    "expected_ops": 3,
+    "observed_ops": 3,
+    "same_stdout": true,
+    "coverage_errors": [],
+    "raw_monitor_log": "CV_GCM_COMPLETE 7ff18b49d5948a1249e7afd67dd9f3e20b1ff8534699da159355baf9b31f4450\nCV_GCM_COMPLETE 4ff648f4a8944ef065c00f7270c15f8a46dc0a629ddca387c4802f2de814c132\nCV_GCM_COMPLETE 7ff18b49d5948a1249e7afd67dd9f3e20b1ff8534699da159355baf9b31f4450\n",
+    "binary_sha256": "f8a30106cfd4cef6392475f656d39621a83de4b0c6130eeeded279a8d48f366f"
+  },
+  {
+    "id": "repeat_identical_message",
+    "expected_repeat": 1,
+    "observed_repeat": 1,
+    "expected_ops": 2,
+    "observed_ops": 2,
+    "same_stdout": true,
+    "coverage_errors": [],
+    "raw_monitor_log": "CV_GCM_COMPLETE 861f40403c0f83c5c549ac3bc14d4780b1aac57ebed27ccdb7ea5687ba17224d\nCV_GCM_COMPLETE 861f40403c0f83c5c549ac3bc14d4780b1aac57ebed27ccdb7ea5687ba17224d\n",
+    "binary_sha256": "f8a30106cfd4cef6392475f656d39621a83de4b0c6130eeeded279a8d48f366f"
+  },
+  {
+    "id": "two_repeat_events",
+    "expected_repeat": 2,
+    "observed_repeat": 2,
+    "expected_ops": 3,
+    "observed_ops": 3,
+    "same_stdout": true,
+    "coverage_errors": [],
+    "raw_monitor_log": "CV_GCM_COMPLETE 1ccc64d08fed2c18b3e9122a0672f4b71e746b0e6b70f2744d7790dccec97e82\nCV_GCM_COMPLETE 1ccc64d08fed2c18b3e9122a0672f4b71e746b0e6b70f2744d7790dccec97e82\nCV_GCM_COMPLETE 1ccc64d08fed2c18b3e9122a0672f4b71e746b0e6b70f2744d7790dccec97e82\n",
+    "binary_sha256": "f8a30106cfd4cef6392475f656d39621a83de4b0c6130eeeded279a8d48f366f"
+  },
+  {
+    "id": "mixed_keys_and_nonce",
+    "expected_repeat": 0,
+    "observed_repeat": 0,
+    "expected_ops": 4,
+    "observed_ops": 4,
+    "same_stdout": true,
+    "coverage_errors": [],
+    "raw_monitor_log": "CV_GCM_COMPLETE acf334d906208048eb643a9c40c5f6ece2d982187e42d4bc2a96f72e9e732284\nCV_GCM_COMPLETE f5c6dbc6d624f63eb18193c7852ea80b2656d2c532c72e52586cb62879ea5ed6\nCV_GCM_COMPLETE 21d8f074a7c8dc5aa33e36c35f1ac5060cabce261f77fba97a00b5fe569c7625\nCV_GCM_COMPLETE 972db62561758c52196e54ede657b7e2528b9c5350875a2f5a3ee86fd1258b13\n",
+    "binary_sha256": "f8a30106cfd4cef6392475f656d39621a83de4b0c6130eeeded279a8d48f366f"
+  },
+  {
+    "id": "key_returns",
+    "expected_repeat": 1,
+    "observed_repeat": 1,
+    "expected_ops": 3,
+    "observed_ops": 3,
+    "same_stdout": true,
+    "coverage_errors": [],
+    "raw_monitor_log": "CV_GCM_COMPLETE 039c4fb137a322616f05fe518608390d0843c0f741ac092ef782ff247a5d974f\nCV_GCM_COMPLETE 91ab6afc5b6a2748e1b2c8176fcae01c4887789b21edbd52e64b75bb0a4ab9ba\nCV_GCM_COMPLETE 039c4fb137a322616f05fe518608390d0843c0f741ac092ef782ff247a5d974f\n",
+    "binary_sha256": "f8a30106cfd4cef6392475f656d39621a83de4b0c6130eeeded279a8d48f366f"
+  }
+]

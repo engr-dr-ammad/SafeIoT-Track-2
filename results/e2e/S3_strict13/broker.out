@@ -1,0 +1,268 @@
+1795873574: Warning: Mosquitto should not be run as root/administrator.
+1795873574: mosquitto version 2.0.20 starting
+1795873574: Config loaded from /home/claude/cc04/results/e2e/S3_strict13/mosquitto.conf.
+1795873574: Opening ipv4 listen socket on port 47077.
+1795873574: mosquitto version 2.0.20 running
+1795873574: Client connection from 127.0.0.1 failed: error:0A000126:SSL routines::unexpected eof while reading.
+1795873574: New connection from 127.0.0.1:41540 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795873574: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795873574: Client connection from 127.0.0.1 failed: error:0A000102:SSL routines::unsupported protocol.
+1795873574: New connection from 127.0.0.1:41568 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41570 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41586 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41590 on port 47077.
+1795873574: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873574: Client <unknown> disconnected: Protocol error.
+1795873574: New connection from 127.0.0.1:41592 on port 47077.
+1795873574: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873574: Client <unknown> disconnected: Protocol error.
+1795873574: New connection from 127.0.0.1:41598 on port 47077.
+1795873574: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873574: Client <unknown> disconnected: Protocol error.
+1795873574: New connection from 127.0.0.1:41608 on port 47077.
+1795873574: OpenSSL Error[0]: error:0A0000C1:SSL routines::no shared cipher
+1795873574: Client <unknown> disconnected: Protocol error.
+1795873574: New connection from 127.0.0.1:41610 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41626 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41642 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41646 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41650 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41656 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41668 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41680 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41692 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41698 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41712 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41716 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41728 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41736 on port 47077.
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41752 on port 47077.
+1795873574: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795873574: Client <unknown> disconnected: Protocol error.
+1795873574: New connection from 127.0.0.1:41764 on port 47077.
+1795873574: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795873574: Client <unknown> disconnected: Protocol error.
+1795873574: New connection from 127.0.0.1:41772 on port 47077.
+1795873574: OpenSSL Error[0]: error:0A000102:SSL routines::unsupported protocol
+1795873574: Client <unknown> disconnected: Protocol error.
+1795873574: New connection from 127.0.0.1:41784 on port 47077.
+1795873574: OpenSSL Error[0]: error:0A000126:SSL routines::unexpected eof while reading
+1795873574: Client <unknown> closed its connection.
+1795873574: New connection from 127.0.0.1:41794 on port 47077.
+1795873575: New client connected from 127.0.0.1:41794 as auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (p2, c1, k60).
+1795873575: No will message specified.
+1795873575: Sending CONNACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (0, 0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m1, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m2, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m3, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m4, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m5, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m6, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m7, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m8, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m9, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m10, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m11, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m12, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m13, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m14, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m15, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m16, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m17, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m18, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m19, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m20, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m21, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m22, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m23, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m24, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m25, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m26, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m27, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m28, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m29, rc0)
+1795873575: Received PUBLISH from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 (m30, rc0)
+1795873575: Received DISCONNECT from auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53
+1795873575: Client auto-A763C3D2-3E9F-E61A-9441-DC431A0E5B53 disconnected.
+1795873575: New connection from 127.0.0.1:41798 on port 47077.
+1795873575: New client connected from 127.0.0.1:41798 as auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (p2, c1, k60).
+1795873575: No will message specified.
+1795873575: Sending CONNACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (0, 0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m1, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m2, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m3, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m4, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m5, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m6, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m7, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m8, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m9, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m10, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m11, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m12, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m13, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m14, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m15, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m16, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m17, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m18, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m19, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m20, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m21, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m22, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m23, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m24, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m25, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m26, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m27, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m28, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m29, rc0)
+1795873575: Received PUBLISH from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 (m30, rc0)
+1795873575: Received DISCONNECT from auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5
+1795873575: Client auto-BE41F41D-DBBF-1903-51EC-EDA1CE45B8A5 disconnected.
+1795873575: New connection from 127.0.0.1:41808 on port 47077.
+1795873575: New client connected from 127.0.0.1:41808 as auto-A569FCCF-696D-50C3-B356-019C9756AFDA (p2, c1, k60).
+1795873575: No will message specified.
+1795873575: Sending CONNACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (0, 0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m1, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m1, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m2, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m2, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m3, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m3, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m4, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m4, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m5, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m5, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m6, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m6, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m7, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m7, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m8, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m8, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m9, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m9, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m10, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m10, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m11, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m11, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m12, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m12, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m13, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m13, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m14, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m14, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m15, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m15, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m16, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m16, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m17, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m17, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m18, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m18, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m19, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m19, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m20, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m20, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m21, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m21, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m22, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m22, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m23, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m23, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m24, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m24, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m25, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m25, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m26, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m26, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m27, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m27, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m28, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m28, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m29, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m29, rc0)
+1795873575: Received PUBLISH from auto-A569FCCF-696D-50C3-B356-019C9756AFDA (d0, q1, r0, m30, 'plant/line1/temp', ... (7 bytes))
+1795873575: Sending PUBACK to auto-A569FCCF-696D-50C3-B356-019C9756AFDA (m30, rc0)
+1795873575: Received DISCONNECT from auto-A569FCCF-696D-50C3-B356-019C9756AFDA
+1795873575: Client auto-A569FCCF-696D-50C3-B356-019C9756AFDA disconnected.
+1795873575: mosquitto version 2.0.20 terminating

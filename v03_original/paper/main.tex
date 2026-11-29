@@ -1,0 +1,73 @@
+\documentclass[sigconf,nonacm]{acmart}
+\settopmatter{printacmref=false,printfolios=true}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\usepackage{booktabs}
+\title{CryptoClaim: Separating Cryptographic Inventory, Deployment and Behaviour Evidence}
+\author{Author information withheld for independent review}
+\affiliation{\institution{Independent review draft}\country{Germany}}
+\begin{abstract}
+Cryptographic bills of materials (CBOMs) identify assets but do not establish their deployment or safe use. We present CryptoClaim, a scoped prototype for reconciling declarations with evidence while distinguishing inconclusive observations from confirmed discrepancies. In controlled TLS 1.3 deployments of Nginx, targeted negotiation identified 32 undeclared suite occurrences and 28 extra declarations across 40 correlated CBOM variants; ordinary negotiation identified 20 and zero, respectively. An oracle with full configuration knowledge and two targeted clients achieved the same counts. A native OpenSSL interposer observed 229 repeated key--nonce pairs in 1,200 completed AES-128-GCM operations from 60 generated workloads, with four unsupported-path controls flagged. Ciphertext/tag digests agreed with uninstrumented runs. These feasibility experiments do not establish superiority over existing scanners, coverage of arbitrary firmware, or absence of misuse. We discuss applicability to IoT gateway assurance and limitations of evidence trust, API coverage and evaluation design.
+\end{abstract}
+\keywords{CBOM, IoT, cryptographic verification, TLS, AES-GCM, runtime evidence}
+\begin{document}\maketitle
+\section{Problem and existing defenses}
+CycloneDX 1.6 supports cryptographic assets such as algorithms and protocols~\cite{cyclone}. A declaration is an inventory representation rather than a proof of security. An auditor may need to answer different questions: is an asset included in an artifact, is a deployment capable of negotiating a suite, and is the asset used correctly? Conflating these questions can produce false assurances and false alarms. For example, a legacy hash reference in compiled code need not be executed, and an accurate AES-GCM inventory can coexist with repeated nonce use.
+
+Existing cryptographic discovery and CBOM tooling, including CBOMkit~\cite{cbomkit}, supports inventory and analysis. Established TLS tools enumerate supported ciphers (e.g., testssl.sh~\cite{testssl}). Runtime crypto API verification has also been evaluated against static and dynamic misuse detectors~\cite{rvsec}. Thus neither active negotiation nor monitoring nonce repetition is a new technique. Our proposed contribution is an evidence-oriented reporting workflow for narrowly scoped claims and uncertainty in continuous verification. The experiments demonstrate its feasibility, not a novel detector or a proven research advantage over those systems.
+
+\section{Threat model and evidence semantics}
+We consider incomplete or outdated declarations, configuration changes, unexercised code and incorrect cryptographic behaviour in trusted lab artifacts. We do not assume an adversarial application can be safely monitored. Compromised hosts, forged evidence, malicious libraries, untrusted code execution, and side channels are out of scope. Artifact/configuration hashes identify local files but are not remote attestation. The operator must independently establish artifact identity and trustworthiness.
+
+Let $D,S,R$ denote respectively declared, statically supported and runtime-observed assets for the same scope. Seven nonempty membership regions define evidence states (Table~\ref{tab:regions}). The all-zero region is unknown rather than verified absent. Scope includes artifact, configuration, observation window and supported collector interfaces. In the current prototype, static presence and execution are demonstrated separately; the seven-region classifier is implemented as a helper, not an end-to-end cross-artifact matcher. Negative TLS evidence is kept separate from set membership: an explicit rejection under a fixed test is not a proof of impossibility in all contexts.
+\begin{table}[h]\caption{Evidence states for declared (D), static (S), runtime (R).}\label{tab:regions}\centering\small
+\begin{tabular}{cl}\toprule DSR & Interpretation\\\midrule
+111 & Both evidence sources support declaration\\
+101 & Runtime support, static gap\\
+110 & Static support, not exercised\\
+100 & Unsupported declaration\\
+011 & Undeclared, both sources\\
+001 & Undeclared, runtime support\\
+010 & Potential undeclared inventory asset\\\bottomrule\end{tabular}\end{table}
+
+For GCM invocations in the monitored scope, nonce uniqueness under an effective key is a relevant invariant~\cite{gcm}: for $i\ne j$, $K_i=K_j$ implies $N_i\ne N_j$. We monitor repeated pairs, including identical-message invocations, without inferring exploitability or asserting that every such repetition involves distinct input. Absence of observed repetitions is not a proof of future uniqueness.
+
+\section{Implementation}
+The TLS collector performs authenticated loopback negotiations with fixed TLS 1.3 and a singleton suite offer. We use the three common RFC 8446 suites~\cite{tls}: AES-128-GCM/SHA-256 (0x1301), AES-256-GCM/SHA-384 (0x1302) and ChaCha20-Poly1305/SHA-256 (0x1303). A normal connection provides a comparison. The scoped parser accepts a single CycloneDX 1.6 TLS component, recognizes these names or IANA IDs, rejects duplicate normalized declarations and conflicting identities, and reports observed undeclared suites, supported declarations, test rejection, conflict and uncertainty. It is not a full schema validator and does not resolve arbitrary algorithm references, key sizes, curves or OIDs. Evidence is locally trusted and checked for a common configuration identifier, not cryptographically authenticated.
+
+For application-level GCM, a Linux \texttt{LD\_PRELOAD} interposer wraps selected OpenSSL functions. On successful explicit AES-128-GCM initialization with 16-byte key and 12-byte IV, it computes $T_i=\mathrm{HMAC}_{s}(K_i\Vert N_i)$ with a process-random secret $s$. A successful finalization emits a token; duplicate tokens are counted offline. Fixed-length concatenation avoids ambiguity in this restricted scope. Raw keys and IVs are not logged; tokens reveal equality within the process and must still be protected. Context cleanup and selected unsupported paths generate warnings. This is a single-threaded, explicit-initialization, completed-operation monitor: it does not guarantee observation of all API paths or ciphertext emitted before failure. TLS record nonces are internal to the protocol and not covered by the application-level experiment.
+
+\section{Evaluation design}
+All experiments ran locally on Linux x86-64 using GCC 14.2.0 and OpenSSL 3.5.5. Test servers bind loopback, use a throwaway certificate and verify hostname and trust. Ground-truth configurations are specified before execution. CBOM variants enumerate all subsets of the three-suite universe. A variant is incorrect if its set differs from the specified enabled set. A true positive is a matching suite occurrence per variant, not a call site. Mutations within a profile are dependent; we do not report confidence intervals as though they were independent systems. We compare default negotiation, targeted OpenSSL, targeted curl and an oracle given the complete configuration. The clients share the OpenSSL backend; the oracle is not a real scanner.
+
+The GCM benchmark generates 60 deterministic workloads (seed 20261128), 20 completed encryptions per workload, with unique and repeated pairs. Labels are computed from fixture inputs before execution; the same executable runs each workload. This is development data, not a held-out benchmark. Four separate controls exercise legacy init, AES-256-GCM, abandoned contexts and staged init. We compare rolling digests of actual ciphertext and tags with and without instrumentation. Seven paired timing runs of 10,000 encryptions include process creation and trace output. An initial monitor version emitted spurious warnings on nested OpenSSL initialization; the source was corrected and the same development cases rerun. The first-attempt summary is retained.
+
+\section{Results}
+\subsection{Deployment and inventory}
+Four OpenSSL CLI server configurations provided 16 attempts, 32 CBOM variants, and 28 incorrect variants. Targeted probes identified 28 undeclared and 20 extra suite occurrences; ordinary negotiation found 16 undeclared and no extra occurrences. This motivated evaluation on a real software server, Nginx 1.26.3. Five manually controlled configurations generated 40 probes (20 per client) and 40 CBOM variants, of which 35 were incorrect. Table~\ref{tab:tls} reports the counts. Both targeted clients matched the configuration oracle, as expected in a simple closed universe. No claim of superior enumeration accuracy follows. Ten certificate-failure controls (five hostname mismatches, five untrusted certificates) failed verification and were treated as inconclusive. They were evaluated separately from the mutation metrics.
+\begin{table}[h]\caption{Nginx CBOM mutation results. TP/FN for undeclared and extra suite occurrences. All methods had zero FP in this controlled design.}\label{tab:tls}\centering\small
+\begin{tabular}{lrr}\toprule Method & Undeclared TP/FN & Extra TP/FN\\\midrule Default (either client)&20/12&0/28\\ OpenSSL targeted&32/0&28/0\\ curl targeted&32/0&28/0\\ Configuration oracle&32/0&28/0\\\bottomrule\end{tabular}\end{table}
+
+The presence experiment uses GNU nm and gcov on a native fixture with compiled MD5, SHA-256 and SHA-512 references. Standard execution reached SHA-256, extended execution reached SHA-256 and SHA-512, and neither reached MD5. The compiled inventory labels and exercised call-site labels matched in both configurations. Symbol presence does not establish effective use or complete inventory; compiler changes may alter these results. This experiment illustrates why static evidence must not be scored as false merely because a workload did not exercise it.
+\subsection{Runtime behaviour}
+The 60 generated workloads produced 1,200 observed completed operations and 229 expected/observed repetitions. All 60 matched the expected event counts, operation counts and absence of warnings in the supported scope. All four unsupported controls produced warnings and zero supported observations. The rolling ciphertext/tag digest agreed for all 64 workloads with and without instrumentation. This compares visible outputs, not every application side effect. The same executable exhibits distinct behaviours as inputs vary; an inventory-only detector cannot distinguish these particular executions without additional evidence.
+
+In seven paired 10,000-operation trials the median uninstrumented wall time was approximately 0.0152 s and the median monitored wall time 0.1491 s; the median paired ratio was 9.18. This overhead is substantial and includes HMAC operations, process startup and logging. It is not a latency or energy measurement on embedded hardware. A deployment would require reduced logging and performance evaluation on representative devices. Thirteen automated tests passed, including reconciliation for all Nginx variants for both clients, scope and identity checks, and evidence-region classification.
+
+\section{Impact, limitations and integration}
+The workflow can support CI auditing of gateway-like deployments by distinguishing declaration correctness from deployment and behaviour evidence. Nginx is a real software target, but our laboratory HTTPS setup is not a measured IoT installation or MQTT broker. Mosquitto was unavailable, and the execution environment could not download it or dedicated CBOM tools. We therefore did not run a dedicated external scanner or full CycloneDX schema validator. The official SafeIoT repository~\cite{safeiot} describes a staged analysis pipeline; our standalone harness maps objects, preparation, analysis and results to that layout without claiming upstream integration.
+
+The experiments use authored fixtures, few configurations and a fixed suite universe. The nonce detector is limited to selected APIs and single-process lifetime; context mutation, alternate providers, multiple threads, restarts, forks, unsupported API calls and encryption that emits ciphertext before finalization may not be covered. Warnings are not exhaustive. No repeated token in a trace is not a guarantee of safety. Neither targeted probes nor hashes establish trustworthy device provenance. The implementation cannot infer declaration scope from arbitrary CBOMs, and a rejection can depend on other negotiation parameters. These limitations require manual review. Existing dynamic misuse detectors may already provide comparable evidence; direct comparative evaluation is necessary before claiming research novelty. Independent validation, realistic MQTT and firmware workloads, broader assets and full schema validation are outstanding.
+
+\section{Conclusion}
+We show that distinct evidence is needed to verify inventory, deployment and runtime behaviour. Controlled experiments support feasibility of a conservative report, not superiority, general security or new cryptographic theory. The accompanying source, design fixtures, raw logs and reproduction commands permit independent criticism and replication. This is a review draft, not a completed SafeIoT submission.
+
+\begin{thebibliography}{9}
+\bibitem{cyclone} OWASP CycloneDX. CycloneDX 1.6 specification. \url{https://cyclonedx.org/docs/1.6/json/}.
+\bibitem{cbomkit} IBM. CBOMkit project. \url{https://github.com/cbomkit}.
+\bibitem{testssl} testssl.sh. Project and documentation. \url{https://github.com/testssl/testssl.sh}.
+\bibitem{rvsec} Runtime Verification of Crypto APIs: An Empirical Study. IEEE, 2023. \url{https://ieeexplore.ieee.org/document/10225251}.
+\bibitem{gcm} NIST. SP 800-38D: Recommendation for Block Cipher Modes of Operation: GCM and GMAC. 2007. \url{https://doi.org/10.6028/NIST.SP.800-38D}.
+\bibitem{tls} E. Rescorla. The Transport Layer Security (TLS) Protocol Version 1.3. RFC 8446, 2018. \url{https://www.rfc-editor.org/rfc/rfc8446}.
+\bibitem{safeiot} SafeIoT. Supply chain pipeline. \url{https://github.com/systemsecurity-uiuc/safeiot-supply-chain-pipeline}.
+\end{thebibliography}
+\end{document}

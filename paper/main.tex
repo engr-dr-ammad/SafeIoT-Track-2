@@ -1,23 +1,39 @@
-\PassOptionsToPackage{hyphens}{url}
-\documentclass[sigconf,nonacm]{acmart}
-\settopmatter{printacmref=false,printfolios=true}
+%% CryptoClaim -- SafeIoT Hackathon 2026, Track 2.
+%% Official ACM template (acmart, sigconf), following the organisers' simpler version
+%% (https://github.com/acmccs/format). For anonymous review, add the "anonymous" option:
+%%   \documentclass[sigconf,anonymous]{acmart}
+\documentclass[sigconf]{acmart}
+
+\setcopyright{none} % no copyright notice required for submissions
+\acmConference[SafeIoT Hackathon 2026]{SafeIoT Hackathon 2026}{December 2026}{Online}
+\acmYear{2026}
+\settopmatter{printacmref=false, printccs=true, printfolios=true}
 \renewcommand\footnotetextcopyrightpermission[1]{}
+
 \usepackage{booktabs}
 \usepackage{xspace}
 \usepackage{tikz}\usetikzlibrary{positioning,arrows.meta,fit}
-
 \newcommand{\id}[1]{\nolinkurl{#1}}
-\sloppy
 \newcommand{\tool}{CryptoClaim\xspace}
+\sloppy
+
+\begin{document}
 \title{CryptoClaim: Evidence-Based Verification of SBOM, CBOM and AI-BOM Claims for IoT Devices}
 \author{Ammad Aslam}
-\affiliation{\institution{SafeIoT Hackathon 2026, Track 2}\country{Germany}}
+\affiliation{\institution{ISCTE -- Instituto Universit\'ario de Lisboa}\city{Lisbon}\country{Portugal}}
+\email{ammad_aslam@iscte-iul.pt}
+
 \begin{abstract}
 Software, Cryptographic and AI Bills of Materials (SBOM, CBOM, AI-BOM) are becoming the supply-chain record of IoT products, yet their claims are rarely checked against the device they describe. We present \tool, a framework that treats every BOM entry as a claim and reconciles it with evidence from the device itself: a static stage unpacks the firmware image and identifies software components, dependencies, licenses, certificates, keys, AI models and AI runtimes, and a live stage observes which cryptography the running device actually enables and executes. Each finding maps to a verification taxonomy and is either \emph{confirmed} by evidence or \emph{unverified}; missing evidence is never reported as absence. On an MQTT edge-gateway image built from real components (Eclipse Mosquitto, OpenSSL, ONNX Runtime), \tool detected 64 of 66 seeded BOM defects with no false positives (the other two were reported as unverifiable versions) and all 13 errors in a realistic manufacturer BOM set, one of which---an undeclared AES-256-CBC ticket key---only the live stage reveals. Against Syft it identified the three source-built components Syft missed, and distributor-backport evidence removed seven false vulnerability alarms that version-only matching raises. On nine broker configurations, configuration-derived CBOMs were inconsistent with the evidence in seven to nine; across three Mosquitto releases, the verifier showed that an upgraded broker with old password records still uses 101 PBKDF2 iterations. All results are development evidence; a frozen held-out protocol is provided.
 \end{abstract}
+
+\ccsdesc[500]{Security and privacy~Software security engineering}
+\ccsdesc[300]{Security and privacy~Embedded systems security}
+\ccsdesc[300]{Software and its engineering~Software verification and validation}
 \keywords{SBOM, CBOM, AI-BOM, CycloneDX, IoT, firmware, supply chain, evidence reconciliation}
-\begin{document}
+
 \maketitle
+
 
 \section{Problem and threat model}
 BOMs are becoming supply-chain artifacts. CycloneDX~1.6 models software components, cryptographic assets and machine-learning models~\cite{cyclone}, and regulation such as the EU Cyber Resilience Act pushes manufacturers to document what products contain. Auditors and buyers then use BOMs to answer questions such as ``is this gateway affected by CVE-X?'', ``does it still accept TLS~1.1?'' or ``which AI models does it run?''. An inaccurate BOM answers them wrongly.
@@ -170,27 +186,6 @@ BOM claims can be checked against the device they describe. Static evidence veri
 \section*{AI Assistance Declaration}
 Generative AI tools (ChatGPT and Claude) were used to accelerate the research, implementation and validation process under the author's direction. The author retains full intellectual responsibility for the research contribution, scientific conclusions and final manuscript.
 
-\begin{thebibliography}{20}
-\bibitem{cyclone} OWASP CycloneDX. CycloneDX 1.6 specification. \url{https://cyclonedx.org/docs/1.6/json/}.
-\bibitem{syft} Anchore. Syft, v1.18.1. \url{https://github.com/anchore/syft}.
-\bibitem{cbomkit} IBM. CBOMkit. \url{https://github.com/cbomkit}.
-\bibitem{testssl} testssl.sh, commit e921d68 (2026-11-28). \url{https://github.com/testssl/testssl.sh}.
-\bibitem{cryptoguard} S.~Rahaman et al. CryptoGuard: High precision detection of cryptographic vulnerabilities in massive-sized Java projects. ACM CCS, 2019.
-\bibitem{crylogger} L.~Piccolboni, G.~Di~Guglielmo, L.~P.~Carloni, S.~Sethumadhavan. CRYLOGGER: Detecting crypto misuses dynamically. IEEE S\&P, 2021.
-\bibitem{jbomaudit} JBomAudit: Assessing the landscape, compliance, and security implications of Java SBOMs. NDSS, 2025.
-\bibitem{gadriel} Gadriel. Code Assurance: CBOM generation and declared-inventory reconciliation (\texttt{--declared}). \url{https://gadriel.ai/docs/gca/cbom.html}, accessed 2026-11-29.
-\bibitem{mosquitto} R.~A.~Light. Mosquitto: server and client implementation of the MQTT protocol. Journal of Open Source Software 2(13), 2017.
-\bibitem{mosq221} Eclipse Mosquitto. Version 2.0.21 released (security fixes, incl.\ further fix for CVE-2023-28366). \url{https://mosquitto.org/blog/2025/03/version-2-0-21-released/}.
-\bibitem{mosq213} Eclipse Mosquitto. Versions 2.1.4, 2.1.3 and 2.0.23 released, 2026-11-17. \url{https://mosquitto.org/blog/2026/11/version-2-1-3-released/}.
-\bibitem{opensslcve} OpenSSL. CVEs and the FIPS provider; Vulnerabilities 3.0. \url{https://www.openssl-library.org/news/fips-cve}, accessed 2026-11-30.
-\bibitem{sp800131a} E.~Barker, A.~Roginsky. NIST SP 800-131A Rev.~2: Transitioning the use of cryptographic algorithms and key lengths. 2019.
-\bibitem{sp800132} M.~S.~Turan, E.~Barker, W.~Burr, L.~Chen. NIST SP 800-132: Recommendation for Password-Based Key Derivation, Part 1. 2010.
-\bibitem{asvs} OWASP. Application Security Verification Standard 5.0.0, May 2025: V11.4.2 and Appendix~C. \url{https://github.com/OWASP/ASVS/tree/v5.0.0}.
-\bibitem{owasp} OWASP. Password Storage Cheat Sheet. \url{https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html}, accessed 2026-11-28.
-\bibitem{tob} Trail of Bits for OSTIF. Eclipse Mosquitto Security Assessment, April 2023. Finding: insufficient default number of PBKDF2 iterations.
-\bibitem{safeiot} SafeIoT. Supply chain pipeline. \url{https://github.com/systemsecurity-uiuc/safeiot-supply-chain-pipeline}.
-\end{thebibliography}
-
 \appendix
 \section{Additional results}
 \begin{table}[h]\small
@@ -200,21 +195,26 @@ Asset class & both & testssl.sh only & \tool only\\\midrule
 Protocol versions & 14 & 0 & 0\\
 Cipher suites & 50 & 0 & 0\\
 Key-exchange groups & 82 & 0 & 0\\
-Signature schemes & 42 & 5 (\id{rsa_pkcs1_sha224}) & 0\\
+Signature schemes & 42 & 5$^{a}$ & 0\\
 Certificate key / signature & 18 & 0 & 0\\\bottomrule
-\end{tabular}\end{table}
+\end{tabular}\\[1mm]
+{\footnotesize $^{a}$all \id{rsa_pkcs1_sha224}, outside our candidate list.}
+\end{table}
 testssl.sh reported a 7200\,s ticket lifetime in the TLS~1.2-capable configurations and none in the four TLS~1.3-only ones, where the monitor observed AES-256-CBC ticket encryption. testssl.sh is not designed to verify CBOMs, so this compares evidence, not detection quality.
 
 \begin{table}[h]\small
 \caption{Ticket attribution: completed AES-256-CBC operations in the broker (predictions fixed before execution).}\label{tab:tick}
 \begin{tabular}{@{}lrrrrl@{}}\toprule
-Run & full HS & resumed & enc (pred.) & dec & keys\\\midrule
+Run & full & res. & enc (pred.) & dec & keys\\\midrule
 TLS~1.3, $N$=1/2/4 & 1/2/4 & 0 & 2/4/8 (2/4/8) & 0 & 1\\
 TLS~1.3 resumption & 2 & 2 & 6 (\textbf{8}) & 2 & 1\\
 TLS~1.2, $N$=1/2/4 & 1/2/4 & 0 & 1/2/4 (1/2/4) & 0 & 1\\
 TLS~1.2 resumption & 2 & 2 & 2 (2) & 2 & 1\\
-tickets disabled (1.3, 1.2) & 2 & 0 & 0 (0) & 0 & 0\\\bottomrule
+tickets off (1.3, 1.2) & 2 & 0 & 0 (0) & 0 & 0\\\bottomrule
 \end{tabular}\end{table}
 
-\textbf{Reproducibility.} \texttt{scripts/run\_all.sh} rebuilds every number; \texttt{python3 -m bomcheck verify} produces the unified report; \texttt{docs/EXTENDING.md} explains how to add devices, BOM formats, rules and test cases.
+\noindent\textbf{Reproducibility.} \texttt{scripts/run\_all.sh} rebuilds every number; \texttt{python3 -m bomcheck verify} produces the unified report; \texttt{docs/EXTENDING.md} explains how to add devices, BOM formats, rules and test cases.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
 \end{document}
